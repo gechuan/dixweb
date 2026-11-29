@@ -47,7 +47,7 @@ gh secret list --repo gechuan/dixweb
 
 Workflow 文件：`.github/workflows/daily-update.yml`
 
-- Cron：`30 0 * * *`，即北京时间每天 **08:30**
+- Cron：`35 0 * * *`，即北京时间每天 **08:35**
 - 抓取窗口：北京时间昨天 00:00–24:00
 - 流程：抓取资讯 → DeepSeek 处理 → 刷新趋势并用 DeepSeek 改写 → Astro 构建 → 提交数据快照 → 部署 Cloudflare
 - 输出快照：`src/data/rss.json`、`src/data/trends.json`
