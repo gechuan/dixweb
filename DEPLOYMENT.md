@@ -5,23 +5,25 @@
 | 环节 | 运行位置 | 说明 |
 | --- | --- | --- |
 | 代码仓库 | GitHub `gechuan/dixweb` | 唯一代码与内容数据来源 |
+| 定时触发 | Cloudflare Worker Cron | 北京时间每天 08:35 调用 GitHub API 触发 `workflow_dispatch` |
 | 资讯抓取与处理 | GitHub Actions | 抓取昨日 128 个 RSS 源，用 DeepSeek 生成中文标题、话题和导读 |
 | 探索趋势抓取 | GitHub Actions 构建前执行 | 直接获取 Hugging Face Papers API、Product Hunt Atom Feed 与 GitHub Trending 页面，并用 DeepSeek 改写中文标题与摘要 |
 | 网站构建 | GitHub Actions | `npm run build:fresh`，产物输出到 `dist/` |
 | 托管 | Cloudflare Workers Static Assets | Worker 名称 `dixweb` |
 | 线上入口 | Cloudflare | `https://www.deepintox.com`，Worker 地址 `https://dixweb.gechuan.workers.dev` |
 
-这条链路不依赖本机电脑开机；每日任务完全运行在 GitHub Actions 上。
+这条链路不依赖本机电脑开机；定时触发由 Cloudflare Cron 负责，实际抓取、构建、提交和部署运行在 GitHub Actions 上。
 当前生产环境不需要 Cloudflare Pages，也不需要 Cloudflare 的 Git 集成；部署由 GitHub Actions 调用 Wrangler 完成。
 
 ## 必需 Secrets
 
 在 GitHub 仓库的 **Settings → Secrets and variables → Actions** 中配置：
 
-| Secret | 用途 |
-| --- | --- |
-| `DEEPSEEK_API_KEY` | 生成资讯中文标题、话题聚类、编辑导读，以及探索趋势的中文标题与摘要 |
-| `CLOUDFLARE_API_TOKEN` | 通过 Wrangler 部署 `dixweb` Worker |
+| 位置 | Secret | 用途 |
+| --- | --- | --- |
+| GitHub Actions | `DEEPSEEK_API_KEY` | 生成资讯中文标题、话题聚类、编辑导读，以及探索趋势的中文标题与摘要 |
+| GitHub Actions | `CLOUDFLARE_API_TOKEN` | 通过 Wrangler 部署 `dixweb` Worker |
+| Cloudflare Worker | `GITHUB_DISPATCH_TOKEN` | Worker Cron 调用 GitHub API 触发 workflow |
 
 ### DeepSeek token
 
@@ -37,23 +39,42 @@
 
 当前 `wrangler.jsonc` 只部署 Worker 与静态资源，没有修改路由，因此不需要 `Workers Routes` 权限。创建后复制只显示一次的 Token Value，并填入 GitHub 的 `CLOUDFLARE_API_TOKEN`。
 
-可用命令确认 secret 名称已配置：
+可用命令确认 GitHub secret 名称已配置：
 
 ```bash
 gh secret list --repo gechuan/dixweb
 ```
 
+### GitHub dispatch token
+
+在 GitHub **Settings → Developer settings → Fine-grained tokens → Generate new token** 创建：
+
+- Repository access：Only select repositories → `gechuan/dixweb`
+- Permissions：`Actions : Read and write`
+- Token 过期时间建议设置为较长周期，并记录续期日期
+
+创建后把 token 配置到 Cloudflare Worker：
+
+```bash
+npx wrangler secret put GITHUB_DISPATCH_TOKEN
+npx wrangler secret list
+```
+
+这个 token 只用于 Cloudflare Worker 调用 `workflow_dispatch`，不会写入仓库。
+
 ## 每日自动更新
 
-Workflow 文件：`.github/workflows/daily-update.yml`
+触发器：`wrangler.jsonc` 中的 Cloudflare Worker Cron。
 
 - Cron：`35 0 * * *`，即北京时间每天 **08:35**
+- Cloudflare Worker 调用 GitHub `workflow_dispatch`
+- Workflow 文件：`.github/workflows/daily-update.yml`
 - 抓取窗口：北京时间昨天 00:00–24:00
-- 流程：抓取资讯 → DeepSeek 处理 → 刷新趋势并用 DeepSeek 改写 → Astro 构建 → 提交数据快照 → 部署 Cloudflare
+- 流程：Cloudflare 触发 → 抓取资讯 → DeepSeek 处理 → 刷新趋势并用 DeepSeek 改写 → Astro 构建 → 提交数据快照 → 部署 Cloudflare
 - 输出快照：`src/data/rss.json`、`src/data/trends.json`
 - 中间文件：`rss-pipeline/news_*.json` 只留在 runner，本地已忽略
 
-GitHub 定时任务可能有几分钟延迟；只要 run 最终成功，不属于异常。
+Cloudflare Cron 只负责触发；更新和部署仍在 GitHub Actions 中执行。GitHub 原生 `schedule` 已移除，避免同一任务被触发两次。
 
 ## 手动触发与观察
 
@@ -163,6 +184,8 @@ gh workflow run 'Daily content update' --repo gechuan/dixweb --ref main
 | `No access to the specified service` | Token 没有选中正确 Cloudflare account，或缺少 `Workers Scripts : Edit` |
 | DeepSeek 报 `Invalid leading whitespace` | 代码已自动去除 API key 首尾空白；若仍出现，检查是否误填了其他字段 |
 | `git push` 在 Actions 内被拒绝 | 运行期间有新提交进入 `main`，重新手动触发 workflow |
+| Cloudflare Cron 没触发 workflow | 先执行 `npx wrangler secret list` 确认 `GITHUB_DISPATCH_TOKEN` 存在，再用 `npx wrangler tail` 观察错误，必要时重新执行 `npx wrangler secret put GITHUB_DISPATCH_TOKEN` |
+| GitHub dispatch token 过期 | 重新生成 fine-grained token，更新 `GITHUB_DISPATCH_TOKEN`，并手动触发一次 workflow 验证 |
 | 趋势抓取或改写失败 | 脚本会拒绝发布旧快照；先确认 `DEEPSEEK_API_KEY` 有效，再查看 Hugging Face、Product Hunt、GitHub Trending 或 DeepSeek 的上游状态后重跑 workflow |
 
 ## 资源与成本

@@ -1,8 +1,6 @@
 name: Daily content update
 
 on:
-  schedule:
-    - cron: "35 0 * * *"
   workflow_dispatch:
 
 permissions:

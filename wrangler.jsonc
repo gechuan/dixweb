@@ -4,5 +4,15 @@
   "assets": {
     "directory": "./dist",
     "not_found_handling": "404-page"
+  },
+  "main": "src/worker/scheduler.js",
+  "triggers": {
+    "crons": [
+      "35 0 * * *"
+    ]
+  },
+  "vars": {
+    "GITHUB_REPOSITORY": "gechuan/dixweb",
+    "GITHUB_WORKFLOW_FILE": "daily-update.yml"
   }
 }
