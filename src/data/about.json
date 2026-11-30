@@ -1,11 +1,10 @@
 {
   "eyebrow": "ABOUT · 关于",
-  "title": "[待站长填写：一句话标题]",
+  "title": "先上手试试， 再看看能走到哪",
   "lede": "我是<em>Chuan</em>，Deep Into X 的作者。",
   "paragraphs": [
     "我在小宇宙做播客《翻书吧》，每周两期，每期拆一本经典好书，讲清楚书里的几个核心概念，再落到每天的生活里。",
-    "这个网站每天自动更新两样东西：「资讯」从上百个来源里筛出当天值得看的 AI 和科技新闻，「探索」跟踪 Hugging Face Papers、Product Hunt 和 GitHub Trending 上的新东西。",
-    "[待站长补充：职业背景 / 做事方式]"
+    "这个网站每天自动更新两样东西：「资讯」从上百个来源里筛出当天值得看的 AI 和科技新闻，「探索」跟踪 Hugging Face Papers、Product Hunt 和 GitHub Trending 上的新东西。"
   ],
   "doing": [
     {
@@ -29,7 +28,6 @@
       "text": "博客 blog.deepintox.com 筹备中，公众号「Deep Into X」。"
     }
   ],
-  "tags": [],
   "links": [
     {
       "label": "公众号 Deep Into X",
