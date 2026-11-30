@@ -4,13 +4,15 @@
       "name": "NSDR",
       "description": "非睡眠深度休息：中文语音引导，分 5 个阶段完成身体扫描和深度放松，10 分钟，离线可用。",
       "url": "https://nsdr.deepintox.com",
-      "badge": "离线可用"
+      "badge": "离线可用",
+      "image": "/assets/nsdr-preview-960.webp"
     },
     {
       "name": "字在",
       "description": "本地优先、所见即所得的 Markdown 编辑器：文件夹就是知识库，选中文字按 ⌘J 调用 AI，自带 Key，兼容 OpenAI、DeepSeek、GLM、Kimi、Ollama。无需账号，纯 .md 文件。",
       "url": "https://md.deepintox.com/",
-      "badge": "本地优先 · 开源"
+      "badge": "本地优先 · 开源",
+      "image": "/assets/md-preview-960.webp"
     }
   ]
 }

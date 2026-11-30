@@ -6,22 +6,14 @@ import podcast from '../data/podcast.json';
 import projects from '../data/projects.json';
 import rss from '../data/rss.json';
 import trends from '../data/trends.json';
-import { isoWeek, parseFlexibleDate, shortDate } from '../lib/dates';
+import { isoWeek, longDate, parseFlexibleDate, shortDate } from '../lib/dates';
 
-interface LinkEntry { date: string; tag: string; title: string; url: string; }
+interface LinkEntry { date: string; tag: string; title: string; url: string; isNew?: boolean; }
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const episodes = [...podcast.episodes].sort((a, b) => b.date.localeCompare(a.date));
 const latestEpisode = episodes[0];
 const recentEpisodes = episodes.slice(1, 1 + home.podcast.recentCount);
-const blogEntries = (home.blog?.entries ?? []) as LinkEntry[];
-const updatedAtDates = [
-  parseFlexibleDate(rss.date),
-  parseFlexibleDate(trends.updatedAt),
-  ...episodes.map((episode) => parseFlexibleDate(episode.date)),
-].filter(Boolean) as Date[];
-const latestUpdated = new Date(Math.max(...updatedAtDates.map((date) => date.getTime())));
-const latestUpdatedLabel = `${String(latestUpdated.getMonth() + 1).padStart(2, '0')}.${String(latestUpdated.getDate()).padStart(2, '0')}`;
 const now = Date.now();
 const displayFlexibleDate = (value: string) => {
   const parsed = parseFlexibleDate(value);
@@ -29,9 +21,10 @@ const displayFlexibleDate = (value: string) => {
   return `${String(parsed.getMonth() + 1).padStart(2, '0')}.${String(parsed.getDate()).padStart(2, '0')}`;
 };
 
+const heroMeta = `${longDate()} · Week ${isoWeek()} · 今日更新`;
 const rssEntries = rss.topics.slice(0, home.contents.perColumn).map((topic) => ({
   date: shortDate(rss.date),
-  tag: topic.items[0]?.category ?? '资讯',
+  tag: `资讯 · ${topic.items[0]?.category ?? '综合'}`,
   title: topic.title,
   url: `/rss#${topic.id}`,
   isNew: parseFlexibleDate(rss.date) ? now - parseFlexibleDate(rss.date)!.getTime() < 86400000 : false,
@@ -41,35 +34,40 @@ const trendEntries = trends.sources.slice(0, home.contents.perColumn).map((sourc
   const item = source.items[0];
   return {
     date: item?.date ? displayFlexibleDate(item.date) : displayFlexibleDate(trends.updatedAt),
-    tag: source.title,
+    tag: `探索 · ${source.title}`,
     title: item?.title ?? source.title,
     url: item?.href ?? source.href,
     isNew: now - (parseFlexibleDate(item?.date || trends.updatedAt)?.getTime() ?? 0) < 86400000,
   };
 });
 
-const thirdColumnTitle = blogEntries.length ? '博客' : '播客';
-const thirdEntries = blogEntries.length
-  ? blogEntries.slice(0, home.contents.perColumn)
-  : episodes.slice(0, home.contents.perColumn).map((episode, index) => ({
-      date: shortDate(episode.date),
-      tag: `第 ${episodes.length - index} 期`,
-      title: episode.title,
-      url: episode.url,
-      isNew: now - parseFlexibleDate(episode.date)!.getTime() < 86400000,
-    }));
-
-const columns = [
-  { title: '资讯', more: { label: '全部', href: '/rss' }, entries: rssEntries },
-  { title: '探索', more: { label: '全部', href: '/trends' }, entries: trendEntries },
-  { title: thirdColumnTitle, more: { label: '全部', href: blogEntries.length ? site.social.blog : '/podcast' }, entries: thirdEntries },
+const columns: Array<{
+  key: string;
+  title: string;
+  count: string;
+  more: { label: string; href: string };
+  entries: LinkEntry[];
+}> = [
+  {
+    key: 'rss',
+    title: '资讯',
+    count: `${rss.stats.sources_total} 源`,
+    more: { label: '查看全部资讯', href: '/rss' },
+    entries: rssEntries,
+  },
+  {
+    key: 'trends',
+    title: '探索',
+    count: `${trends.sources.length} 源`,
+    more: { label: '查看全部探索', href: '/trends' },
+    entries: trendEntries,
+  },
 ];
 
-const podcastProof = episodes.length >= 10 ? String(episodes.length) : '每周 2 期';
 const proof = [
-  { value: podcastProof, label: episodes.length >= 10 ? home.hero.proofLabels.podcast : '《翻书吧》', href: '/podcast' },
-  { value: String(rss.stats.sources_total), label: home.hero.proofLabels.rss, href: '/rss' },
-  { value: String(trends.sources.length), label: home.hero.proofLabels.trends, href: '/trends' },
+  { value: String(episodes.length), label: '期播客 · 每周两期', href: '/podcast' },
+  { value: String(rss.stats.sources_total), label: '个资讯源 · 每日更新', href: '/rss' },
+  { value: String(trends.sources.length), label: '个探索来源 · 每日更新', href: '/trends' },
 ];
 
 const nowData = {
@@ -103,41 +101,69 @@ const structuredData = [
 
 <Layout structuredData={structuredData}>
   <section class="hero">
-    <div class="wrap">
-      <h1 class="hero-title" set:html={home.hero.titleLines.join('<br>')} />
-      <div class="hero-foot">
-        <div>
-          <p class="hero-lede" set:html={home.hero.lede.replace(/<em>/g, '<span class="em">').replace(/<\/em>/g, '</span>')} />
-          <div class="cta">
-            <a class="btn primary" href={home.hero.primaryCta.href}>{home.hero.primaryCta.label}</a>
-            <a class="btn ghost" href={home.hero.secondaryCta.href}>{home.hero.secondaryCta.label}</a>
-          </div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="hero-meta">{heroMeta}</p>
+        <h1 class="hero-title" set:html={home.hero.titleLines.join('<br>')} />
+        <p class="hero-lede" set:html={home.hero.lede.replace(/<em>/g, '<span class="em">').replace(/<\/em>/g, '</span>')} />
+        <div class="cta">
+          <button class="btn primary" type="button" data-modal-open="follow">{home.hero.primaryCta.label}</button>
+          <a class="btn ghost" href={latestEpisode.url} {...external}>收听第 {episodes.length} 期</a>
         </div>
-        <ul class="proof">
-          {proof.map((item) => (
-            <li>
-              <a href={item.href} {...(item.href.startsWith('http') ? external : {})}>
-                <b class="latin">{item.value}</b>
-                <span>{item.label}</span>
-              </a>
-            </li>
-          ))}
-        </ul>
       </div>
+
+      <article class="hero-episode" aria-label={`最新一期：${latestEpisode.title}`}>
+        <picture>
+          <source type="image/webp" srcset="/assets/fanshuba-cover-480.webp 480w" sizes="(max-width: 860px) 96px, 160px" />
+          <img src="/assets/fanshuba-cover-960.webp" width="960" height="960" alt="《翻书吧》节目封面" />
+        </picture>
+        <div>
+          <p class="episode-meta">
+            <span>最新一期</span>
+            <span>第 {episodes.length} 期</span>
+            <time class="latin" datetime={latestEpisode.date}>{shortDate(latestEpisode.date)}</time>
+          </p>
+          <h2><a href={latestEpisode.url} {...external}>{latestEpisode.title}</a></h2>
+          <a class="episode-listen" href={latestEpisode.url} {...external}>在小宇宙收听 <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
+
+    <div class="wrap">
+      <ul class="proof">
+        {proof.map((item) => (
+          <li>
+            <a href={item.href} {...(item.href.startsWith('http') ? external : {})}>
+              <b class="latin">{item.value}</b>
+              <span>{item.label}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
     </div>
   </section>
 
-  <section class="section contents" aria-labelledby="contents-title">
+  <section class="section today" data-home-tabs aria-labelledby="contents-title">
     <div class="wrap">
       <header class="section-head">
-        <h2 id="contents-title">{home.contents.title}</h2>
+        <div>
+          <span class="kicker">Updated daily</span>
+          <h2 id="contents-title">{home.contents.title}</h2>
+        </div>
       </header>
+      <div class="today-tabs" aria-label="今日更新类型">
+        {columns.map((column, index) => (
+          <button type="button" data-home-tab={column.key} aria-pressed={index === 0 ? 'true' : 'false'}>
+            {column.title}
+          </button>
+        ))}
+      </div>
       <div class="columns">
         {columns.map((column) => (
-          <article class="column">
+          <article class="column today-panel" data-home-panel={column.key}>
             <header>
               <h3>{column.title}</h3>
-              <a class="more" href={column.more.href} {...(column.more.href.startsWith('http') ? external : {})}>全部</a>
+              <span class="column-count">{column.count}</span>
             </header>
             {column.entries.map((entry) => (
               <a class="entry" href={entry.url} {...(entry.url.startsWith('http') ? external : {})}>
@@ -148,6 +174,7 @@ const structuredData = [
                 <h4>{entry.title}</h4>
               </a>
             ))}
+            <a class="more more-bottom" href={column.more.href} {...(column.more.href.startsWith('http') ? external : {})}>{column.more.label}</a>
           </article>
         ))}
       </div>
@@ -161,7 +188,6 @@ const structuredData = [
           <span class="kicker">{home.podcast.kicker}</span>
           <h2 id="podcast-title">{home.podcast.titleLines[0]}<br />{home.podcast.titleLines[1]}</h2>
         </div>
-        <a class="more" href="/podcast">全部播客</a>
       </header>
       <div class="podcast-feature">
         <picture>
@@ -171,6 +197,7 @@ const structuredData = [
         <article>
           <div class="episode-meta">
             <span>最新一期</span>
+            <span>第 {episodes.length} 期</span>
             <time class="latin" datetime={latestEpisode.date}>{shortDate(latestEpisode.date)}</time>
             <span>{podcast.show.name}</span>
           </div>
@@ -178,7 +205,7 @@ const structuredData = [
           <p>{latestEpisode.summary}</p>
           <div class="host-row">
             {podcast.show.hosts.length > 0 && <span>主理人 · {podcast.show.hosts.join('、')}</span>}
-            <a class="btn primary" href={latestEpisode.url} {...external}>去小宇宙收听</a>
+            <a class="btn ghost" href={latestEpisode.url} {...external}>在小宇宙收听</a>
           </div>
         </article>
       </div>
@@ -192,6 +219,9 @@ const structuredData = [
             </span>
           </a>
         ))}
+      </div>
+      <div class="section-more">
+        <a class="more" href="/podcast">查看全部播客</a>
       </div>
     </div>
   </section>
@@ -208,11 +238,15 @@ const structuredData = [
         <div class="project-grid">
           {projects.items.map((project) => (
             <a class="project-card" href={project.url} {...external}>
-              <div>
+              {project.image && (
+                <span class="project-media">
+                  <img src={project.image} alt={`${project.name}截图`} loading="lazy" />
+                </span>
+              )}
+              <div class="project-heading">
                 <h3>{project.name}</h3>
                 {project.badge && <span class="badge">{project.badge}</span>}
               </div>
-              {project.image && <img src={project.image} alt={`${project.name}截图`} loading="lazy" />}
               <p>{project.description}</p>
               <span class="project-link">访问项目 <span aria-hidden="true">↗</span></span>
             </a>

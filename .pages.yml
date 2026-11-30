@@ -95,7 +95,7 @@ content:
               - { name: rss, label: 资讯说明, type: string }
               - { name: trends, label: 探索说明, type: string }
       - name: contents
-        label: 本期目录
+        label: 今日更新
         type: object
         fields:
           - { name: title, label: 标题, type: string }

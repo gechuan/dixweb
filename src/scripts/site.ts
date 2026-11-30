@@ -24,26 +24,79 @@ function initTheme() {
   });
 }
 
-function initNavbar() {
-  const mast = $('#mast');
-  const navbar = $('#navbar');
-  if (mast && navbar) {
-    new IntersectionObserver(([entry]) => {
-      navbar.classList.toggle('scrolled', !entry.isIntersecting);
-    }).observe(mast);
-  }
+let closeDrawerWithoutFocus: (() => void) | null = null;
 
-  const nav = $('[data-nav-scroll]');
-  if (!nav) return;
-  const update = () => {
-    const canScroll = nav.scrollWidth > nav.clientWidth;
-    const atEnd = nav.scrollLeft + nav.clientWidth >= nav.scrollWidth - 4;
-    nav.classList.toggle('can-scroll', canScroll);
-    nav.classList.toggle('at-end', atEnd);
+function initMobileDrawer() {
+  const layer = $('[data-drawer-layer]');
+  const toggle = $<HTMLButtonElement>('[data-drawer-toggle]');
+  if (!layer || !toggle) return;
+
+  const closeButton = $<HTMLButtonElement>('[data-drawer-close]', layer);
+  let opener: HTMLElement | null = null;
+
+  const setDrawer = (open: boolean, restoreFocus = true) => {
+    layer.hidden = !open;
+    toggle.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    if (open) {
+      opener = toggle;
+      requestAnimationFrame(() => closeButton?.focus());
+    } else if (restoreFocus) {
+      opener?.focus();
+      opener = null;
+    }
   };
-  nav.addEventListener('scroll', update, { passive: true });
-  window.addEventListener('resize', update);
-  update();
+
+  closeDrawerWithoutFocus = () => setDrawer(false, false);
+
+  toggle.addEventListener('click', () => {
+    const next = layer.hidden;
+    setDrawer(next);
+    if (next) track('menu-open');
+  });
+  $$<HTMLElement>('[data-drawer-close]', layer).forEach((element) => {
+    element.addEventListener('click', () => setDrawer(false));
+  });
+  $$('a[href]', layer).forEach((link) => {
+    link.addEventListener('click', () => setDrawer(false));
+  });
+  document.addEventListener('keydown', (event) => {
+    if (!layer.hidden && event.key === 'Escape') setDrawer(false);
+  });
+  window.matchMedia('(min-width: 860px)').addEventListener('change', (event) => {
+    if (event.matches) setDrawer(false, false);
+  });
+}
+
+function initHomeTabs() {
+  const section = $('[data-home-tabs]');
+  if (!section) return;
+
+  const buttons = $$<HTMLButtonElement>('[data-home-tab]', section);
+  const panels = $$<HTMLElement>('[data-home-panel]', section);
+  if (!buttons.length || !panels.length) return;
+
+  let active = buttons[0].dataset.homeTab ?? panels[0].dataset.homePanel ?? '';
+  const desktop = window.matchMedia('(min-width: 860px)');
+
+  const apply = () => {
+    buttons.forEach((button) => {
+      button.setAttribute('aria-pressed', String(button.dataset.homeTab === active));
+    });
+    panels.forEach((panel) => {
+      panel.hidden = desktop.matches ? false : panel.dataset.homePanel !== active;
+    });
+  };
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      active = button.dataset.homeTab ?? active;
+      apply();
+      track('home-tab-select', { tab: active });
+    });
+  });
+  desktop.addEventListener('change', apply);
+  apply();
 }
 
 function updateCurrentDates() {
@@ -98,6 +151,12 @@ function initModal(qr: { follow: string; reward: string }, social: { github: str
   let opener: HTMLElement | null = null;
 
   const open = (kind: ModalKind, from: HTMLElement) => {
+    const fromDrawer = Boolean(from.closest('[data-drawer-layer]'));
+    if (fromDrawer) {
+      closeDrawerWithoutFocus?.();
+      const toggle = $<HTMLButtonElement>('[data-drawer-toggle]');
+      if (toggle) from = toggle;
+    }
     opener = from;
     content.innerHTML = modalContent(kind, qr, social);
     layer.hidden = false;
@@ -174,7 +233,8 @@ function initFilters() {
 export function initSite() {
   const body = document.body;
   initTheme();
-  initNavbar();
+  initMobileDrawer();
+  initHomeTabs();
   updateCurrentDates();
   initModal(
     { follow: body.dataset.qrFollow || '', reward: body.dataset.qrReward || '' },
