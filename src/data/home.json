@@ -6,12 +6,7 @@
     ],
     "lede": "我是<em>Chuan</em>。我在《翻书吧》每周拆两本好书，每天把 AI 资讯和全球的新论文、新产品、新开源项目筛一遍，挑值得看的留在这里。",
     "primaryCta": {
-      "label": "订阅更新",
-      "href": "#subscribe"
-    },
-    "secondaryCta": {
-      "label": "收听最新一期",
-      "href": "/podcast"
+      "label": "订阅更新"
     },
     "proofLabels": {
       "podcast": "期《翻书吧》",
