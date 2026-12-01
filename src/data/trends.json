@@ -188,80 +188,70 @@
           "title": "elementalsouls/Claude-BugHunter",
           "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令，以及覆盖 24 类核心漏洞的 681 条公开报告模式，并附带企业身份与基础设施攻击矩阵。",
           "href": "https://github.com/elementalsouls/Claude-BugHunter",
-          "meta": "30,179 stars · Python",
-          "date": "Trending"
+          "meta": "30,179 stars · Python"
         },
         {
           "id": "github:obra/superpowers",
           "title": "obra/superpowers",
           "summary": "一套面向智能体的技能框架与软件开发方法论，强调可实际落地的工作方式，适合关注 agent 技能组织与开发流程设计的开发者参考。",
           "href": "https://github.com/obra/superpowers",
-          "meta": "330,810 stars · Shell",
-          "date": "Trending"
+          "meta": "330,810 stars · Shell"
         },
         {
           "id": "github:HKUDS/CLI-Anything",
           "title": "HKUDS/CLI-Anything",
           "summary": "项目主张让所有软件都具备 agent 原生能力，围绕 CLI-Hub 构建相关方案，适合研究命令行工具如何接入智能体工作流的场景。",
           "href": "https://github.com/HKUDS/CLI-Anything",
-          "meta": "68,820 stars · Python",
-          "date": "Trending"
+          "meta": "68,820 stars · Python"
         },
         {
           "id": "github:jingyaogong/minimind",
           "title": "jingyaogong/minimind",
           "summary": "一个从零训练 64M 小参数大模型的项目，宣称两小时即可完成训练，适合想低成本理解并动手实践 LLM 训练全流程的开发者。",
           "href": "https://github.com/jingyaogong/minimind",
-          "meta": "73,677 stars · Python",
-          "date": "Trending"
+          "meta": "73,677 stars · Python"
         },
         {
           "id": "github:cursor/plugins",
           "title": "cursor/plugins",
           "summary": "Cursor 的插件规范与官方插件集合，为希望扩展或集成 Cursor 能力的开发者提供插件定义和参考实现。",
           "href": "https://github.com/cursor/plugins",
-          "meta": "20,625 stars · TypeScript",
-          "date": "Trending"
+          "meta": "20,625 stars · TypeScript"
         },
         {
           "id": "github:firecrawl/firecrawl",
           "title": "firecrawl/firecrawl",
           "summary": "定位为让智能体更聪明的知识基础设施，把 agent 连接到网页，并接入名为 Alexandria 的资料库，适合需要为智能体补充外部知识的场景。",
           "href": "https://github.com/firecrawl/firecrawl",
-          "meta": "213,763 stars · TypeScript",
-          "date": "Trending"
+          "meta": "213,763 stars · TypeScript"
         },
         {
           "id": "github:nginx/nginx",
           "title": "nginx/nginx",
           "summary": "NGINX 开源版的官方代码仓库，是 Web 服务器、反向代理和负载均衡领域的核心项目，适合需要查阅源码或参与贡献的开发者。",
           "href": "https://github.com/nginx/nginx",
-          "meta": "34,015 stars · C",
-          "date": "Trending"
+          "meta": "34,015 stars · C"
         },
         {
           "id": "github:openvinotoolkit/openvino",
           "title": "openvinotoolkit/openvino",
           "summary": "OpenVINO 是一个开源工具包，用于优化和部署 AI 推理，适合在多种硬件上落地推理任务的工程场景。",
           "href": "https://github.com/openvinotoolkit/openvino",
-          "meta": "13,308 stars · C++",
-          "date": "Trending"
+          "meta": "13,308 stars · C++"
         },
         {
           "id": "github:cathrynlavery/diagram-design",
           "title": "cathrynlavery/diagram-design",
           "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码工具的编辑级图表设计资源，提供 52 种图表类型，输出自包含 HTML 与 SVG，强调摆脱 Mermaid 的粗糙观感。",
           "href": "https://github.com/cathrynlavery/diagram-design",
-          "meta": "76,216 stars · HTML",
-          "date": "Trending"
+          "meta": "76,216 stars · HTML"
         },
         {
           "id": "github:mvanhorn/last30days-skill",
           "title": "mvanhorn/last30days-skill",
           "summary": "一个 AI agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网页研究任意话题，再综合成有依据的摘要，适合做近期信息追踪与汇总。",
           "href": "https://github.com/mvanhorn/last30days-skill",
-          "meta": "78,224 stars · Python",
-          "date": "Trending"
+          "meta": "78,224 stars · Python"
         }
       ]
     }

@@ -48,7 +48,7 @@ const filters = [
                 <a class="project-card" href={item.href} {...external} data-category={source.id}>
                   <div>
                     <h3>{item.title}</h3>
-                    <span class="badge">{item.date}</span>
+                    {item.date && <span class="badge">{item.date}</span>}
                   </div>
                   <p>{item.summary}</p>
                   <span class="project-link">{item.meta} <span aria-hidden="true">↗</span></span>

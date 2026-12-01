@@ -343,7 +343,6 @@ async function fetchGitHubTrending() {
       summary: compactText(description?.[2] || 'GitHub daily trending repository.', 900),
       href,
       meta: meta || 'GitHub',
-      date: 'Trending',
     };
   }).filter(Boolean);
 
