@@ -204,12 +204,6 @@ html:not(.js) .today-tabs { display: none; }
 
 .platform-links { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
 .platform-links > a:not(.btn) { color: var(--ink-2); font-size: var(--fs-meta); text-decoration: underline; text-decoration-color: transparent; text-underline-offset: 4px; }
-.episode-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-top: 32px; border-top: 1px solid var(--rule); }
-.episode-list a { display: grid; grid-template-columns: 48px minmax(0, 1fr); gap: 12px; align-items: center; min-height: 64px; padding: 12px 0; }
-.episode-list a:nth-child(n + 3) { border-top: 1px solid var(--rule); }
-.episode-list > span:first-child { color: var(--ink-3); font-size: var(--fs-h3); }
-.episode-list b { display: block; color: var(--ink); font-size: var(--fs-body-s); font-weight: 600; line-height: 1.55; }
-.episode-list time { display: block; margin-top: 4px; color: var(--ink-3); font-size: var(--fs-meta); }
 
 /* Projects */
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
@@ -309,7 +303,7 @@ html:not(.js) .filter-tools, html:not(.js) [data-load-more] { display: none; }
 .source-group > header > div { min-width: 0; flex: 1; }
 .source-group h2 { font-size: var(--fs-h2); }
 .source-group > header > span { color: var(--ink-3); font-size: var(--fs-meta); }
-.trend-list { display: grid; margin-top: 16px; }
+.trend-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; margin-top: 16px; }
 .trend-item { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 20px; align-items: center; min-height: 88px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
 .trend-item > div { min-width: 0; }
 .trend-item h3 { font-family: var(--serif); font-size: var(--fs-h3); font-weight: 600; line-height: 1.45; }
@@ -400,8 +394,8 @@ html:not(.js) .filter-tools, html:not(.js) [data-load-more] { display: none; }
   .section-head { align-items: start; margin-bottom: 20px; }
   .section-head .more { margin-left: auto; }
   .topics-grid, .project-grid, .about-page, .episode-list { grid-template-columns: 1fr; }
-  .podcast-feature { grid-template-columns: 140px minmax(0, 1fr); gap: 20px; }
-  .podcast-feature picture { width: 140px; }
+  .podcast-feature { grid-template-columns: 96px minmax(0, 1fr); gap: 16px; }
+  .podcast-feature picture { width: 96px; }
   .platform-links { display: grid; grid-template-columns: 1fr; }
   .episode-card { grid-template-columns: 48px minmax(0, 1fr); gap: 12px; padding: 16px 0; }
   .project-card { padding-right: 18px; padding-left: 18px; }
