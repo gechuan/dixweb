@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年11月30日 16:57",
+  "updatedAt": "2026年12月1日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,83 +8,83 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2611.35081",
-          "title": "EponaX：真实世界世界-动作模型的训练与部署方案",
-          "summary": "EponaX 研究如何把世界-动作模型真正部署到实车上：在车载算力预算内处理多摄像头输入和长时程动态，并让规划器随轨迹假设变化检索对应证据。方法保留细粒度视觉证据，将环视观测压缩为紧凑多视图表示，并与语义对齐的结构化导航联合建模；训练时预测未来外观、几何和语义，部署时只保留轨迹通路。",
-          "href": "https://huggingface.co/papers/2611.35081",
-          "meta": "arXiv 2611.35081 · 81 upvotes",
-          "date": "11月30日"
-        },
-        {
-          "id": "huggingface:2611.24578",
-          "title": "BaseRSI：通过免训练内部化实现基础视觉语言模型的递归自我改进",
-          "summary": "BaseRSI 提出“递归脚手架内部化”思路：基础模型先改进围绕自身的提示与工具脚手架，再通过免训练权重编辑把脚手架带来的增益写进自身参数，并多轮迭代。配套的 ReGap 机制用每个 Transformer 块上脚手架造成的激活差异做监督，在低维子空间更新权重，试图解决增益停留在模型外、监督只看输出、编辑位置和强度预设不精确等问题。",
-          "href": "https://huggingface.co/papers/2611.24578",
-          "meta": "arXiv 2611.24578 · 68 upvotes",
-          "date": "11月30日"
-        },
-        {
-          "id": "huggingface:2611.36088",
-          "title": "LongWM-Bench：面向长时程交互的持久可导航世界基准",
-          "summary": "LongWM-Bench 用 300 个任务、目标 rollout 时长 60 至 180 秒来检验交互式世界模型能否在长时间使用中保持可靠。两套任务覆盖持续控制与重访记忆，结合自动视觉与运动测量以及逐场景检查表，评估视觉质量、时间一致性、重访保持、物理与因果有效性、相机响应等。对 12 个模型的评测显示，外观一致性相近的模型在重访保持上差异明显。",
-          "href": "https://huggingface.co/papers/2611.36088",
-          "meta": "arXiv 2611.36088 · 52 upvotes",
-          "date": "11月30日"
-        },
-        {
-          "id": "huggingface:2611.32172",
-          "title": "MediaStormBench-CameraLog：多模态模型能否识别相机的 Log 曲线？",
-          "summary": "MediaStormBench 是面向影视制作真实工作流的多模态基准，首个子集 CameraLogBench 聚焦素材导入和初调中的基础任务：在没有元数据时识别片段的 Log 曲线。相机用厂商定义的 Log 曲线压缩场景光量，曲线一旦在转码和交接中丢失，调色师只能逐条试曲线，选错会整体偏色。该基准考察模型能否仅从图像恢复曲线。",
-          "href": "https://huggingface.co/papers/2611.32172",
-          "meta": "arXiv 2611.32172 · 39 upvotes",
-          "date": "11月30日"
-        },
-        {
           "id": "huggingface:2611.37375",
           "title": "LightDecision-1：开放词表概率式多模态决策模型",
-          "summary": "LightDecision-1 是 4B 和 27B 的开放词表多模态 System-1 决策模型系列，可在单次前向中为一组可变自然语言选项输出概率分布，选项既可以是动作也可以是答案。骨干网络为每个选项单独分支并共享多模态状态与查询，排列等变注意力头联合比较选项，使重排不改变各选项概率，面向视觉智能体快速、场景落地的决策需求。",
+          "summary": "视觉智能体需要基于所见场景快速做出决策。现有System-1决策模型存在复用词表token破坏视觉语义、难以建模选项间交互且对顺序敏感、大选项集扩展性差等问题。LightDecision-1提供4B和27B两种规模，单次前向即可对可变数量的自然语言选项输出概率分布，并通过置换等变注意力头保证选项重排不改变各自概率。",
           "href": "https://huggingface.co/papers/2611.37375",
-          "meta": "arXiv 2611.37375 · 34 upvotes",
-          "date": "11月30日"
-        },
-        {
-          "id": "huggingface:2611.34703",
-          "title": "Maco-RL：用混合任务强化学习扩展智能体能力",
-          "summary": "Maco-RL 试图解决混合任务强化学习规模化时的稳定性、rollout 算力分配和持续扩展领域等难题。它用基于配额的调度器在多个任务域间异步 rollout，平衡梯度贡献并缓解离策略影响；同时引入 Tri-Buffer Sampling，按样本掌握程度分配算力，以维持前沿探索，目标是不为每个领域单独训练专家、也不需要额外蒸馏阶段。",
-          "href": "https://huggingface.co/papers/2611.34703",
-          "meta": "arXiv 2611.34703 · 29 upvotes",
-          "date": "11月30日"
-        },
-        {
-          "id": "huggingface:2611.34043",
-          "title": "WISER-RL：从单次演示出发的机器人“醒-睡”强化学习机制",
-          "summary": "WISER-RL 面向机器人仅凭一次人类演示学习控制、强化学习奖励反馈稀少的问题，构建“醒-睡”策略改进循环。醒着时 GPTDAgger 监测扩散策略采样动作的分歧，超过阈值就由冻结的 GPT 控制器借助检索经验继续回合；睡眠时 CAER 对比视觉匹配的成功轨迹，降低冲突动作窗口权重，再通过离线优势引导强化学习从成功和失败中学习。",
-          "href": "https://huggingface.co/papers/2611.34043",
-          "meta": "arXiv 2611.34043 · 25 upvotes",
+          "meta": "arXiv 2611.37375 · 46 upvotes",
           "date": "11月30日"
         },
         {
           "id": "huggingface:2611.36826",
-          "title": "教师信息更多，监督反而更不可靠：特权同策略蒸馏用于检索增强生成的实证分析",
-          "summary": "论文考察检索增强生成中的特权同策略蒸馏：给教师模型金标答案或支撑证据，是否一定带来更好监督。结果显示并非如此，在 HotpotQA 上添加金标证据使 F1 下降 2.05。作者用可达性、投影和兼容性解释这一反直觉现象：信息更多的教师更常选对答案，却可能给学生的答案 token 分配不兼容的信用。",
+          "title": "教师信息更多，监督反而更不可靠：检索增强生成中特权在线蒸馏的实证分析",
+          "summary": "在线蒸馏让教师为学生自己生成的回答打分，特权在线蒸馏还会向教师提供标准答案或支撑证据，直觉上信息越多监督越好。但研究发现相反现象：在三个完整开发集和三个随机种子上，加入标准证据并不能稳定提升效果，HotpotQA上F1反而下降2.05。作者从可达性、投影和兼容性角度解释这一反转。",
           "href": "https://huggingface.co/papers/2611.36826",
-          "meta": "arXiv 2611.36826 · 23 upvotes",
+          "meta": "arXiv 2611.36826 · 32 upvotes",
           "date": "11月30日"
         },
         {
-          "id": "huggingface:2611.36564",
-          "title": "LEAP：以 Lean 作为策略的可验证机器人控制",
-          "summary": "LEAP 主张先定义所有有效动作、再从中选一个，而不是先生成单个动作再到机器人上验证。语言模型智能体用 Lean 4 在共享物理定律库上写出任务的动作族，把目标、物理和本体约束与用户偏好分开；目标函数从集合中选出一个成员，机器人在移动前用精确区间算术乃至 Lean 内核按同一规格检查，检查范围仅限动作族声明的内容。",
-          "href": "https://huggingface.co/papers/2611.36564",
-          "meta": "arXiv 2611.36564 · 22 upvotes",
+          "id": "huggingface:2611.34646",
+          "title": "REE：面向AI智能体的科研入学考试",
+          "summary": "自主研究智能体正成为跨学科科学问题求解的新思路，评估这类能力需要开放式研究基准。REE包含100道开放式研究问题，覆盖五大科学领域和23个细分方向，每题均取自领域内活跃研究并经专家逐题审核。任务形式为迭代改进：智能体最多有12小时改进一个可运行的初始方案，结果与专家方案在统一尺度上比较。",
+          "href": "https://huggingface.co/papers/2611.34646",
+          "meta": "arXiv 2611.34646 · 30 upvotes",
           "date": "11月30日"
         },
         {
-          "id": "huggingface:2611.29912",
-          "title": "SuperNav-1.5：面向智能体导航系统的结构化空间记忆",
-          "summary": "SuperNav-1.5 针对跨会话、连续物体目标导航中的场景级记忆设计，指出稠密场景图会给多模态大模型带来推理和上下文开销，图文记录又难以直接转成可执行几何路线。系统由智能体构建结构化空间记忆：带智能体维护、地图锚定记忆节点的区域分割占据地图，可引导前往未访问区域并提供已知位置的可执行路线，还引入智能体引导的重定位支持多会话导航。",
-          "href": "https://huggingface.co/papers/2611.29912",
-          "meta": "arXiv 2611.29912 · 22 upvotes",
+          "id": "huggingface:2611.37561",
+          "title": "DMTP：借助MTP为块草稿提供更好的首个token",
+          "summary": "投机解码通过并行验证轻量草稿来加速大模型推理，但DFlash等并行块草稿器在严格从左到右验证下，首个候选被拒就会丢弃整块；原生多token预测模块首token准确率高，却因串行带来延迟。DMTP让原生MTP负责每块的首个token，并把其隐藏状态通过轻量残差注入DFlash的token嵌入，由DFlash并行生成后续内容，兼顾首token质量与并行效率。",
+          "href": "https://huggingface.co/papers/2611.37561",
+          "meta": "arXiv 2611.37561 · 22 upvotes",
+          "date": "11月30日"
+        },
+        {
+          "id": "huggingface:2611.36545",
+          "title": "KVAE-3.0：以潜空间对齐扩展tokenizer能力",
+          "summary": "潜扩散模型依赖连续表示取得多模态生成的最优结果，这类表示需保留原始数据分布特征、足够紧凑并适合去噪。KVAE-3.0给出音频、图像、视频三类tokenizer：KVAE-Audio-Stereo是48kHz立体声VAE，潜空间帧率50Hz，生成质量对比领先开源VAE胜率超70%；图像模型KVAE-2D-3.0在潜空间尺寸与FLUX.2-VAE相当的情况下取…",
+          "href": "https://huggingface.co/papers/2611.36545",
+          "meta": "arXiv 2611.36545 · 17 upvotes",
+          "date": "11月30日"
+        },
+        {
+          "id": "huggingface:2611.37359",
+          "title": "MemoRenderer：带几何对齐记忆的代码驱动生成式世界渲染",
+          "summary": "代码驱动的世界模型用编码智能体和引擎控制世界演化，视频模型负责合成外观，但仅靠持久世界状态无法保证流式渲染器近期上下文之外的外观一致。MemoRenderer引入几何对齐的视觉记忆：引擎提供的法线和实例图约束场景结构，世界坐标图与实例级规范坐标图建立跨视角和物体运动的表面对应，再据此检索历史patch作为记忆上下文，并用实例级记忆库去重历史观测。",
+          "href": "https://huggingface.co/papers/2611.37359",
+          "meta": "arXiv 2611.37359 · 17 upvotes",
+          "date": "11月30日"
+        },
+        {
+          "id": "huggingface:2611.37957",
+          "title": "MultiVerse：面向真实任务委托的可信工具使用基准",
+          "summary": "用户越来越多地把跨多个服务的复杂工具调用任务委托给智能体，这些请求常不完整或带约束，需要智能体主动澄清或遵循改变其常规行为的指令，且用户常通过Hermes、OpenClaw等端侧harness发起请求。MultiVerse模拟35个真实服务，支持多轮用户交互，评估基于指令的行为引导，并跨harness比较模型；同时区分智能体自身失败与基础设施、harnes…",
+          "href": "https://huggingface.co/papers/2611.37957",
+          "meta": "arXiv 2611.37957 · 16 upvotes",
+          "date": "11月30日"
+        },
+        {
+          "id": "huggingface:2611.37854",
+          "title": "ALV：从动作到语言再到视觉，逆向推进全身智能",
+          "summary": "视觉-语言-动作和世界-动作模型已推动机器人操作，但扩展到人形机器人面临全身演示稀缺、动作不完美影响平衡等困难。ALV主张从身体出发自底向上构建全身智能，按动作、语言、视觉的顺序渐进学习：先由追踪器验证的动作构建执行落地的动作空间，再训练语言条件流策略生成并持续重规划全身动作，最后引入视觉条件并在遥操作数据上后训练生成骨干。",
+          "href": "https://huggingface.co/papers/2611.37854",
+          "meta": "arXiv 2611.37854 · 16 upvotes",
+          "date": "11月30日"
+        },
+        {
+          "id": "huggingface:2611.37846",
+          "title": "Intrinsic Layers：统一非模态分层与本征分解，用于物体编辑和跨场景重插入",
+          "summary": "从单张图像提取可编辑物体资产，需要补全遮挡区域、解耦本征属性并去除物体对背景的影响。现有分层方法保留依赖环境的外观，逆向渲染通常只估计可见表面属性。作者提出IntrinsicPairs数据集，配对有物体和无物体场景并提供非模态本征标注；IntrinsicLayers用共享扩散Transformer和材质查询条件联合恢复前景、背景和完整本征层，配套Intri…",
+          "href": "https://huggingface.co/papers/2611.37846",
+          "meta": "arXiv 2611.37846 · 13 upvotes",
+          "date": "11月30日"
+        },
+        {
+          "id": "huggingface:2611.36484",
+          "title": "MeshAxiom：面向可编程世界的智能体原生3D基础栈",
+          "summary": "构建3D世界的智能体需要能通过代码检查、编辑和复用的资产，而TRELLIS.2、Pixal3D等稠密生成器从单图产出数十万到上百万三角面。MeshAxiom面向显式低多边形网格，其几何后端MeshAxiom-Base根据单图和目标面数生成顶点与三角面，训练数据为60万个面数低于2万的真实Unreal Engine资产。在500个物体的开发集上，请求2K、4…",
+          "href": "https://huggingface.co/papers/2611.36484",
+          "meta": "arXiv 2611.36484 · 13 upvotes",
           "date": "11月30日"
         }
       ]
@@ -97,80 +97,80 @@
       "items": [
         {
           "id": "producthunt:1336340",
-          "title": "面向 Google Ads 的 Parallel AI",
-          "summary": "一款帮助广告主更安全地管理 Google Ads 的工具，主打审计、搭建和运行广告系列，避免无效花费。适合需要控制投放风险、减少预算浪费的营销团队。",
+          "title": "Google Ads 并行 AI 助手",
+          "summary": "面向 Google Ads 的 AI 工具，主打在安全前提下审计、搭建并运行广告系列，减少无效广告支出。适合需要控制投放风险、又希望借助 AI 提效的广告运营场景。",
           "href": "https://www.producthunt.com/products/parallel-4",
           "meta": "Maker · Gregory Charles",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336320",
-          "title": "6:30",
-          "summary": "一款把计算器和闹钟结合起来的工具，输入时间计算后可直接设置闹钟。适合需要按计算结果快速设定提醒的场景，减少手动切换应用的麻烦。",
+          "title": "6:30 闹钟计算器",
+          "summary": "一款把计算与闹钟结合的工具，用户算出时间后可直接设定闹钟，省去手动换算和另设提醒的步骤。适合需要按倒推时间起床或安排日程的人。",
           "href": "https://www.producthunt.com/products/6-30",
           "meta": "Maker · Narasimha Teja Reddy",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336294",
-          "title": "Afterbuzz",
-          "summary": "一款咖啡因追踪工具，可估算睡前体内还剩多少咖啡因。适合关注睡眠质量、想了解咖啡因摄入对休息影响的人群。",
+          "title": "Afterbuzz 咖啡因追踪",
+          "summary": "追踪咖啡因摄入，并估算到睡前体内还剩多少，帮助用户判断当下这杯是否会影响睡眠。适合对咖啡因敏感或想调整饮用时间的人。",
           "href": "https://www.producthunt.com/products/afterbuzz",
           "meta": "Maker · Melody S",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336200",
-          "title": "HeyDot",
-          "summary": "通过说出“Hey”加上你的 dot 名称来唤醒 ChatGPT，提供一种更自然的语音交互入口。适合希望免手动操作、快速调用 AI 的使用场景。",
+          "title": "HeyDot 语音唤醒 ChatGPT",
+          "summary": "通过说出“Hey”加上设备名称来唤醒 ChatGPT，把语音助手式的交互带到日常使用中。适合希望免手动、用语音快速调用 AI 的场景。",
           "href": "https://www.producthunt.com/products/heydot",
           "meta": "Maker · Thanin Kongkiatsophon",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336180",
-          "title": "Dekho UI Models",
-          "summary": "面向桌面代理的端侧图标识别模型，可在本地完成界面元素识别。适合需要隐私保护、低延迟响应的桌面自动化场景。",
+          "title": "Dekho UI 端侧图标识别模型",
+          "summary": "面向桌面智能体的一组端侧图标识别模型，可在本地识别界面图标，减少对云端服务的依赖。适合构建桌面自动化或 UI 理解类工具的开发场景。",
           "href": "https://www.producthunt.com/products/dekho-ui-models",
           "meta": "Maker · Shikhar Srivastava",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336114",
-          "title": "August Cyber",
-          "summary": "一款帮助发现并修复软件中真实安全漏洞的工具。适合开发团队在交付前排查安全隐患，提升代码和产品的安全性。",
+          "title": "August Cyber 安全漏洞排查",
+          "summary": "帮助发现并修复软件中真实存在的安全漏洞，定位实际问题而非泛泛扫描。适合开发团队在发布前做安全检查和修复跟进。",
           "href": "https://www.producthunt.com/products/august-cyber",
           "meta": "Maker · Dharit Gabani",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336088",
-          "title": "nullfar",
-          "summary": "基于加密 WebRTC 的浏览器视频通话工具，无需复杂配置即可发起通话。适合追求快速上手和通信加密的小型团队或个人使用。",
+          "title": "nullfar 加密浏览器视频通话",
+          "summary": "基于加密 WebRTC 的浏览器视频通话工具，无需安装或复杂配置即可发起通话。适合需要快速、私密沟通的小团队或临时会议场景。",
           "href": "https://www.producthunt.com/products/nullfar",
           "meta": "Maker · Bohdan Bondarchuk",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336083",
-          "title": "Kogvio 2.0",
-          "summary": "一款系统级 AI 视觉副驾驶，可在整个操作系统范围内提供视觉辅助。适合需要跨应用获取屏幕信息并即时获得 AI 帮助的用户。",
+          "title": "Kogvio 2.0 系统级 AI 视觉助手",
+          "summary": "一款覆盖整个系统的 AI 视觉副驾驶，可结合屏幕内容提供辅助。适合需要在多个应用间获得视觉理解与操作支持的用户。",
           "href": "https://www.producthunt.com/products/kogvio",
           "meta": "Maker · Harshit Kataria",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1336061",
-          "title": "not24get.me",
-          "summary": "新增页面存档副本、死链检测和 AI 搜索功能，帮助用户保存和检索网页内容。适合需要长期留存资料、避免链接失效的研究和收藏场景。",
+          "title": "not24get.me 链接存档与检查",
+          "summary": "在原有功能上新增页面存档副本、死链检查和 AI 搜索，帮助用户保存并找回网页内容。适合做资料收集、引用管理或长期维护链接的人。",
           "href": "https://www.producthunt.com/products/not24get",
           "meta": "Maker · Andrei Petrov",
           "date": "11月30日"
         },
         {
           "id": "producthunt:1335970",
-          "title": "Velocity CMS",
-          "summary": "一款面向 Astro 的开源 CMS，支持页面内编辑并内置 CRM。适合希望用 Astro 建站、同时需要内容管理和客户关系管理的团队。",
+          "title": "Velocity CMS 开源内容管理系统",
+          "summary": "面向 Astro 的开源 CMS，支持页面内直接编辑，并内置 CRM 功能。适合希望用 Astro 建站、又需要可视化编辑和客户管理的团队。",
           "href": "https://www.producthunt.com/products/velocity-cms",
           "meta": "Maker · Michael Froseth",
           "date": "11月30日"
@@ -186,81 +186,81 @@
         {
           "id": "github:elementalsouls/Claude-BugHunter",
           "title": "elementalsouls/Claude-BugHunter",
-          "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令，以及覆盖 24 类核心漏洞的 681 条已披露报告模式，并附带企业身份与基础设施攻击矩阵。适合安全研究人员参考其技能组织方式和漏洞模式沉淀。",
+          "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令，以及覆盖 24 类核心漏洞的 681 条公开报告模式，并附带企业身份与基础设施攻击矩阵。",
           "href": "https://github.com/elementalsouls/Claude-BugHunter",
-          "meta": "29,149 stars · Python",
+          "meta": "30,179 stars · Python",
           "date": "Trending"
         },
         {
           "id": "github:obra/superpowers",
           "title": "obra/superpowers",
-          "summary": "一套面向智能体的技能框架与软件开发方法论。项目强调可实际落地的工作流，而非单纯提示词集合，适合想为编码智能体建立结构化技能体系、规范开发流程的开发者了解。",
+          "summary": "一套面向智能体的技能框架与软件开发方法论，强调可实际落地的工作方式，适合关注 agent 技能组织与开发流程设计的开发者参考。",
           "href": "https://github.com/obra/superpowers",
-          "meta": "330,196 stars · Shell",
+          "meta": "330,810 stars · Shell",
           "date": "Trending"
         },
         {
           "id": "github:HKUDS/CLI-Anything",
           "title": "HKUDS/CLI-Anything",
-          "summary": "主打让所有软件都具备智能体原生能力的项目，围绕 CLI-Hub 组织相关能力。适合关注智能体如何通过命令行接口操作现有软件、扩展工具调用范围的开发者参考。",
+          "summary": "项目主张让所有软件都具备 agent 原生能力，围绕 CLI-Hub 构建相关方案，适合研究命令行工具如何接入智能体工作流的场景。",
           "href": "https://github.com/HKUDS/CLI-Anything",
-          "meta": "68,455 stars · Python",
+          "meta": "68,820 stars · Python",
           "date": "Trending"
         },
         {
           "id": "github:jingyaogong/minimind",
           "title": "jingyaogong/minimind",
-          "summary": "一个从零训练 64M 参数小模型的实践项目，宣称两小时即可完成训练。适合想低成本理解大模型训练全流程、动手跑通数据与训练脚本的学习者作为入门材料。",
+          "summary": "一个从零训练 64M 小参数大模型的项目，宣称两小时即可完成训练，适合想低成本理解并动手实践 LLM 训练全流程的开发者。",
           "href": "https://github.com/jingyaogong/minimind",
-          "meta": "73,287 stars · Python",
+          "meta": "73,677 stars · Python",
           "date": "Trending"
         },
         {
           "id": "github:cursor/plugins",
           "title": "cursor/plugins",
-          "summary": "Cursor 的插件规范与官方插件集合。适合想为 Cursor 开发扩展、或了解其插件接口设计与官方示例实现的开发者查阅。",
+          "summary": "Cursor 的插件规范与官方插件集合，为希望扩展或集成 Cursor 能力的开发者提供插件定义和参考实现。",
           "href": "https://github.com/cursor/plugins",
-          "meta": "20,480 stars · TypeScript",
+          "meta": "20,625 stars · TypeScript",
           "date": "Trending"
         },
         {
           "id": "github:firecrawl/firecrawl",
           "title": "firecrawl/firecrawl",
-          "summary": "面向智能体的知识基础设施，提供搜索、抓取能力，并可通过统一 API 访问 550 多个数据提供方。适合需要为智能体补充外部网页与数据来源的开发者评估其接入方式。",
+          "summary": "定位为让智能体更聪明的知识基础设施，把 agent 连接到网页，并接入名为 Alexandria 的资料库，适合需要为智能体补充外部知识的场景。",
           "href": "https://github.com/firecrawl/firecrawl",
-          "meta": "213,254 stars · TypeScript",
+          "meta": "213,763 stars · TypeScript",
           "date": "Trending"
         },
         {
           "id": "github:nginx/nginx",
           "title": "nginx/nginx",
-          "summary": "NGINX 开源版的官方代码仓库。适合需要查阅源码、跟踪版本变化或参与问题反馈的运维与后端开发者关注。",
+          "summary": "NGINX 开源版的官方代码仓库，是 Web 服务器、反向代理和负载均衡领域的核心项目，适合需要查阅源码或参与贡献的开发者。",
           "href": "https://github.com/nginx/nginx",
-          "meta": "33,927 stars · C",
+          "meta": "34,015 stars · C",
           "date": "Trending"
         },
         {
           "id": "github:openvinotoolkit/openvino",
           "title": "openvinotoolkit/openvino",
-          "summary": "OpenVINO 是用于优化和部署 AI 推理的开源工具包。适合关注模型在多种硬件上推理部署、希望了解其优化与运行流程的开发者参考。",
+          "summary": "OpenVINO 是一个开源工具包，用于优化和部署 AI 推理，适合在多种硬件上落地推理任务的工程场景。",
           "href": "https://github.com/openvinotoolkit/openvino",
-          "meta": "13,218 stars · C++",
+          "meta": "13,308 stars · C++",
           "date": "Trending"
         },
         {
           "id": "github:cathrynlavery/diagram-design",
           "title": "cathrynlavery/diagram-design",
-          "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码工具的编辑级图表设计技能，支持 52 种图表类型，输出自包含 HTML 与 SVG。项目明确拒绝阴影效果和 Mermaid 式粗糙图表，适合对文档配图质量有要求的团队。",
+          "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码工具的编辑级图表设计资源，提供 52 种图表类型，输出自包含 HTML 与 SVG，强调摆脱 Mermaid 的粗糙观感。",
           "href": "https://github.com/cathrynlavery/diagram-design",
-          "meta": "75,768 stars · HTML",
+          "meta": "76,216 stars · HTML",
           "date": "Trending"
         },
         {
           "id": "github:mvanhorn/last30days-skill",
           "title": "mvanhorn/last30days-skill",
-          "summary": "一个 AI 智能体技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网页研究任意话题，再综合成有依据的摘要。适合需要快速汇总近期多方讨论、做话题追踪的使用场景。",
+          "summary": "一个 AI agent 技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网页研究任意话题，再综合成有依据的摘要，适合做近期信息追踪与汇总。",
           "href": "https://github.com/mvanhorn/last30days-skill",
-          "meta": "77,776 stars · Python",
+          "meta": "78,224 stars · Python",
           "date": "Trending"
         }
       ]
