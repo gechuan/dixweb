@@ -89,13 +89,13 @@ const navItems = site.nav.map((item) => ({
               aria-current={isCurrent(item.href) ? 'page' : undefined}
               {...(item.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
             >
-              {item.label}{item.external && <span className="external-mark" aria-hidden="true">↗</span>}
+              {item.label}{item.external && <span class="external-mark" aria-hidden="true">↗</span>}
             </a>
           ))}
         </nav>
 
         <div class="header-actions">
-          <button class="btn primary header-subscribe" type="button" data-modal-open="follow">订阅</button>
+          <button class="btn ghost header-subscribe" type="button" data-modal-open="follow">订阅</button>
           <button class="icon-button" type="button" data-theme-toggle aria-label="切换深浅主题" title="切换深浅主题">
             <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"></path></svg>
             <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
@@ -126,7 +126,7 @@ const navItems = site.nav.map((item) => ({
                   aria-current={isCurrent(item.href) ? 'page' : undefined}
                   {...(item.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
                 >
-                  {item.label}{item.external && <span className="external-mark" aria-hidden="true">↗</span>}
+                  {item.label}{item.external && <span class="external-mark" aria-hidden="true">↗</span>}
                 </a>
               </li>
             ))}
@@ -160,7 +160,7 @@ const navItems = site.nav.map((item) => ({
             <li><a href="/trends">探索</a></li>
             <li><a href="/podcast">播客</a></li>
             <li><a href="/projects">项目</a></li>
-            <li><a href={site.social.blog} target="_blank" rel="noopener noreferrer">{site.social.blogLabel} <span aria-hidden="true">↗</span></a></li>
+            <li><a href={site.social.blog} target="_blank" rel="noopener noreferrer">{site.social.blogLabel}</a></li>
           </ul>
         </nav>
         <nav aria-label="关于链接">
@@ -178,7 +178,6 @@ const navItems = site.nav.map((item) => ({
           <span>{site.footer.copyright}</span>
           <nav class="foot-subscribe" aria-label="订阅方式">
             <span>订阅：</span>
-            <a href="/rss">RSS</a>
             <a href={podcast.show.platforms[0]?.url ?? latestEpisode?.url} target="_blank" rel="noopener noreferrer">小宇宙</a>
             <button type="button" data-modal-open="follow">公众号</button>
           </nav>

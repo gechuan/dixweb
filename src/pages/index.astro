@@ -124,7 +124,7 @@ const structuredData = [
             <time class="latin" datetime={latestEpisode.date}>{shortDate(latestEpisode.date)}</time>
           </p>
           <h2><a href={latestEpisode.url} {...external}>{latestEpisode.title}</a></h2>
-          <a class="episode-listen" href={latestEpisode.url} {...external}>在小宇宙收听 <span aria-hidden="true">↗</span></a>
+          <a class="episode-listen" href={latestEpisode.url} {...external}>在小宇宙收听</a>
         </div>
       </article>
     </div>
@@ -237,7 +237,7 @@ const structuredData = [
         </header>
         <div class="project-grid">
           {projects.items.map((project) => (
-            <a class="project-card" href={project.url} {...external}>
+            <a class="project-card" href={project.url} {...external} aria-label={`访问 ${project.name}`} title={`在新窗口打开 · ${project.name}`}>
               {project.image && (
                 <span class="project-media">
                   <img src={project.image} alt={`${project.name}截图`} loading="lazy" />
@@ -248,9 +248,12 @@ const structuredData = [
                 {project.badge && <span class="badge">{project.badge}</span>}
               </div>
               <p>{project.description}</p>
-              <span class="project-link">访问项目 <span aria-hidden="true">↗</span></span>
+              <span class="project-link">访问项目</span>
             </a>
           ))}
+        </div>
+        <div class="section-more">
+          <a class="more" href="/projects">查看全部项目</a>
         </div>
       </div>
     </section>

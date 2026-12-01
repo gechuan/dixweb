@@ -1,0 +1,48 @@
+---
+import Layout from '../layouts/Layout.astro';
+import site from '../data/site.json';
+import home from '../data/home.json';
+import projects from '../data/projects.json';
+
+const external = { target: '_blank', rel: 'noopener noreferrer' };
+---
+
+<Layout
+  title={`项目 · ${site.brand}`}
+  description="Chuan 自己用得上、顺手做出来的小工具：NSDR 与字在。"
+  image="/assets/og-projects-1200x630.webp"
+>
+  <header class="page-head">
+    <div class="wrap">
+      <div class="sec-eyebrow"><span class="dot"></span>PROJECTS · 项目</div>
+      <h1>自己做的东西</h1>
+      <div class="prose page-intro"><p>{home.projects.titleLines.join('')}</p></div>
+      <p class="page-stats"><span><b class="latin">{projects.items.length}</b> 个项目</span></p>
+      <div class="page-cta">
+        <button class="btn primary" type="button" data-modal-open="follow">订阅更新</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-section">
+    <div class="wrap">
+      <div class="project-grid">
+        {projects.items.map((project) => (
+          <a class="project-card" href={project.url} {...external} aria-label={`访问 ${project.name}`} title={`在新窗口打开 · ${project.name}`}>
+            {project.image && (
+              <span class="project-media">
+                <img src={project.image} alt={`${project.name}截图`} loading="lazy" />
+              </span>
+            )}
+            <div class="project-heading">
+              <h2>{project.name}</h2>
+              {project.badge && <span class="badge">{project.badge}</span>}
+            </div>
+            <p>{project.description}</p>
+            <span class="project-link">访问项目</span>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+</Layout>

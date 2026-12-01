@@ -2,6 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import site from '../data/site.json';
 import rss from '../data/rss.json';
+import { shortDate } from '../lib/dates';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const seen = new Set<string>();
@@ -11,15 +12,20 @@ const stream = rss.stream.filter((item) => {
   seen.add(key);
   return true;
 });
+const initialLimit = 30;
+const initialStream = stream.slice(0, initialLimit);
+const remainingStream = stream.slice(initialLimit);
 const categories = new Map<string, number>();
 stream.forEach((item) => categories.set(item.category, (categories.get(item.category) ?? 0) + 1));
 const filters = [
   { key: 'all', label: '全部', count: stream.length },
   ...Array.from(categories, ([key, count]) => ({ key, label: key, count })),
 ];
+const searchValue = (item: (typeof stream)[number]) =>
+  `${item.zh_title} ${item.orig_title} ${item.source} ${item.category}`;
 ---
 
-<Layout title={`资讯 · ${site.brand}`} description={`每日 AI 资讯：从 ${rss.stats.sources_total} 个信源里整理当天值得看的内容。`}>
+<Layout title={`资讯 · ${site.brand}`} description={`每日 AI 资讯：从 ${rss.stats.sources_total} 个信源里整理当天值得看的内容。`} image="/assets/og-rss-1200x630.webp">
   <header class="page-head">
     <div class="wrap">
       <div class="sec-eyebrow"><span class="dot"></span>NEWS · 资讯</div>
@@ -30,19 +36,28 @@ const filters = [
         <span><b class="latin">{rss.stats.sources_returned}</b> 个当日更新</span>
         <span><b class="latin" data-project-count>{stream.length}</b> 条入选</span>
       </p>
+      <div class="page-cta">
+        <button class="btn primary" type="button" data-modal-open="follow">订阅更新</button>
+      </div>
     </div>
   </header>
 
   <section class="page-section" id="headline">
     <div class="wrap">
       <div class="sec-eyebrow"><span class="dot"></span>HEADLINE · 今日头条</div>
-      <h2 class="headline">{rss.headline}</h2>
+      <p class="headline page-lead">{rss.headline}</p>
     </div>
   </section>
 
   <section class="page-section" id="topics">
     <div class="wrap">
-      <div class="sec-eyebrow"><span class="dot"></span>TOPICS · 今日话题</div>
+      <div class="section-head">
+        <div>
+          <div class="sec-eyebrow"><span class="dot"></span>TOPICS · 今日话题</div>
+          <h2>今日话题</h2>
+        </div>
+        <a class="more" href="#stream">浏览全部更新</a>
+      </div>
       <div class="topics-grid">
         {rss.topics.map((topic) => (
           <article class="topic-card" id={topic.id}>
@@ -50,7 +65,7 @@ const filters = [
             <p>{topic.summary}</p>
             <p class="topic-sources">
               <b class="latin">{topic.items.length}</b> 个来源
-              {topic.items.map((item) => <a href={item.link} {...external} title={item.zh_title}>{item.source}</a>)}
+              {topic.items.map((item) => <a href={item.link} {...external}>{item.source}</a>)}
             </p>
           </article>
         ))}
@@ -65,26 +80,61 @@ const filters = [
           <div class="sec-eyebrow"><span class="dot"></span>STREAM · 时间流</div>
           <h2>全部更新</h2>
         </div>
+        <a class="more" href="#topics">回到今日话题</a>
       </div>
-      <div class="filter-bar" data-project-filters role="toolbar" aria-label="按类别筛选">
-        {filters.map((filter, index) => (
-          <button type="button" class={index === 0 ? 'chip active' : 'chip'} data-filter={filter.key} aria-pressed={index === 0 ? 'true' : 'false'}>
-            {filter.label} <span class="latin">{filter.count}</span>
-          </button>
-        ))}
+
+      <div class="filter-tools" data-project-filters>
+        <label class="filter-search">
+          <span class="sr-only">搜索资讯</span>
+          <input type="search" data-filter-search placeholder="搜索标题、来源或类别" autocomplete="off" />
+        </label>
+        <div class="filter-bar" role="toolbar" aria-label="按类别筛选">
+          {filters.map((filter, index) => (
+            <button type="button" class={index === 0 ? 'chip active' : 'chip'} data-filter={filter.key} aria-pressed={index === 0 ? 'true' : 'false'}>
+              {filter.label} <span class="latin">{filter.count}</span>
+            </button>
+          ))}
+        </div>
       </div>
+
+      <p class="filter-status" aria-live="polite">
+        符合条件 <b class="latin" data-filter-count>{stream.length}</b> 条 · 已显示 <b class="latin" data-filter-visible>{initialStream.length}</b> 条
+      </p>
+
       <div data-project-grid>
-        <div class="reading-list">
-          {stream.map((item) => (
-            <a class="reader-item" href={item.link} {...external} data-category={item.category}>
-              <span class="reader-date">{item.source}</span>
+        <div class="reading-list" data-filter-items>
+          {initialStream.map((item) => (
+            <a class="reader-item" href={item.link} {...external} data-category={item.category} data-search={searchValue(item)}>
+              <time class="reader-date" datetime={rss.date}>{shortDate(rss.date)}</time>
               <span class="reader-body">
                 <strong>{item.zh_title}</strong>
+                <small class="reader-meta">{item.category} · {item.source}</small>
                 {item.orig_title !== item.zh_title && <small>{item.orig_title}</small>}
               </span>
-              <span class="reader-arrow" aria-hidden="true">→</span>
             </a>
           ))}
+        </div>
+
+        <template data-filter-template>
+          {remainingStream.map((item) => (
+            <a class="reader-item" href={item.link} {...external} data-category={item.category} data-search={searchValue(item)}>
+              <time class="reader-date" datetime={rss.date}>{shortDate(rss.date)}</time>
+              <span class="reader-body">
+                <strong>{item.zh_title}</strong>
+                <small class="reader-meta">{item.category} · {item.source}</small>
+                {item.orig_title !== item.zh_title && <small>{item.orig_title}</small>}
+              </span>
+            </a>
+          ))}
+        </template>
+
+        <div class="filter-empty" data-filter-empty hidden>
+          <p>没有符合条件的内容。</p>
+          <button class="btn ghost" type="button" data-filter-clear>清除筛选</button>
+        </div>
+
+        <div class="section-more">
+          <button class="btn ghost" type="button" data-load-more>加载更多</button>
         </div>
       </div>
     </div>

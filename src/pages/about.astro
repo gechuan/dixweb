@@ -8,7 +8,7 @@ const updated = isoDate();
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 ---
 
-<Layout title={`关于 · ${site.brand}`} description={about.lede.replace(/<[^>]*>/g, '')}>
+<Layout title={`关于 · ${site.brand}`} description={about.lede.replace(/<[^>]*>/g, '')} image="/assets/og-about-1200x630.webp">
   <header class="page-head">
     <div class="wrap">
       <div class="sec-eyebrow"><span class="dot"></span>{about.eyebrow}</div>
@@ -27,22 +27,30 @@ const external = { target: '_blank', rel: 'noopener noreferrer' };
 
         <section class="doing">
           <div class="sec-eyebrow"><span class="dot"></span>DOING · 我在做什么</div>
-          {about.doing.map((item) => (
-            <p><strong>{item.label}</strong><span set:html={item.text} /></p>
-          ))}
+          <dl class="doing-list">
+            {about.doing.map((item) => (
+              <div class="doing-item">
+                <dt>{item.label}</dt>
+                <dd set:html={item.text} />
+              </div>
+            ))}
+          </dl>
         </section>
       </div>
 
       <aside class="contact-card">
         <h2>合作与联系</h2>
+        <img class="qr-image about-qr" src="/assets/qr-follow.png" width="220" height="220" alt="公众号 Deep Into X 二维码" loading="lazy" />
+        <p class="qr-note">扫码关注公众号「Deep Into X」</p>
         <div class="links">
           {about.links.map((link) =>
             link.action === 'follow' ? (
-              <button type="button" data-modal-open="follow">{link.label}</button>
+              <button class="btn ghost" type="button" data-modal-open="follow">{link.label}</button>
             ) : (
-              <a href={link.href} {...external}>{link.label}</a>
+              <a class="btn ghost" href={link.href} {...external}>{link.label}</a>
             )
           )}
+          {site.features.reward && <button class="btn ghost" type="button" data-modal-open="reward">打赏支持</button>}
         </div>
         <p>欢迎就播客、项目和内容合作联系我。</p>
       </aside>

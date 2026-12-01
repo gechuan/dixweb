@@ -1,6 +1,6 @@
 {
   "eyebrow": "ABOUT · 关于",
-  "title": "先上手试试， 再看看能走到哪",
+  "title": "关于 Chuan",
   "lede": "我是<em>Chuan</em>，Deep Into X 的作者。",
   "paragraphs": [
     "我在小宇宙做播客《翻书吧》，每周两期，每期拆一本经典好书，讲清楚书里的几个核心概念，再落到每天的生活里。",
@@ -13,7 +13,7 @@
     },
     {
       "label": "做东西",
-      "text": "做自己用得上的小工具，比如<a href=\"https://nsdr.deepintox.com\">深度休息 NSDR</a>和<a href=\"https://solar-violet-4xkk.here.now/\">Markdown Editor</a>。"
+      "text": "做自己用得上的小工具，比如<a href=\"https://nsdr.deepintox.com\" target=\"_blank\" rel=\"noopener noreferrer\">深度休息 NSDR</a>和<a href=\"https://md.deepintox.com/\" target=\"_blank\" rel=\"noopener noreferrer\">字在</a>。"
     },
     {
       "label": "资讯",
@@ -25,7 +25,7 @@
     },
     {
       "label": "写作",
-      "text": "博客 blog.deepintox.com 筹备中，公众号「Deep Into X」。"
+      "text": "博客 <a href=\"https://blog.deepintox.com\" target=\"_blank\" rel=\"noopener noreferrer\">blog.deepintox.com</a> 已上线，公众号「Deep Into X」。"
     }
   ],
   "links": [

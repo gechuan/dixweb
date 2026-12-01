@@ -7,6 +7,15 @@ function track(event: string, data?: Record<string, unknown>) {
   (window as any).umami?.track?.(event, data);
 }
 
+function initExternalLinks() {
+  $$('a[target="_blank"]').forEach((link) => {
+    const label = link.textContent?.replace(/[\n\r]+/g, ' ').replace(/\s+/g, ' ').trim();
+    if (!label) return;
+    if (!link.hasAttribute('aria-label')) link.setAttribute('aria-label', `${label}（新窗口）`);
+    if (!link.hasAttribute('title')) link.setAttribute('title', `在新窗口打开 · ${label}`);
+  });
+}
+
 function currentTheme(): 'light' | 'dark' {
   const saved = document.documentElement.dataset.theme;
   if (saved === 'dark' || saved === 'light') return saved;
@@ -192,47 +201,87 @@ function initModal(qr: { follow: string; reward: string }, social: { github: str
 }
 
 function initFilters() {
-  const bar = $('[data-project-filters]');
-  if (!bar) return;
-  const items = $$<HTMLElement>('[data-project-grid] [data-category]');
-  const groups = $$<HTMLElement>('[data-project-group]');
-  const countElement = $('[data-project-count]');
+  const root = $('[data-project-filters]');
+  const container = $('[data-filter-items]');
+  if (!root || !container) return;
 
-  const apply = (key: string) => {
-    $$<HTMLButtonElement>('[data-filter]', bar).forEach((button) => {
-      const active = button.dataset.filter === key;
-      button.setAttribute('aria-pressed', String(active));
-      button.classList.toggle('active', active);
-    });
-    let visible = 0;
-    items.forEach((item) => {
-      const show = key === 'all' || item.dataset.category === key;
-      item.hidden = !show;
-      if (show) visible += 1;
-    });
-    groups.forEach((group) => {
-      group.hidden = !$$<HTMLElement>('[data-category]', group).some((item) => !item.hidden);
-    });
-    if (countElement) countElement.textContent = String(visible);
+  const template = $('[data-filter-template]', root.parentElement ?? document);
+  const buttons = $$<HTMLButtonElement>('[data-filter]', root);
+  const searchInput = $<HTMLInputElement>('[data-filter-search]', root);
+  const countElement = $('[data-filter-count]', root.parentElement ?? document) ?? $('[data-project-count]');
+  const visibleCountElement = $('[data-filter-visible]', root.parentElement ?? document);
+  const emptyElement = $('[data-filter-empty]', root.parentElement ?? document);
+  const clearButton = $<HTMLButtonElement>('[data-filter-clear]', root.parentElement ?? document);
+  const loadMoreButton = $<HTMLButtonElement>('[data-load-more]', root.parentElement ?? document);
+  const entries = [...container.children].filter((element) => element.hasAttribute('data-category'));
+  const templateEntries = template ? [...template.content.children].filter((element) => element.hasAttribute('data-category')) : [];
+  const allEntries = [...entries, ...templateEntries] as HTMLElement[];
+  const pageSize = 30;
+  let visibleCount = entries.length || pageSize;
+  let activeFilter = 'all';
+  let query = '';
+
+  const matches = (element: HTMLElement) => {
+    const category = element.dataset.category ?? '';
+    const text = (element.dataset.search ?? element.textContent ?? '').toLowerCase();
+    const categoryMatches = activeFilter === 'all' || category === activeFilter;
+    const queryMatches = !query || text.includes(query);
+    return categoryMatches && queryMatches;
   };
 
-  bar.addEventListener('click', (event) => {
-    const button = (event.target as HTMLElement).closest<HTMLElement>('[data-filter]');
-    if (!button) return;
-    apply(button.dataset.filter!);
-    const url = new URL(location.href);
-    if (button.dataset.filter === 'all') url.searchParams.delete('c');
-    else url.searchParams.set('c', button.dataset.filter!);
-    history.replaceState(null, '', url);
+  const render = (resetCount = false) => {
+    if (resetCount) visibleCount = pageSize;
+    const results = allEntries.filter(matches);
+    const visible = results.slice(0, visibleCount);
+    container.replaceChildren(...visible.map((element) => {
+      const clone = element.cloneNode(true) as HTMLElement;
+      clone.hidden = false;
+      return clone;
+    }));
+    if (countElement) countElement.textContent = String(results.length);
+    if (visibleCountElement) visibleCountElement.textContent = String(visible.length);
+    if (emptyElement) emptyElement.hidden = results.length > 0;
+    if (loadMoreButton) loadMoreButton.hidden = visible.length >= results.length;
+    buttons.forEach((button) => {
+      const isActive = button.dataset.filter === activeFilter;
+      button.setAttribute('aria-pressed', String(isActive));
+      button.classList.toggle('active', isActive);
+    });
+  };
+
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      activeFilter = button.dataset.filter ?? 'all';
+      render(true);
+      track('filter-select', { filter: activeFilter, query });
+    });
   });
 
-  const initial = new URL(location.href).searchParams.get('c');
-  if (initial && $(`[data-filter="${CSS.escape(initial)}"]`, bar)) apply(initial);
+  searchInput?.addEventListener('input', () => {
+    query = searchInput.value.trim().toLowerCase();
+    render(true);
+  });
+
+  clearButton?.addEventListener('click', () => {
+    activeFilter = 'all';
+    query = '';
+    if (searchInput) searchInput.value = '';
+    render(true);
+  });
+
+  loadMoreButton?.addEventListener('click', () => {
+    visibleCount += pageSize;
+    render();
+    track('filter-load-more', { filter: activeFilter, query, visibleCount });
+  });
+
+  render();
 }
 
 export function initSite() {
   const body = document.body;
   initTheme();
+  initExternalLinks();
   initMobileDrawer();
   initHomeTabs();
   updateCurrentDates();

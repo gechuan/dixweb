@@ -5,59 +5,61 @@ import trends from '../data/trends.json';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const total = trends.sources.reduce((sum, source) => sum + source.items.length, 0);
-const filters = [
-  { key: 'all', label: '全部', count: total },
-  ...trends.sources.map((source) => ({ key: source.id, label: source.title, count: source.items.length })),
-];
+const firstItemDate = trends.sources
+  .flatMap((source) => source.items.map((item) => item.date))
+  .find(Boolean);
+const dataDateLabel = firstItemDate
+  ? firstItemDate.replace(/月/, '.').replace(/日/, '')
+  : '最近一批';
+const compactDate = (value: string) => value.replace(/月/, '.').replace(/日/, '');
 ---
 
-<Layout title={`探索 · ${site.brand}`} description="看研究、产品和开源项目的最新趋势。数据来自 Hugging Face Papers、Product Hunt 与 GitHub Trending。">
+<Layout title={`探索 · ${site.brand}`} description="看研究、产品和开源项目的最新趋势。数据来自 Hugging Face Papers、Product Hunt 与 GitHub Trending。" image="/assets/og-trends-1200x630.webp">
   <header class="page-head">
     <div class="wrap">
       <div class="sec-eyebrow"><span class="dot"></span>TRENDS · 探索</div>
       <h1>看新技术和产品正在流向哪里</h1>
       <div class="prose page-intro"><p>Hugging Face 看研究，Product Hunt 看产品，GitHub 看工程。三个信号放在一起看。</p></div>
       <p class="page-stats">
-        <span><b class="latin" data-project-count>{total}</b> 条趋势</span>
-        <span>更新于 <b>{trends.updatedAt}</b></span>
+        <span>数据日期 <b>{dataDateLabel}</b></span>
+        <span><b class="latin">{total}</b> 条趋势</span>
+        <span>采集于 <b>{trends.updatedAt}</b></span>
       </p>
+      <div class="page-cta">
+        <button class="btn primary" type="button" data-modal-open="follow">订阅更新</button>
+      </div>
     </div>
   </header>
 
   <section class="page-section">
     <div class="wrap">
-      <div class="filter-bar" data-project-filters role="toolbar" aria-label="按趋势来源筛选">
-        {filters.map((filter, index) => (
-          <button type="button" class={index === 0 ? 'chip active' : 'chip'} data-filter={filter.key} aria-pressed={index === 0 ? 'true' : 'false'}>
-            {filter.label} <span class="latin">{filter.count}</span>
-          </button>
-        ))}
-      </div>
-
-      <div data-project-grid>
-        {trends.sources.map((source) => (
-          <section class="source-group" id={source.id} data-project-group aria-labelledby={`trend-${source.id}`}>
-            <header>
+      {trends.sources.map((source) => (
+        <section class="source-group" id={source.id} aria-labelledby={`trend-${source.id}`}>
+          <header>
+            <div>
+              <span class="kicker">{source.note}</span>
               <h2 id={`trend-${source.id}`}>{source.title}</h2>
-              <span class="latin">{source.items.length}</span>
-              <a class="more" href={source.href} {...external}>查看来源</a>
-            </header>
-            <p>{source.note}</p>
-            <div class="project-grid trend-grid">
-              {source.items.map((item) => (
-                <a class="project-card" href={item.href} {...external} data-category={source.id}>
-                  <div>
-                    <h3>{item.title}</h3>
-                    {item.date && <span class="badge">{item.date}</span>}
-                  </div>
-                  <p>{item.summary}</p>
-                  <span class="project-link">{item.meta} <span aria-hidden="true">↗</span></span>
-                </a>
-              ))}
             </div>
-          </section>
-        ))}
-      </div>
+            <span class="latin">{source.items.length}</span>
+            <a class="more" href={source.href} {...external}>查看来源</a>
+          </header>
+          <div class="trend-list">
+            {source.items.map((item) => (
+              <article class="trend-item">
+                <div>
+                  <h3><a href={item.href} {...external}>{item.title}</a></h3>
+                  <p class="trend-summary">{item.summary}</p>
+                  <p class="trend-meta">
+                    {item.date ? <time>{compactDate(item.date)}</time> : <span>今日</span>}
+                    <span>{item.meta}</span>
+                  </p>
+                </div>
+                <a class="episode-listen" href={item.href} {...external}>查看</a>
+              </article>
+            ))}
+          </div>
+        </section>
+      ))}
     </div>
   </section>
 </Layout>

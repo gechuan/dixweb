@@ -6,10 +6,13 @@ import { shortDate } from '../lib/dates';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const episodes = [...podcast.episodes].sort((a, b) => b.date.localeCompare(a.date));
+const latestEpisode = episodes[0];
+const recentEpisodes = episodes.slice(1);
 const showUrl = podcast.show.platforms[0]?.url ?? site.social.podcast;
+const episodeNumber = (index: number) => String(episodes.length - index).padStart(2, '0');
 ---
 
-<Layout title={`播客 · ${site.brand}`} description={podcast.show.description} image={podcast.show.cover}>
+<Layout title={`播客 · ${site.brand}`} description={podcast.show.description} image="/assets/og-podcast-1200x630.webp">
   <header class="page-head">
     <div class="wrap">
       <div class="sec-eyebrow"><span class="dot"></span>PODCAST · 播客</div>
@@ -21,31 +24,60 @@ const showUrl = podcast.show.platforms[0]?.url ?? site.social.podcast;
 
   <section class="page-section podcast-show">
     <div class="wrap">
-      <div class="show-summary">
+      <header class="section-head">
+        <div>
+          <span class="kicker">Latest episode</span>
+          <h2>最新一期</h2>
+        </div>
+      </header>
+
+      <div class="podcast-feature">
         <picture>
-          <source type="image/webp" srcset="/assets/fanshuba-cover-480.webp 480w, /assets/fanshuba-cover-960.webp 960w" sizes="(max-width: 860px) 96vw, 280px" />
+          <source type="image/webp" srcset="/assets/fanshuba-cover-480.webp 480w, /assets/fanshuba-cover-960.webp 960w" sizes="(max-width: 860px) 96vw, 360px" />
           <img src={podcast.show.cover} width="960" height="960" alt="《翻书吧》节目封面" />
         </picture>
-        <div>
-          <div class="platform-links">
-            {podcast.show.platforms.map((platform) => (
-              <a class="btn primary" href={platform.url} {...external}>在{platform.label}收听</a>
-            ))}
+        <article>
+          <div class="episode-meta">
+            <span>第 {episodes.length} 期</span>
+            <time class="latin" datetime={latestEpisode.date}>{shortDate(latestEpisode.date)}</time>
+            <span>{podcast.show.name}</span>
+            <span>主理人 · {podcast.show.hosts.join('、')}</span>
           </div>
-          <p>单集更新会在这里保留完整标题、日期和节目摘要。</p>
-        </div>
+          <h3><a href={latestEpisode.url} {...external}>{latestEpisode.title}</a></h3>
+          <p>{latestEpisode.summary}</p>
+          <div class="host-row">
+            <a class="btn primary" href={latestEpisode.url} {...external}>收听本期</a>
+          </div>
+        </article>
       </div>
 
-      <div class="reading-list">
-        {episodes.map((episode) => (
-          <a class="reader-item" href={episode.url || showUrl} {...external}>
-            <time class="reader-date" datetime={episode.date}>{shortDate(episode.date)}</time>
-            <span class="reader-body">
-              <strong>{episode.title}</strong>
-              <span>{episode.summary}</span>
-            </span>
-            <span class="reader-arrow" aria-hidden="true">→</span>
-          </a>
+      <div class="platform-links" aria-label="订阅方式">
+        <a class="btn ghost" href={showUrl} {...external}>在小宇宙订阅</a>
+        <button class="btn ghost" type="button" data-modal-open="follow">公众号</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="page-section">
+    <div class="wrap">
+      <header class="section-head">
+        <div>
+          <span class="kicker">Past episodes</span>
+          <h2>往期节目</h2>
+        </div>
+        <span class="section-count">{recentEpisodes.length} 期</span>
+      </header>
+      <div class="episode-list">
+        {recentEpisodes.map((episode, index) => (
+          <article class="episode-card">
+            <span class="latin episode-number">{episodeNumber(index + 1)}</span>
+            <div>
+              <h3><a href={episode.url || showUrl} {...external}>{episode.title}</a></h3>
+              <p class="episode-meta"><time class="latin" datetime={episode.date}>{shortDate(episode.date)}</time></p>
+              <p>{episode.summary}</p>
+              <a class="episode-listen" href={episode.url || showUrl} {...external}>收听本期</a>
+            </div>
+          </article>
         ))}
       </div>
     </div>
