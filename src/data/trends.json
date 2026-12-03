@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月2日 08:37",
+  "updatedAt": "2026年12月3日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,84 +8,84 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2611.37452",
-          "title": "时序定位何时真正帮助视频推理？",
-          "summary": "时序定位推理模型先预测支撑答案的视频片段再作答，但答案是否真正依赖这些片段仍不清楚。作者提出 ReliaNeedle 基准和 ReGAP 指标来量化这种依赖，发现多数模型对预测片段的依赖反而低于预训练骨干，并将问题追溯到训练数据与配方。",
-          "href": "https://huggingface.co/papers/2611.37452",
-          "meta": "arXiv 2611.37452 · 69 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.02442",
+          "title": "Freehand：苦涩教训降临智能体框架",
+          "summary": "“苦涩教训”指出，人为注入的知识终将被通用方法超越，这一规律如今也出现在智能体框架上。主流框架替模型预先决定提示方式、工具集、超时和记忆压缩策略，对弱模型是拐杖，对前沿模型却成牢笼。Freehand 只给模型一个 shell、自有记忆和一个计量器，其余全部交给模型自行决定，在五个领域和三个前沿模型家族上同时做到更准、更省、更快。",
+          "href": "https://huggingface.co/papers/2612.02442",
+          "meta": "arXiv 2612.02442 · 140 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.41909",
-          "title": "Semantic Forcing：展开语义演化实现流式交互视频生成",
-          "summary": "流式交互视频生成让用户通过连续文本指令引导视频叙事，但现有因果扩散模型常出现事件间跳转不合理和事件内重复。Semantic Forcing 引入自回归语言模型规划器预测时空对齐的视觉语义 token，再由因果扩散 Transformer 渲染视频块，并借助语义引导记忆检索保持长程一致性。",
-          "href": "https://huggingface.co/papers/2611.41909",
-          "meta": "arXiv 2611.41909 · 53 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.02431",
+          "title": "EvalOpt：用人类反馈进化开放式任务评估器",
+          "summary": "开放式输出的评估需要兼顾多个质量维度，现有代理指标和模型评估器常与人类偏好不一致。EvalOpt 在固定基座模型权重的前提下，结合基于分歧的偏好挖掘与深度优先的评估器进化，让每次修订沿有希望的改进方向推进，失败候选只用于指导后续修订而不替换验证集上的最优评估器，覆盖 19 个领域。",
+          "href": "https://huggingface.co/papers/2612.02431",
+          "meta": "arXiv 2612.02431 · 63 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.41506",
-          "title": "GuaVAE：面向潜扩散的引导对齐端到端 VAE 训练",
-          "summary": "已有方法借助 DINO 等预训练视觉编码器改善扩散潜空间，但依赖外部表示模型。GuaVAE 探索让扩散 Transformer 自身提供监督，将可训练 DiT 的特征与冻结预训练 DiT 在低噪声下经无分类器引导增强的特征对齐，并把对齐损失回传到 VAE 编码器，以学到更利于生成的潜空间。",
-          "href": "https://huggingface.co/papers/2611.41506",
-          "meta": "arXiv 2611.41506 · 34 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.02356",
+          "title": "Sage-Med-Harness：用共同进化组件生态扩展医疗智能体",
+          "summary": "医疗 AI 智能体要覆盖多样任务，常受限于跨领域资源和运行时控制的手工配置。Sage-Med-Harness 提供开放框架，用统一组件生态加共同进化的框架编排器按需构建医疗智能体：生态标准化了逾一万个医疗组件，审计可运行性与安全性并建立依赖关系图，编排器据此组装候选智能体，再由独立评估器审查试运行结果。",
+          "href": "https://huggingface.co/papers/2612.02356",
+          "meta": "arXiv 2612.02356 · 57 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.41879",
-          "title": "智能体时代的视觉：迈向递归自我改进",
-          "summary": "本文系统梳理视觉智能体的近期进展，将其概念化为一个或多个模型在智能体运行框架内协作的系统。作者按经验驱动改变的深度划分能力提升机制，区分任务内适应、自我演化与递归自我改进，并覆盖视觉理解、生成、计算机使用等方向的代表性方法。",
-          "href": "https://huggingface.co/papers/2611.41879",
-          "meta": "arXiv 2611.41879 · 25 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2611.39488",
+          "title": "DOMINO：面向物理合理多轮图像编辑的因果图智能体与基准",
+          "summary": "指令驱动的图像编辑器常只完成指定修改，却忽略由此引发的物理后果，多轮编辑中这些后果还依赖此前编辑建立的状态。DOMINO 是免训练的因果感知图智能体，先用场景图推理物理影响并制定更新或保留哪些属性的计划，再执行物理合理的编辑，并配有真实世界基准。",
+          "href": "https://huggingface.co/papers/2611.39488",
+          "meta": "arXiv 2611.39488 · 20 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.40952",
-          "title": "面向多模态智能体的进度感知在线策略蒸馏",
-          "summary": "标准在线策略蒸馏在学生访问的状态上施加统一目标，但在长程多模态任务中，局部对齐教师可能与学生实际进展脱节，出现低进展延续。Δ-OPD 以答案就绪度的逐步变化量化进展，对推进型交互保留反向 KL，对低进展交互改用前向 KL，并屏蔽已验证成功轨迹中的低进展延续。",
-          "href": "https://huggingface.co/papers/2611.40952",
-          "meta": "arXiv 2611.40952 · 24 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.01681",
+          "title": "Self-Context：长程智能体的图结构上下文自管理",
+          "summary": "长程智能体的上下文是有限资源，窗口再大也难逃污染与相关性衰减，而现有方法假设保留关键发现即可，且压缩不可逆。Self-Context 是插在 LLM 与其原生框架之间的图结构即插即用框架，让模型通过可编辑工作图记录探索尝试与发现，并用折叠与展开管理交互历史，从而接管上下文管理。",
+          "href": "https://huggingface.co/papers/2612.01681",
+          "meta": "arXiv 2612.01681 · 16 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.41446",
-          "title": "ReSQue：面向流式视频 KV 缓存压缩的代表性代理查询",
-          "summary": "流式视频理解要求多模态大模型在未知未来问题前压缩不断增长的 KV 缓存，容易丢失相关信息。ReSQue 直接学习可复用的查询向量，以校准视频上问题注意力的平均分布为目标优化头级查询，学成后跨视频和压缩轮次复用，无需额外模型或评分网络前向。",
-          "href": "https://huggingface.co/papers/2611.41446",
-          "meta": "arXiv 2611.41446 · 15 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.01153",
+          "title": "基于通用预训练回归器的视觉上下文强化学习",
+          "summary": "游戏和具身控制等交互式视觉环境需要在高维观测和长决策跨度上做决策，逐任务训练策略代价高昂。视觉上下文蒙特卡洛强化学习（VIMC）表明，高维视觉任务既不需要领域特定预训练，也不需要重复价值更新或教师模型标注，只需用完整回合的蒙特卡洛回报作为标签，让通用预训练回归器基于不断积累的示例条件生成策略。",
+          "href": "https://huggingface.co/papers/2612.01153",
+          "meta": "arXiv 2612.01153 · 15 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.38050",
-          "title": "NL2Repo-Pro：逐功能评测多语言生产级库开发",
-          "summary": "编码智能体已从写单个函数发展到按自然语言需求构建完整仓库，但当仓库达到生产库规模时，基准面临需求相互依赖和交付可用度难以衡量两大挑战。NL2Repo-Pro 包含 150 个来自真实库的任务，中位代码量 7.4 万行，覆盖五种语言和 14 类项目，每项任务以概览文档和逐功能规格描述库，智能体需在无网络、不见原仓库条件下从零构建。",
-          "href": "https://huggingface.co/papers/2611.38050",
-          "meta": "arXiv 2611.38050 · 14 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.00750",
+          "title": "面向前沿科学发现的智能体群体进化",
+          "summary": "Group Evolution 是借助同行评审做前沿科学发现的多智能体系统：每个智能体提出结果并评审同伴，结果须通过机器检查与三名盲审智能体的检验，有可核查证据的反对即可阻止其通过，被接受的结果进入所有智能体共同构建的库。十个智能体在理论计算机科学研究基准 TCSExam-Lite 上排名第一，还找到调度完工时间优于已发表最佳结果的程序，并设计出通过 Le…",
+          "href": "https://huggingface.co/papers/2612.00750",
+          "meta": "arXiv 2612.00750 · 11 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.35456",
-          "title": "Memryoshka：面向流式 VLM 的自适应保真度视频记忆",
-          "summary": "现有流式视觉语言模型记忆系统在有限存储下选择、合并或丢弃视觉证据，且常以固定精度保留表示。Memryoshka 观察到视觉 token 沿特征维度高度可压缩，提出免训练的自适应保真度记忆，在帧、token 和精度之间联合分配存储，以嵌套比特流保存 token，并用统一比特价格决定保留哪些证据及精度。",
-          "href": "https://huggingface.co/papers/2611.35456",
-          "meta": "arXiv 2611.35456 · 13 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2611.39630",
+          "title": "引导视觉语言模型该看什么：超越提示的边界",
+          "summary": "模型会从训练中带上与任务不符的偏差，提示看似是自然的纠偏手段。作者构建了涵盖空间、颜色、光谱和语义线索冲突的受控行为测试台，发现开放权重视觉语言模型的偏差差异很大且常与人类不同；针对性提示能把部分偏差几乎完全扭转，例如对叠加文字的偏好可超过 98%，但对另一些线索无效，上下文学习几乎从不奏效，探针显示这些线索在视觉 token 中本就难以解码。",
+          "href": "https://huggingface.co/papers/2611.39630",
+          "meta": "arXiv 2611.39630 · 11 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.41846",
-          "title": "Harness^2：用 VLM 运行框架构建精细操作机器人框架",
-          "summary": "基于视觉语言模型的机器人智能体在通用操作基准上领先，却在依赖毫米级对齐和稳定接触的精细操作上仍会失败，因为所需精确感知和快速可靠控制无法靠改写提示或工具获得。Harness^2 让编码智能体接管这部分工程，在仿真中为 VLM 无法控制的阶段训练视觉运动技能，为无法精确感知的阶段训练视觉定位器。",
-          "href": "https://huggingface.co/papers/2611.41846",
-          "meta": "arXiv 2611.41846 · 13 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2611.36272",
+          "title": "Diff4Diff：面向扩散 Transformer 的差分激活量化",
+          "summary": "扩散 Transformer 需反复去噪，低比特权重与激活量化因此有吸引力，但低比特激活量化会损害生成质量。作者定位到无分类器引导（CFG）这一来源：现有量化器独立处理条件与无条件分支，而 CFG 放大两者之差，量化误差在相减前已进入两个分支并被引导尺度放大。Diff4Diff 是与量化器无关的激活变换，把成对分支激活映射为均值与差值后再量化并重建。",
+          "href": "https://huggingface.co/papers/2611.36272",
+          "meta": "arXiv 2611.36272 · 11 upvotes",
+          "date": "12月2日"
         },
         {
-          "id": "huggingface:2611.39795",
-          "title": "RAR^2：以可靠性感知评分标准作为强化学习奖励",
-          "summary": "基于评分标准的评估能显式表达开放任务的多项要求，Rubrics as Rewards 框架将其聚合为强化学习奖励信号。本文从策略生成响应间的区分度和重复评估间的稳定性两个维度刻画评分信号，指出标准方法隐含假设评分无噪声，因而难以区分真实响应差异与不稳定判断带来的差异，并提出可靠性感知的改进。",
-          "href": "https://huggingface.co/papers/2611.39795",
-          "meta": "arXiv 2611.39795 · 13 upvotes",
-          "date": "12月1日"
+          "id": "huggingface:2612.02439",
+          "title": "Agent2Figure：通过几何编译生成可编辑矢量的证据支撑科学图表",
+          "summary": "自动生成科学方法图既要内容忠实又要几何正确，现有做法要么输出不可编辑的位图，要么让模型直接预测绝对坐标而引入布局错误。Agent2Figure 把方法图生成重构为编译过程，将语义决策与几何求解分离：语言模型先产出不含坐标、有类型且基于证据的中间表示 FigureSpec，再由确定性几何编译器求解元素位置、连接锚点和正交路径。",
+          "href": "https://huggingface.co/papers/2612.02439",
+          "meta": "arXiv 2612.02439 · 9 upvotes",
+          "date": "12月2日"
         }
       ]
     },
@@ -96,84 +96,84 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
-          "id": "producthunt:1338030",
-          "title": "Tend：让别人付费预约你的时间",
-          "summary": "Tend 是一个付费会议预约工具，让任何人都能直接向你预约付费会面。适合咨询、教练等按时间收费的场景，把排期和收款流程简化成一次预约。",
-          "href": "https://www.producthunt.com/products/tend-6",
-          "meta": "Maker · Hong Xuan Kow",
-          "date": "12月1日"
+          "id": "producthunt:1339533",
+          "title": "Wafflenote：跨平台会议笔记工具",
+          "summary": "Wafflenote 面向各类通话场景提供会议笔记，支持在个人电脑本地使用，也可在云端运行。适合需要边开会边记录、又不想被单一平台绑定的用户，值得关注的是它同时覆盖本地与云端两种使用方式。",
+          "href": "https://www.producthunt.com/products/wafflenote",
+          "meta": "Maker · Vlad Samonin",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337995",
-          "title": "Apple Music Replay ’26：你的年度音乐回顾",
-          "summary": "Apple Music 推出 Replay ’26，展示你 2026 年的音乐收听总结，同时也能回看此前每一年的记录。适合想回顾自己听歌轨迹、分享年度音乐偏好的用户。",
-          "href": "https://www.producthunt.com/products/apple",
-          "meta": "Maker · Zac Zuo",
-          "date": "12月1日"
+          "id": "producthunt:1339433",
+          "title": "Willow for Android：语音转可发送文本",
+          "summary": "Willow 的 Android 版本可把语音转成可直接发送的文本，并能在任意应用中完成输入。适合在移动端频繁回复消息、又不方便打字的场景，亮点是转换结果可直接用于其他应用，而非停留在独立笔记里。",
+          "href": "https://www.producthunt.com/products/willow-voice",
+          "meta": "Maker · Sharath Kuruganty",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337958",
-          "title": "AWS Quick Docs、Sheets 与 Slides：亚马逊的 AI 原生办公套件",
-          "summary": "亚马逊推出 AI 原生的文档、表格和幻灯片工具，定位为 Microsoft Office 的替代方案。值得关注的是它把 AI 能力直接嵌入日常办公流程，而非作为外挂功能。",
-          "href": "https://www.producthunt.com/products/aws-quick-docs-sheets-slides",
+          "id": "producthunt:1339424",
+          "title": "Amazon Ergo：亚马逊开源权重编程 AI",
+          "summary": "Amazon Ergo 是亚马逊推出的开放权重编程 AI，标称速度超过每秒 400 个 token。面向需要高频生成代码、又希望自行掌控模型权重的开发者，值得看的是开放权重与高吞吐这两点的组合。",
+          "href": "https://www.producthunt.com/products/amazon-ergo",
           "meta": "Maker · Justin Jincaid",
-          "date": "12月1日"
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337907",
-          "title": "Besydr：会自我学习的编程智能体监督器",
-          "summary": "Besydr 是一个面向编程智能体的监督工具，能在运行中自我学习并改进对智能体的管理。适合需要让多个编码 agent 协同工作、又希望保持过程可控的开发者。",
-          "href": "https://www.producthunt.com/products/besydr",
-          "meta": "Maker · Don Karter",
-          "date": "12月1日"
+          "id": "producthunt:1339402",
+          "title": "Friday：Claude Code 写、Codex 审、你来发",
+          "summary": "Friday 把编码流程拆成三步：由 Claude Code 编写代码，Codex 负责审查，最后由人来发布。适合希望在 AI 生成代码后加入独立审查环节的开发者，值得关注的是它把写作与审查交给不同模型的分工方式。",
+          "href": "https://www.producthunt.com/products/friday-work",
+          "meta": "Maker · Arun Dass",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337901",
-          "title": "Aulopolis 2.0：用 AI 把想法变成交互式网页演示",
-          "summary": "Aulopolis 2.0 能把想法直接转化为可交互的网页演示，省去手工搭建页面的步骤。适合需要快速做产品展示、提案或概念演示的人。",
-          "href": "https://www.producthunt.com/products/aulopolis-slides",
-          "meta": "Maker · Akan Illari",
-          "date": "12月1日"
+          "id": "producthunt:1339368",
+          "title": "Snuggly：会清理追踪与隐藏提示的 Mac 剪贴板历史",
+          "summary": "Snuggly 是一款 Mac 剪贴板历史工具，会在记录内容时剥离追踪信息和隐藏提示。适合经常复制粘贴、又在意隐私与内容干净度的用户，亮点是把剪贴板管理与追踪清理结合在一起。",
+          "href": "https://www.producthunt.com/products/snuggly",
+          "meta": "Maker · Ivan Križnar",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337858",
-          "title": "ViNote：Google Meet、Zoom 和 Teams 的自动笔记工具",
-          "summary": "ViNote 是一款自动会议笔记工具，支持 Google Meet、Zoom 和 Teams 三大平台。它能在会议过程中自动记录内容，减少手动整理纪要的负担。",
-          "href": "https://www.producthunt.com/products/vinote",
-          "meta": "Maker · Navid Najm",
-          "date": "12月1日"
+          "id": "producthunt:1339320",
+          "title": "Atelier Social MCP：让 AI 代理运营社交媒体",
+          "summary": "Atelier Social MCP 让 AI 代理接管社交媒体的日常运营工作。面向希望把发布、维护等社媒操作交给代理执行的团队，值得看的是它以 MCP 形式接入，让代理直接参与社媒流程。",
+          "href": "https://www.producthunt.com/products/atelier-social-mcp",
+          "meta": "Maker · Ian Naylor",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337804",
-          "title": "Inba：面向智能体与人类的 Slack",
-          "summary": "Inba 提供一个群聊空间，让 AI 智能体与人类在同一个频道里共享上下文。适合团队把多个 agent 纳入协作流程，并让它们与成员同步信息。",
-          "href": "https://www.producthunt.com/products/inba",
-          "meta": "Maker · Jaison Jayaraj",
-          "date": "12月1日"
+          "id": "producthunt:1339303",
+          "title": "Zapier 新一代 Zaps：代理搭流程，Zapier 负责跑",
+          "summary": "Zapier 推出新一代 Zaps，由 AI 代理负责搭建自动化工作流，Zapier 则持续运行这些流程。适合想快速配置自动化、又不想手动逐步搭建的用户，亮点是搭建与运行职责的分离。",
+          "href": "https://www.producthunt.com/products/zapier",
+          "meta": "Maker · Joe Stych",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337710",
-          "title": "Bare Page：随手写下任何内容的一页纸",
-          "summary": "Bare Page 只提供一页空白，用于记录你此刻想写下的任何内容。它刻意去掉复杂功能，适合需要极简写作入口、不想被工具干扰的场景。",
-          "href": "https://www.producthunt.com/products/bare-page",
-          "meta": "Maker · Rafał Radziszewski",
-          "date": "12月1日"
+          "id": "producthunt:1339298",
+          "title": "REA Cloud：在浏览器里逆向工程软件",
+          "summary": "REA Cloud 让用户在浏览器中直接对软件进行逆向工程，无需本地环境。适合需要分析程序结构、又想降低环境配置成本的研究者与开发者，值得看的是把逆向分析搬到浏览器内完成。",
+          "href": "https://www.producthunt.com/products/rea-cloud",
+          "meta": "Maker · elreco",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337667",
-          "title": "Tally：由 AI 追踪你的开支",
-          "summary": "Tally 用 AI 自动追踪个人开支，减少手动记账的步骤。适合希望低门槛掌握日常消费情况、又不想维护复杂表格的用户。",
-          "href": "https://www.producthunt.com/products/tally-15",
-          "meta": "Maker · James Potash",
-          "date": "12月1日"
+          "id": "producthunt:1339275",
+          "title": "AssemblyAI 登陆 SageMaker：VPC 内实时语音转文字",
+          "summary": "AssemblyAI 现已上线 SageMaker，为语音代理提供实时语音转文字能力，并可在用户自己的 VPC 内运行。适合对数据边界和实时性都有要求的语音应用团队，亮点是转写服务留在自有网络环境中。",
+          "href": "https://www.producthunt.com/products/assemblyai",
+          "meta": "Maker · Harnoor Singh",
+          "date": "12月2日"
         },
         {
-          "id": "producthunt:1337597",
-          "title": "Upgaze：藏在 MacBook 刘海里的提词器",
-          "summary": "Upgaze 把提词器放进 MacBook 的刘海区域，紧邻摄像头位置。这样录制视频或开会时视线可以自然停留在镜头附近，适合需要看稿又不希望显得在读稿的人。",
-          "href": "https://www.producthunt.com/products/upgaze",
-          "meta": "Maker · Depender Sethi",
-          "date": "12月1日"
+          "id": "producthunt:1339225",
+          "title": "Offreel：去掉 Reels 和 Shorts 的 Instagram 与 YouTube",
+          "summary": "Offreel 提供不含 Reels 和 Shorts 的 Instagram 与 YouTube 浏览体验。适合想减少短视频干扰、只看常规内容的用户，值得关注的是它针对两个平台分别去除了短视频入口。",
+          "href": "https://www.producthunt.com/products/offreel",
+          "meta": "Maker · Yersultan Sabyrkhanov",
+          "date": "12月2日"
         }
       ]
     },
@@ -186,72 +186,72 @@
         {
           "id": "github:elementalsouls/Claude-BugHunter",
           "title": "elementalsouls/Claude-BugHunter",
-          "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令，以及覆盖 24 类核心漏洞的 681 条已披露报告模式，并附带企业身份与基础设施攻击矩阵。",
+          "summary": "面向漏洞挖掘与外部红队工作的 Claude Code 技能包，包含 85 个技能、16 个斜杠命令，以及按 24 类核心漏洞整理的 681 条公开报告模式，还附带企业身份与基础设施攻击矩阵。",
           "href": "https://github.com/elementalsouls/Claude-BugHunter",
-          "meta": "31,737 stars · Python"
+          "meta": "33,155 stars · Python"
         },
         {
           "id": "github:obra/superpowers",
           "title": "obra/superpowers",
-          "summary": "一套面向智能体的技能框架与软件开发方法论，强调可实际落地的工作流组织方式。适合关注 AI 代理如何参与软件研发、并希望把技能体系化的人查看。",
+          "summary": "一套面向智能体的技能框架与软件开发方法论，强调可实际落地的工作流组织方式。适合关注 agent 技能编排、开发流程规范化的读者了解其框架设计与方法思路。",
           "href": "https://github.com/obra/superpowers",
-          "meta": "330,570 stars · Shell"
+          "meta": "331,437 stars · Shell"
         },
         {
           "id": "github:HKUDS/CLI-Anything",
           "title": "HKUDS/CLI-Anything",
-          "summary": "项目主张让所有软件都具备智能体原生能力，围绕 CLI-Hub 组织相关能力。适合想了解命令行工具如何接入 AI 代理、以及代理操作软件的统一入口思路的读者。",
+          "summary": "项目提出让所有软件都具备 agent 原生能力的方向，并提供 CLI-Hub 作为入口。适合关注命令行工具与智能体集成、希望把现有软件接入 agent 工作流的读者。",
           "href": "https://github.com/HKUDS/CLI-Anything",
-          "meta": "69,420 stars · Python"
+          "meta": "69,963 stars · Python"
         },
         {
           "id": "github:jingyaogong/minimind",
           "title": "jingyaogong/minimind",
-          "summary": "一个从零训练 64M 参数小模型的实践项目，主打两小时内完成训练。适合想低成本理解大模型训练全流程、亲手跑通一个迷你语言模型的开发者。",
+          "summary": "一个从零训练 64M 小参数大模型的项目，主打两小时内完成训练。适合想低成本理解大模型训练全流程、动手跑通最小可用方案的开发者参考。",
           "href": "https://github.com/jingyaogong/minimind",
-          "meta": "74,281 stars · Python"
+          "meta": "74,807 stars · Python"
         },
         {
           "id": "github:cursor/plugins",
           "title": "cursor/plugins",
-          "summary": "Cursor 的插件规范与官方插件集合，定义了编辑器如何扩展和接入插件能力。适合关注 AI 编程工具生态、想基于 Cursor 开发或集成插件的开发者参考。",
+          "summary": "Cursor 的插件规范与官方插件集合，定义了编辑器插件如何组织和接入。适合想为 Cursor 开发扩展、或了解其插件生态接口设计的开发者查看。",
           "href": "https://github.com/cursor/plugins",
-          "meta": "20,849 stars · TypeScript"
+          "meta": "21,089 stars · TypeScript"
         },
         {
           "id": "github:firecrawl/firecrawl",
           "title": "firecrawl/firecrawl",
-          "summary": "Firecrawl 定位为让智能体更聪明的知识基础设施，把代理连接到网页，并接入其名为 Alexandria 的资料库。适合需要为 AI 代理补充外部知识与网页数据来源的场景。",
+          "summary": "Firecrawl 定位为让智能体更聪明的知识基础设施，把 agent 连接到网页，并接入其名为 Alexandria 的资料库。适合需要为 agent 补充外部知识与网页数据来源的场景。",
           "href": "https://github.com/firecrawl/firecrawl",
-          "meta": "214,535 stars · TypeScript"
+          "meta": "215,414 stars · TypeScript"
         },
         {
           "id": "github:nginx/nginx",
           "title": "nginx/nginx",
-          "summary": "NGINX 开源版的官方代码仓库，承载这一广泛使用的 Web 服务器与反向代理项目。适合需要查阅源码、跟踪版本变化或参与贡献的运维与后端开发者。",
+          "summary": "NGINX 开源版的官方代码仓库，承载这一广泛使用的 Web 服务器与反向代理项目。适合需要查阅源码、跟进版本变化或参与贡献的开发者关注。",
           "href": "https://github.com/nginx/nginx",
-          "meta": "34,144 stars · C"
+          "meta": "34,250 stars · C"
         },
         {
           "id": "github:openvinotoolkit/openvino",
           "title": "openvinotoolkit/openvino",
-          "summary": "OpenVINO 是用于优化和部署 AI 推理的开源工具包，覆盖模型转换与推理加速。适合希望在多种硬件上落地推理、关注部署效率的开发者了解。",
+          "summary": "OpenVINO 是用于优化和部署 AI 推理的开源工具包，覆盖模型转换与推理加速等环节。适合关注在各类硬件上落地推理、需要优化部署效率的开发者参考。",
           "href": "https://github.com/openvinotoolkit/openvino",
-          "meta": "13,470 stars · C++"
+          "meta": "13,610 stars · C++"
         },
         {
           "id": "github:cathrynlavery/diagram-design",
           "title": "cathrynlavery/diagram-design",
-          "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等编程工具的编辑级图表设计资源，涵盖 54 种图表类型。输出为自包含 HTML 与 SVG，强调无阴影、拒绝 Mermaid 式粗糙效果。",
+          "summary": "面向 Claude Code、Codex、GitHub Copilot、Cursor 等编码工具的编辑级图表设计资源，涵盖 54 种图表类型。输出为自包含 HTML 与 SVG，强调无阴影、不走 Mermaid 的粗糙路线。",
           "href": "https://github.com/cathrynlavery/diagram-design",
-          "meta": "77,160 stars · HTML"
+          "meta": "77,887 stars · HTML"
         },
         {
           "id": "github:mvanhorn/last30days-skill",
           "title": "mvanhorn/last30days-skill",
-          "summary": "一个 AI 代理技能，可跨 Reddit、X、YouTube、HN、Polymarket 和网页研究任意话题，再综合成有依据的摘要。适合需要快速汇总近期多方信息、做话题调研的场景。",
+          "summary": "一个 agent 技能，可围绕任意主题在 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15 个以上来源做社交检索与研究。适合需要快速汇总多平台近期讨论与舆情线索的场景。",
           "href": "https://github.com/mvanhorn/last30days-skill",
-          "meta": "78,934 stars · Python"
+          "meta": "79,580 stars · Python"
         }
       ]
     }
