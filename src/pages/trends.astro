@@ -32,13 +32,37 @@ const compactDate = (value: string) => value.replace(/月/, '.').replace(/日/, 
   </header>
 
   <section class="page-section">
-    <div class="wrap">
+    <div class="wrap" data-source-tabs>
+      <div class="filter-bar source-tabs" role="tablist" aria-label="选择探索来源">
+        {trends.sources.map((source, index) => (
+          <button
+            type="button"
+            class={index === 0 ? 'chip active' : 'chip'}
+            id={`source-tab-${source.id}`}
+            role="tab"
+            data-source-tab={source.id}
+            aria-controls={source.id}
+            aria-selected={index === 0 ? 'true' : 'false'}
+            tabindex={index === 0 ? 0 : -1}
+          >
+            {source.title} <span class="latin">{source.items.length}</span>
+          </button>
+        ))}
+      </div>
+
       {trends.sources.map((source) => (
-        <section class="source-group" id={source.id} aria-labelledby={`trend-${source.id}`}>
+        <section
+          class="source-group"
+          id={source.id}
+          role="tabpanel"
+          data-source-panel={source.id}
+          aria-labelledby={`source-tab-${source.id}`}
+          tabindex="0"
+        >
           <header>
             <div>
               <span class="kicker">{source.note}</span>
-              <h2 id={`trend-${source.id}`}>{source.title}</h2>
+              <h2>{source.title}</h2>
             </div>
             <span class="latin">{source.items.length}</span>
             <a class="more" href={source.href} {...external}>查看来源</a>

@@ -274,7 +274,7 @@ html:not(.js) .today-tabs { display: none; }
 .filter-search input:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .filter-bar { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
 .filter-bar::-webkit-scrollbar { display: none; }
-html:not(.js) .filter-tools, html:not(.js) [data-load-more] { display: none; }
+html:not(.js) .filter-tools, html:not(.js) [data-load-more], html:not(.js) .source-tabs { display: none; }
 .chip { flex: none; display: inline-flex; align-items: center; gap: 6px; min-height: 40px; border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; background: var(--paper); color: var(--ink-2); font-size: var(--fs-meta); font-weight: 600; transition: border-color .16s var(--ease), color .16s var(--ease), background .16s var(--ease); }
 .chip:hover { border-color: var(--ink); color: var(--ink); }
 .chip.active { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
@@ -297,6 +297,7 @@ html:not(.js) .filter-tools, html:not(.js) [data-load-more] { display: none; }
 .reader-arrow { display: none; }
 
 /* Trends: compact semantic list, not empty image cards */
+.source-tabs { margin-bottom: 24px; }
 .source-group { scroll-margin-top: 88px; padding-top: 24px; border-top: 1px solid var(--rule); }
 .source-group + .source-group { margin-top: 32px; }
 .source-group > header { display: flex; align-items: end; gap: 20px; margin-bottom: 8px; }

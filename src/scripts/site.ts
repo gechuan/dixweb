@@ -108,6 +108,61 @@ function initHomeTabs() {
   apply();
 }
 
+function initSourceTabs() {
+  const root = $('[data-source-tabs]');
+  if (!root) return;
+
+  const tabs = $$<HTMLButtonElement>('[data-source-tab]', root);
+  const panels = $$<HTMLElement>('[data-source-panel]', root);
+  if (!tabs.length || tabs.length !== panels.length) return;
+
+  const select = (key: string, updateUrl = false) => {
+    const tab = tabs.find((item) => item.dataset.sourceTab === key);
+    const panel = panels.find((item) => item.dataset.sourcePanel === key);
+    if (!tab || !panel) return;
+
+    tabs.forEach((item) => {
+      const active = item === tab;
+      item.classList.toggle('active', active);
+      item.setAttribute('aria-selected', String(active));
+      item.tabIndex = active ? 0 : -1;
+    });
+    panels.forEach((item) => { item.hidden = item !== panel; });
+
+    if (updateUrl) {
+      const url = new URL(window.location.href);
+      url.searchParams.delete('c');
+      url.hash = key;
+      history.replaceState(null, '', url);
+      track('source-tab-select', { source: key });
+    }
+  };
+
+  tabs.forEach((tab) => {
+    tab.addEventListener('click', () => select(tab.dataset.sourceTab ?? '', true));
+  });
+
+  $('[role="tablist"]', root)?.addEventListener('keydown', (event) => {
+    const current = tabs.indexOf(document.activeElement as HTMLButtonElement);
+    if (current < 0) return;
+
+    let next = current;
+    if (event.key === 'ArrowRight') next = (current + 1) % tabs.length;
+    else if (event.key === 'ArrowLeft') next = (current - 1 + tabs.length) % tabs.length;
+    else if (event.key === 'Home') next = 0;
+    else if (event.key === 'End') next = tabs.length - 1;
+    else return;
+
+    event.preventDefault();
+    tabs[next].focus();
+    select(tabs[next].dataset.sourceTab ?? '', true);
+  });
+
+  window.addEventListener('hashchange', () => select(window.location.hash.slice(1)));
+  const requested = window.location.hash.slice(1) || new URL(window.location.href).searchParams.get('c') || '';
+  select(tabs.some((tab) => tab.dataset.sourceTab === requested) ? requested : tabs[0].dataset.sourceTab ?? '');
+}
+
 function updateCurrentDates() {
   const timeZone = 'Asia/Shanghai';
   const now = new Date();
@@ -284,6 +339,7 @@ export function initSite() {
   initExternalLinks();
   initMobileDrawer();
   initHomeTabs();
+  initSourceTabs();
   updateCurrentDates();
   initModal(
     { follow: body.dataset.qrFollow || '', reward: body.dataset.qrReward || '' },
