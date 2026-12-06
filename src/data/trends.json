@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月5日 21:13",
+  "updatedAt": "2026年12月6日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,24 +9,24 @@
       "items": [
         {
           "id": "huggingface:2612.06322",
-          "title": "智能体化几何感知",
-          "summary": "论文提出“智能体化几何感知”新范式：不再沿用预先设计好的推理流程，而是让智能体在测试时动态组合工具、检查中间结果并调整策略，从而从图像和视频中恢复三维结构与运动。作者用现成的编程智能体实现该框架，重点在于应对意外输入并纠正错误。",
+          "title": "智能体式几何感知",
+          "summary": "论文提出“智能体式几何感知”新范式：面对野外图像和视频，智能体不再沿用预先设计好的推理流程，而是在测试时搜索推理过程本身，动态组合工具、检查中间结果并纠错。作者用现成编码智能体实例化该方法，探索从视觉观测恢复三维结构与运动的新路径。",
           "href": "https://huggingface.co/papers/2612.06322",
-          "meta": "arXiv 2612.06322 · 75 upvotes",
+          "meta": "arXiv 2612.06322 · 77 upvotes",
           "date": "12月4日"
         },
         {
           "id": "huggingface:2612.05524",
-          "title": "AnyFlow 2.0：基于分布轨迹回归的大规模视频扩散蒸馏",
-          "summary": "AnyFlow 2.0 是单阶段扩散蒸馏框架，核心是分布轨迹回归（DTR）：在同一个在线学生状态上同时施加轨迹监督与分布监督，以缓解少步扩散模型的多样性损失。它面向大规模视频扩散模型的少步蒸馏，值得关注的是如何兼顾教师动态保持与分布漂移修正。",
+          "title": "AnyFlow 2.0：面向大规模视频扩散蒸馏的分布轨迹回归",
+          "summary": "AnyFlow 2.0 是单阶段扩散蒸馏框架，核心是分布轨迹回归（DTR）：在同一策略学生状态上同时施加轨迹与分布监督，让二者互补。作者指出此前联合蒸馏方法存在多样性损失，源于大跨度转移内引导不足、监督施加状态不一致，新方法针对这两点改进。",
           "href": "https://huggingface.co/papers/2612.05524",
-          "meta": "arXiv 2612.05524 · 48 upvotes",
+          "meta": "arXiv 2612.05524 · 49 upvotes",
           "date": "12月4日"
         },
         {
           "id": "huggingface:2612.05163",
-          "title": "从视觉问题到执行：通过证据锚定的智能体后训练学习具身智能体",
-          "summary": "论文提出 EviPilot，一个通过统一代码框架训练的视觉语言模型，把视觉推理与环境交互连接起来。模型在持久 Python 工作区中组合工具、复用中间结果，训练结合冷启动监督微调与可验证奖励驱动的智能体强化学习，重点学习何时调用感知工具以及如何利用执行反馈。",
+          "title": "从视觉提问到执行：用证据锚定的智能体后训练学习具身智能体",
+          "summary": "论文提出 EviPilot，一个通过统一代码框架训练的视觉语言模型，把视觉推理与环境交互连接起来。模型在持久 Python 工作区中组合工具、复用中间结果，训练结合冷启动监督微调与可验证奖励驱动的智能体强化学习，推理时可执行代码、查看反馈并修正计算。",
           "href": "https://huggingface.co/papers/2612.05163",
           "meta": "arXiv 2612.05163 · 39 upvotes",
           "date": "12月4日"
@@ -34,57 +34,57 @@
         {
           "id": "huggingface:2612.06137",
           "title": "信号而非判决：面向工具使用智能体的有状态运行时防护",
-          "summary": "PrismGuard 把运行时防护从单一判决改为结构化风险信号：状态跟踪器增量维护任务意图与执行环境两个无判决字段，信号守卫以问题为条件并行打分，再由确定性规则组合。它针对工具使用智能体多步工作流中上下文增长、误报和固定阻断策略的问题。",
+          "summary": "PrismGuard 把运行时防护从单一判决改为结构化风险信号：状态跟踪器增量维护任务意图与执行环境两个隔离字段，信号守卫以问题为条件并行打分所有合法答案，无需解码 token，再由确定性规则组合信号。该设计针对长对话丢失早期约束、误报增多和固定拦截策略等问题。",
           "href": "https://huggingface.co/papers/2612.06137",
-          "meta": "arXiv 2612.06137 · 36 upvotes",
+          "meta": "arXiv 2612.06137 · 37 upvotes",
           "date": "12月4日"
         },
         {
           "id": "huggingface:2612.06310",
-          "title": "分而加速：利用源-目标不对称实现高效视频编辑",
-          "summary": "论文发现视频编辑中源 token 与目标 token 存在计算不对称：源特征在去噪步骤和相邻帧间更冗余。据此提出免训练的角色感知加速框架 DnA，在给定算力预算下分别优化源与目标 token 的特征缓存和时间 token 缩减，适用于基于预训练视频生成模型的编辑流程。",
+          "title": "分而加速：利用源-目标不对称性实现高效视频编辑",
+          "summary": "论文发现视频编辑中源 token 与目标 token 存在计算不对称：源特征在去噪步骤和相邻帧间更冗余，而源内容本已给定、无需从头合成。据此提出免训练的角色感知加速框架 DnA，在给定算力预算下分别优化源与目标 token 的特征缓存和时间维 token 缩减。",
           "href": "https://huggingface.co/papers/2612.06310",
-          "meta": "arXiv 2612.06310 · 30 upvotes",
+          "meta": "arXiv 2612.06310 · 34 upvotes",
           "date": "12月4日"
         },
         {
           "id": "huggingface:2612.05986",
           "title": "ABot-World-0.5：通过扩展获得可靠物理智能",
-          "summary": "ABot-World-0.5 将动作条件视频模型 Iris-5B 与原生音视频生成模型 Halo-30B 配对，考察物理智能如何随交互数据和模型容量扩展。数据从 15 万增至 120 万样本后，两个模型的物理可靠性均提升一倍以上，重力等此前近乎失败的动态变得稳定；多智能体反应与长期记忆则在更大模型上才被解锁。",
+          "summary": "ABot-World-0.5 由动作条件视频模型 Iris-5B 与原生音视频生成模型 Halo-30B 组成，关注交互世界模型的物理后果是否可靠。实验显示样本从 15 万扩到 120 万后，两模型物理可靠性均提升一倍以上，重力等此前近乎失败的动态趋于稳定；多智能体反应与长期记忆则需更大模型才能突破。",
           "href": "https://huggingface.co/papers/2612.05986",
           "meta": "arXiv 2612.05986 · 23 upvotes",
           "date": "12月4日"
         },
         {
           "id": "huggingface:2611.40817",
-          "title": "CodingDINO：用智能体强化学习学习将所见表示为代码",
-          "summary": "CodingDINO 把图像和视频重建为可执行程序，使外观、几何和时间动态显式化，形成大模型可直接检查、推理和编辑的组合式表示。它采用统一智能体强化学习框架，以观察到渲染的一致性作为学习原则，覆盖 2D、3D 图像与视频，弥补视觉反馈使用与从中学习之间的缺口。",
+          "title": "CodingDINO：用智能体强化学习把所见表示为代码",
+          "summary": "CodingDINO 把图像和视频重建为可执行程序，使外观、几何与时间动态显式化，形成大模型可直接检查、推理和编辑的组合式表示。该工作采用统一智能体强化学习框架，以观测到渲染的一致性作为 2D、3D 图像和视频的通用学习原则，弥补视觉反馈使用与从中学习之间的缺口。",
           "href": "https://huggingface.co/papers/2611.40817",
           "meta": "arXiv 2611.40817 · 21 upvotes",
           "date": "12月4日"
         },
         {
+          "id": "huggingface:2612.05233",
+          "title": "跨模型升级的兼容式多模态持续学习",
+          "summary": "论文提出新的持续学习设定：部署中的多模态大模型在任务流中途被替换，且无法访问旧任务数据，学习继续进行。成功升级需保留已学技能、提升通用能力并优于未适配的新模型。为此提出 CoBe，在每个任务学习时记录行为，并写入由网络检索图像、生成问题和模型答案组成的任务遗赠。",
+          "href": "https://huggingface.co/papers/2612.05233",
+          "meta": "arXiv 2612.05233 · 19 upvotes",
+          "date": "12月4日"
+        },
+        {
           "id": "huggingface:2612.05210",
-          "title": "SpecWAM：用草稿-纠正解码在一 GPU 小时内解锁实时世界动作模型",
-          "summary": "SpecWAM 针对世界动作模型中动作专家需多步去噪、推理耗时高的问题，提出草稿-纠正框架：缓存感知的草稿学生一次生成整个动作块，冻结教师再在批内对低噪与高噪副本各走一步进行校验和修正。与将草稿和教师视为替代关系的推测解码不同，它让两者共同产出每个执行块。",
+          "title": "SpecWAM：用草稿-纠正解码在一 GPU 小时内实现实时世界动作模型",
+          "summary": "世界动作模型中，动作专家仍需十步顺序去噪生成每个动作块，成为推理瓶颈。SpecWAM 提出草稿-纠正框架：缓存感知的草稿学生一次读出教师缓存并生成整块草稿，再通过批内检查重绘，对低噪声和高噪声副本各执行一步教师去噪，使草稿与冻结教师共同产出每个执行块。",
           "href": "https://huggingface.co/papers/2612.05210",
           "meta": "arXiv 2612.05210 · 19 upvotes",
           "date": "12月4日"
         },
         {
-          "id": "huggingface:2612.05233",
-          "title": "跨模型升级的兼容式多模态持续学习",
-          "summary": "论文提出一种新的持续学习设定：基座模型在任务流中途被替换且无原始任务数据，学习需继续。为此提出 CoBe，在每个任务学习时即记录行为，任务结束后写入由网络检索图像、生成问题和模型答案组成的“任务遗赠”，以避免替换时迁移旧模型已积累的遗忘。",
-          "href": "https://huggingface.co/papers/2612.05233",
-          "meta": "arXiv 2612.05233 · 17 upvotes",
-          "date": "12月4日"
-        },
-        {
           "id": "huggingface:2612.05501",
-          "title": "RadGB：联合雷达-RGB 驾驶视频生成，风雨无阻",
-          "summary": "RadGB 是联合生成相机与雷达序列的生成模型，用户可用随时间变化的三维物体框、自车轨迹、文本和相机帧任意组合描述场景，模型同时生成两种传感器数据。它针对现有雷达生成依赖相机或激光雷达、在低能见度下难以刻画安全关键事件的问题，让雷达始终与场景绑定。",
+          "title": "RadGB：联合雷达与 RGB 的驾驶视频生成，风雨无阻",
+          "summary": "现有驾驶生成模拟器多只产出相机视频，雷达数据常由相机或激光雷达派生，低能见度下难以指定安全关键场景。RadGB 是联合生成相机与雷达序列的生成模型，用户可用三维框序列、自车轨迹、文本和相机帧任意组合描述场景，模型同时生成两种传感器数据，即使相机看不清也能保持雷达与场景一致。",
           "href": "https://huggingface.co/papers/2612.05501",
-          "meta": "arXiv 2612.05501 · 14 upvotes",
+          "meta": "arXiv 2612.05501 · 15 upvotes",
           "date": "12月4日"
         }
       ]
@@ -97,8 +97,8 @@
       "items": [
         {
           "id": "producthunt:1343623",
-          "title": "Naksa：可自托管的 PDF 签名与白板绘图工作室",
-          "summary": "Naksa 是一款免费、可自托管的工具，把 PDF 签名、白板和图表绘制整合在一个工作室里。适合希望数据自主可控、又需要轻量协作与文档处理能力的团队和个人。",
+          "title": "Naksa：可自托管的 PDF 签名、白板与图表工作室",
+          "summary": "Naksa 是一款免费且支持自托管的工具，把 PDF 签名、白板和图表绘制整合在一个工作台里。适合需要掌控数据、不想依赖第三方云服务的团队处理文档签署与可视化协作。",
           "href": "https://www.producthunt.com/products/naksa",
           "meta": "Maker · Shreyas Krishnan",
           "date": "12月5日"
@@ -106,23 +106,23 @@
         {
           "id": "producthunt:1343589",
           "title": "Quantum Guard for Mac：排查 Mac 上的后量子加密缺口",
-          "summary": "这款 Mac 工具用于发现并修复系统中的后量子加密短板，帮助用户提前应对量子计算对现有加密体系的潜在威胁。适合关注长期安全合规、想检查本机加密配置的用户。",
+          "summary": "Quantum Guard 面向 Mac 用户，用于发现并修复系统在向后量子加密迁移中存在的薄弱环节。适合关注长期数据安全、希望提前评估量子计算风险的个人与团队。",
           "href": "https://www.producthunt.com/products/quantum-guard-for-mac",
           "meta": "Maker · Gabe Perez",
           "date": "12月4日"
         },
         {
           "id": "producthunt:1343495",
-          "title": "Lineage：用 git log --graph 的方式看论文",
-          "summary": "Lineage 把研究论文的组织方式类比为 git log --graph，用图形化脉络呈现论文之间的演进与关联。适合需要梳理研究方向、追踪想法来源的研究者和技术读者。",
+          "title": "Lineage：给研究论文用的 git log --graph",
+          "summary": "Lineage 把版本控制里查看提交图谱的思路搬到研究论文上，用图形化方式呈现论文之间的引用与演进关系。适合需要梳理文献脉络、追踪研究谱系的研究者。",
           "href": "https://www.producthunt.com/products/lineage-4",
           "meta": "Maker · Michael Kaminski",
           "date": "12月4日"
         },
         {
           "id": "producthunt:1343184",
-          "title": "AsoX：面向独立开发者的 ASO 工具，接入 Apple Ads 数据",
-          "summary": "AsoX 是一款面向 iOS 与 Android 独立开发者的应用商店优化工具，结合 Apple Ads 数据辅助关键词与投放决策。适合缺少专职运营、希望用数据提升应用曝光的小团队。",
+          "title": "AsoX：结合 Apple Ads 数据的 ASO 工具",
+          "summary": "AsoX 为独立 iOS 与 Android 开发者提供应用商店优化支持，并引入 Apple Ads 数据辅助决策。适合小团队在缺少专业运营资源时优化关键词与投放策略。",
           "href": "https://www.producthunt.com/products/asox",
           "meta": "Maker · Doğan Oğuz",
           "date": "12月4日"
@@ -130,15 +130,23 @@
         {
           "id": "producthunt:1343014",
           "title": "Personae：同时运行多个 Claude 账号",
-          "summary": "Personae 支持在同一环境下同时运行多个 Claude 账号，方便区分不同用途或身份的对话与工作流。适合需要多账号并行、又不想频繁切换登录的用户。",
+          "summary": "Personae 让用户在同一环境下并行使用多个 Claude 账号，解决频繁切换登录的麻烦。适合需要区分工作与个人额度、或多人共用订阅的场景。",
           "href": "https://www.producthunt.com/products/personae-4",
           "meta": "Maker · Quyền Nguyễn Đức",
           "date": "12月4日"
         },
         {
+          "id": "producthunt:1342942",
+          "title": "Doodle 1.0 for Windows：对任意应用说话，自动生成会议笔记",
+          "summary": "Doodle 1.0 登陆 Windows，用户可直接对任意应用说话，由工具生成会议笔记并帮助积累新技能。适合希望减少手动记录、把口述内容快速整理成文字的用户。",
+          "href": "https://www.producthunt.com/products/doodle-5",
+          "meta": "Maker · Josh ",
+          "date": "12月4日"
+        },
+        {
           "id": "producthunt:1342905",
-          "title": "Molmo 3：支持 3D 定位的开源 4B/8B 视觉语言模型",
-          "summary": "Molmo 3 是开源视觉语言模型，提供 4B 和 8B 两种规模，并具备 3D 空间定位能力。值得关注的是它在较小参数规模下兼顾多模态理解与三维场景定位，适合研究与本地部署。",
+          "title": "Molmo 3：具备 3D 定位能力的开源 4B/8B 视觉语言模型",
+          "summary": "Molmo 3 是开源视觉语言模型，提供 4B 和 8B 两种规模，并支持 3D grounding 能力。适合研究者和开发者探索多模态理解与空间定位相关应用。",
           "href": "https://www.producthunt.com/products/allen-institute-of-artificial-intelligence",
           "meta": "Maker · Zac Zuo",
           "date": "12月4日"
@@ -146,33 +154,25 @@
         {
           "id": "producthunt:1342643",
           "title": "Writer Mode：安静、无障碍的写作与研究空间",
-          "summary": "Writer Mode 提供一个安静且注重无障碍体验的工作空间，把写作、资料研究和 AI 辅助放在同一界面。适合需要减少干扰、专注长文产出的写作者。",
+          "summary": "Writer Mode 提供专注、无障碍的写作环境，并整合研究与 AI 辅助功能。适合需要减少干扰、同时兼顾资料查找与内容生成的写作者。",
           "href": "https://www.producthunt.com/products/writer-mode",
-          "meta": "Maker · Ryzal Yusoff 🇬🇧🇲🇾",
+          "meta": "Maker · Ryzal Yusoff ",
           "date": "12月4日"
         },
         {
           "id": "producthunt:1342606",
           "title": "MiniMax M4：在算力约束下扩展智能",
-          "summary": "MiniMax M4 聚焦在有限算力条件下提升模型智能水平，探索更高效的扩展路径。适合关注大模型训练效率与能力边界的研究者和开发者了解。",
+          "summary": "MiniMax M4 聚焦在有限算力条件下提升模型智能水平，探索效率与能力之间的平衡。适合关注大模型训练成本与性能取舍的从业者了解其思路。",
           "href": "https://www.producthunt.com/products/minimax",
           "meta": "Maker · Zac Zuo",
           "date": "12月4日"
         },
         {
           "id": "producthunt:1342541",
-          "title": "arewepostquantum.com：检查网站是否启用后量子 TLS",
-          "summary": "这是一个在线检查工具，用于判断网站是否已经采用后量子 TLS。适合运维、安全从业者或普通用户快速了解目标站点的抗量子加密准备情况。",
+          "title": "arewepostquantum.com：检测网站是否启用后量子 TLS",
+          "summary": "arewepostquantum.com 是一个在线检测工具，用于判断网站是否已采用后量子 TLS。适合安全从业者和网站运营者快速评估自身在量子威胁下的加密准备情况。",
           "href": "https://www.producthunt.com/products/polylane",
           "meta": "Maker · fmerian",
-          "date": "12月4日"
-        },
-        {
-          "id": "producthunt:1342452",
-          "title": "Duospot：把照片留在拍摄地点",
-          "summary": "Duospot 让用户把照片留在其拍摄的具体地点，形成与位置绑定的影像记录。适合喜欢在地点中埋藏回忆、或以地理方式组织照片的用户。",
-          "href": "https://www.producthunt.com/products/duospot",
-          "meta": "Maker · Murat Kuşlu",
           "date": "12月4日"
         }
       ]
@@ -186,72 +186,72 @@
         {
           "id": "github:Infisical/infisical",
           "title": "Infisical/infisical",
-          "summary": "开源平台，用于管理密钥、证书、访问权限以及 AI Agent 的安全。适合需要统一管控敏感凭据和访问策略的团队，值得关注的是它把密钥、证书与 AI Agent 安全放在同一套体系中处理。",
+          "summary": "开源平台，用于集中管理密钥、证书、访问权限和 AI Agent 凭据。适合需要统一安全治理的团队，值得关注的是它把传统密钥管理与 AI Agent 场景放在同一套体系下。",
           "href": "https://github.com/Infisical/infisical",
-          "meta": "31,636 stars · TypeScript"
+          "meta": "31,971 stars · TypeScript"
         },
         {
           "id": "github:jundot/omlx",
           "title": "jundot/omlx",
-          "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存，并可从 macOS 菜单栏管理。适合在 Mac 本地跑模型推理的用户，亮点是把批处理、缓存和菜单栏操作整合到一起。",
+          "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存，并可从 macOS 菜单栏管理。适合在 Mac 本地部署推理服务的开发者，亮点是兼顾吞吐与易用性。",
           "href": "https://github.com/jundot/omlx",
-          "meta": "24,326 stars · Python"
+          "meta": "24,481 stars · Python"
         },
         {
           "id": "github:unslothai/unsloth",
           "title": "unslothai/unsloth",
-          "summary": "本地 UI，用于运行和训练 LLM 与扩散模型，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型。适合想在本地完成模型运行和训练的用户，值得看的是覆盖面较广的模型与格式支持。",
+          "summary": "本地 UI，用于运行和训练 LLM 与扩散模型，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、Gemma 4、FLUX 等模型。适合想在本地完成推理和微调的用户，值得看的是模型覆盖面较广。",
           "href": "https://github.com/unslothai/unsloth",
-          "meta": "80,983 stars · Python"
+          "meta": "81,211 stars · Python"
         },
         {
           "id": "github:mattpocock/skills",
           "title": "mattpocock/skills",
-          "summary": "一套面向真实工程场景的技能集合，直接来自作者的 .agents 目录。适合关注 Agent 工作流和工程实践的开发者，值得看的是这些技能如何组织并用于实际开发任务。",
+          "summary": "来自作者 .agents 目录的工程技能集合，定位是给真实工程师使用的 Agent 技能。适合关注 AI 编程工作流的人参考，亮点是直接来自实际使用环境而非演示项目。",
           "href": "https://github.com/mattpocock/skills",
-          "meta": "340,037 stars · Shell"
+          "meta": "340,481 stars · Shell"
         },
         {
           "id": "github:bitcoin/bitcoin",
           "title": "bitcoin/bitcoin",
-          "summary": "Bitcoin Core 的集成与暂存代码库。适合想了解比特币核心实现和参与开发的开发者，值得关注的是它作为比特币节点主要实现所承载的集成与测试流程。",
+          "summary": "Bitcoin Core 的集成与暂存代码库，是比特币核心实现的官方开发仓库。适合想跟踪协议实现和节点软件进展的开发者，值得看的是其长期维护的代码与流程。",
           "href": "https://github.com/bitcoin/bitcoin",
-          "meta": "91,180 stars · C++"
+          "meta": "91,308 stars · C++"
         },
         {
           "id": "github:Niko1221/Strata",
           "title": "Niko1221/Strata",
-          "summary": "目标是在任意消费级硬件上运行大模型，提供 Windows、Linux、Mac 一键安装。Strata 推理引擎支持 Intel、AMD、Nvidia 和 Apple 硬件，适合想在普通设备上本地跑大模型的用户。",
+          "summary": "让大模型在普通消费级硬件上运行，提供 Windows、Linux、Mac 一键安装。推理引擎覆盖 Intel、AMD、Nvidia 和 Apple 硬件，适合想在本地跑大模型的用户。",
           "href": "https://github.com/Niko1221/Strata",
-          "meta": "51,501 stars · C++"
+          "meta": "51,993 stars · C++"
         },
         {
           "id": "github:ggml-org/llama.cpp",
           "title": "ggml-org/llama.cpp",
-          "summary": "用 C/C++ 实现的 LLM 推理项目。适合关注本地推理和跨平台部署的开发者，值得看的是它以轻量方式在多种硬件上运行大语言模型的能力。",
+          "summary": "用 C/C++ 实现的 LLM 推理项目，以轻量和跨平台著称。适合需要在本地或边缘设备部署模型的开发者，值得看的是其广泛的硬件适配和活跃的生态。",
           "href": "https://github.com/ggml-org/llama.cpp",
-          "meta": "137,425 stars · C++"
+          "meta": "137,637 stars · C++"
         },
         {
           "id": "github:cursor/plugins",
           "title": "cursor/plugins",
-          "summary": "Cursor 的插件规范与官方插件集合。适合想为 Cursor 开发扩展或了解其插件机制的开发者，值得看的是规范定义和官方示例如何组织。",
+          "summary": "Cursor 的插件规范与官方插件集合。适合想为 Cursor 扩展能力或了解其插件机制的开发者，亮点是提供了官方规范与示例入口。",
           "href": "https://github.com/cursor/plugins",
-          "meta": "21,781 stars · TypeScript"
+          "meta": "21,894 stars · TypeScript"
         },
         {
           "id": "github:thesysdev/openui",
           "title": "thesysdev/openui",
-          "summary": "面向生成式 UI 的开放标准。适合关注 AI 生成界面和前端交互的开发者，值得看的是它试图为生成式 UI 建立统一规范，而非单一产品实现。",
+          "summary": "面向生成式 UI 的开放标准项目。适合关注 AI 生成界面与交互协议的开发者，值得看的是它试图为生成式 UI 建立通用规范。",
           "href": "https://github.com/thesysdev/openui",
-          "meta": "17,736 stars · TypeScript"
+          "meta": "18,211 stars · TypeScript"
         },
         {
           "id": "github:Alishahryar1/free-claude-code",
           "title": "Alishahryar1/free-claude-code",
-          "summary": "提供免费使用 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等十余种工具的方式，号称 1.3B+ 免费 token，可在终端、应用、IDE、手机和浏览器中使用。适合想低成本尝试多种编程 Agent 的用户，亮点是多工具、多模型和浏览器原生会话。",
+          "summary": "提供免费使用 Claude Code、Codex、OpenCode 等多种编程工具的方式，号称有 13 亿以上免费 token。支持终端、应用、IDE、手机和浏览器会话，适合想低成本尝试多工具组合的开发者。",
           "href": "https://github.com/Alishahryar1/free-claude-code",
-          "meta": "76,902 stars · Python"
+          "meta": "77,274 stars · Python"
         }
       ]
     }
