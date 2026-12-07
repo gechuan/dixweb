@@ -7,7 +7,7 @@ Chuan 的个人网站：播客《翻书吧》、每日 AI 资讯、探索和个�
 - [Astro](https://astro.build/) 静态站点
 - `src/data/*.json` 作为内容数据，配合 [Pages CMS](https://pagescms.org) 编辑
 - Cloudflare Workers Static Assets 部署
-- Cloudflare Worker Cron 触发每日 GitHub Actions 更新
+- Cloudflare Worker Cron 每天 08:35 更新资讯与探索，21:35 再更新一次探索
 - Cloudflare `_redirects` 处理旧路由
 
 ## 本地开发

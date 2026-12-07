@@ -2,6 +2,15 @@ name: Daily content update
 
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: '更新范围'
+        required: true
+        default: 'all'
+        type: choice
+        options:
+          - all
+          - trends
 
 permissions:
   contents: write
@@ -21,13 +30,22 @@ jobs:
           node-version: 22
           cache: npm
       - uses: actions/setup-python@v5
+        if: inputs.mode != 'trends'
         with:
           python-version: "3.12"
           cache: pip
           cache-dependency-path: rss-pipeline/requirements.txt
       - run: npm ci
       - run: python -m pip install -r rss-pipeline/requirements.txt
-      - run: ./scripts/update-content.sh
+        if: inputs.mode != 'trends'
+      - name: Update news and trends
+        if: inputs.mode != 'trends'
+        run: ./scripts/update-content.sh
+        env:
+          DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+      - name: Update trends only
+        if: inputs.mode == 'trends'
+        run: npm run build:fresh
         env:
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
       - name: Commit refreshed data
@@ -36,7 +54,11 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add src/data/rss.json src/data/trends.json
           if ! git diff --staged --quiet; then
-            git commit -m "自动更新资讯与探索"
+            if [ "${{ inputs.mode }}" = "trends" ]; then
+              git commit -m "自动更新探索"
+            else
+              git commit -m "自动更新资讯与探索"
+            fi
             git push
           fi
       - run: npm exec -- wrangler deploy

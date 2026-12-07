@@ -8,7 +8,8 @@
   "main": "src/worker/scheduler.js",
   "triggers": {
     "crons": [
-      "35 0 * * *"
+      "35 0 * * *",
+      "35 13 * * *"
     ]
   },
   "vars": {

@@ -5,12 +5,9 @@ import trends from '../data/trends.json';
 
 const external = { target: '_blank', rel: 'noopener noreferrer' };
 const total = trends.sources.reduce((sum, source) => sum + source.items.length, 0);
-const firstItemDate = trends.sources
-  .flatMap((source) => source.items.map((item) => item.date))
-  .find(Boolean);
-const dataDateLabel = firstItemDate
-  ? firstItemDate.replace(/月/, '.').replace(/日/, '')
-  : '最近一批';
+const snapshotDate = trends.updatedAt.replace(/^\d{4}年/, '').replace(/\s.*$/, '');
+const sourceDateLabel = (source: (typeof trends.sources)[number]) =>
+  source.items.map((item) => item.date).find(Boolean) ?? snapshotDate;
 const compactDate = (value: string) => value.replace(/月/, '.').replace(/日/, '');
 ---
 
@@ -21,7 +18,6 @@ const compactDate = (value: string) => value.replace(/月/, '.').replace(/日/, 
       <h1>看新技术和产品正在流向哪里</h1>
       <div class="prose page-intro"><p>Hugging Face 看研究，Product Hunt 看产品，GitHub 看工程。三个信号放在一起看。</p></div>
       <p class="page-stats">
-        <span>数据日期 <b>{dataDateLabel}</b></span>
         <span><b class="latin">{total}</b> 条趋势</span>
         <span>采集于 <b>{trends.updatedAt}</b></span>
       </p>
@@ -64,7 +60,7 @@ const compactDate = (value: string) => value.replace(/月/, '.').replace(/日/, 
               <span class="kicker">{source.note}</span>
               <h2>{source.title}</h2>
             </div>
-            <span class="latin">{source.items.length}</span>
+            <span>数据日期 {sourceDateLabel(source)} · <b class="latin">{source.items.length}</b> 条</span>
             <a class="more" href={source.href} {...external}>查看来源</a>
           </header>
           <div class="trend-list">

@@ -263,13 +263,14 @@ async function fetchHuggingFacePapers() {
         href: `https://huggingface.co/papers/${id}`,
         meta: id ? `arXiv ${id}${upvotes ? ` · ${upvotes} upvotes` : ''}` : 'Paper',
         date: formatDate(published),
+        publishedAt: Date.parse(published) || 0,
         upvotes,
       };
     })
     .filter(Boolean)
-    .sort((a, b) => b.upvotes - a.upvotes)
+    .sort((a, b) => b.publishedAt - a.publishedAt || b.upvotes - a.upvotes)
     .slice(0, LIMIT)
-    .map(({ upvotes, ...entry }) => entry);
+    .map(({ upvotes, publishedAt, ...entry }) => entry);
 }
 
 async function fetchProductHuntFeed() {

@@ -5,9 +5,9 @@
 | 环节 | 运行位置 | 说明 |
 | --- | --- | --- |
 | 代码仓库 | GitHub `gechuan/dixweb` | 唯一代码与内容数据来源 |
-| 定时触发 | Cloudflare Worker Cron | 北京时间每天 08:35 调用 GitHub API 触发 `workflow_dispatch` |
+| 定时触发 | Cloudflare Worker Cron | 北京时间每天 08:35 更新资讯与探索，21:35 只更新探索；均通过 GitHub API 触发 `workflow_dispatch` |
 | 资讯抓取与处理 | GitHub Actions | 抓取昨日 128 个 RSS 源，用 DeepSeek 生成中文标题、话题和导读 |
-| 探索趋势抓取 | GitHub Actions 构建前执行 | 直接获取 Hugging Face Papers API、Product Hunt Atom Feed 与 GitHub Trending 页面，并用 DeepSeek 改写中文标题与摘要 |
+| 探索趋势抓取 | GitHub Actions 构建前执行 | 获取 Hugging Face Papers、Product Hunt 与 GitHub Trending，并用 DeepSeek 改写；HF 优先最新 Daily Papers 日期，同日期再按 upvotes 排序 |
 | 网站构建 | GitHub Actions | `npm run build:fresh`，产物输出到 `dist/` |
 | 托管 | Cloudflare Workers Static Assets | Worker 名称 `dixweb` |
 | 线上入口 | Cloudflare | `https://www.deepintox.com`，Worker 地址 `https://dixweb.gechuan.workers.dev` |
@@ -62,17 +62,19 @@ npx wrangler secret list
 
 这个 token 只用于 Cloudflare Worker 调用 `workflow_dispatch`，不会写入仓库。
 
-## 每日自动更新
+## 自动更新
 
 触发器：`wrangler.jsonc` 中的 Cloudflare Worker Cron。
 
-- Cron：`35 0 * * *`，即北京时间每天 **08:35**
-- Cloudflare Worker 调用 GitHub `workflow_dispatch`
-- Workflow 文件：`.github/workflows/daily-update.yml`
-- 抓取窗口：北京时间昨天 00:00–24:00
-- 流程：Cloudflare 触发 → 抓取资讯 → DeepSeek 处理 → 刷新趋势并用 DeepSeek 改写 → Astro 构建 → 提交数据快照 → 部署 Cloudflare
-- 输出快照：`src/data/rss.json`、`src/data/trends.json`
-- 中间文件：`rss-pipeline/news_*.json` 只留在 runner，本地已忽略
+- 早间 Cron：`35 0 * * *`，即北京时间每天 **08:35**，以 `all` 模式更新资讯与探索。
+- 晚间 Cron：`35 13 * * *`，即北京时间每天 **21:35**，以 `trends` 模式只更新探索，不重复抓取或处理 RSS。
+- Cloudflare Worker 调用 GitHub `workflow_dispatch`，通过 `inputs.mode` 指定更新范围。
+- Workflow 文件：`.github/workflows/daily-update.yml`。
+- 早间资讯抓取窗口：北京时间昨天 00:00–24:00。
+- 早间流程：抓取资讯 → DeepSeek 处理 → 刷新趋势并用 DeepSeek 改写 → Astro 构建 → 提交数据快照 → 部署 Cloudflare。
+- 晚间流程：刷新趋势并用 DeepSeek 改写 → Astro 构建 → 提交数据快照 → 部署 Cloudflare。
+- 输出快照：`src/data/rss.json`、`src/data/trends.json`；晚间只更新后者。
+- 中间文件：`rss-pipeline/news_*.json` 只留在 runner，本地已忽略。
 
 Cloudflare Cron 只负责触发；更新和部署仍在 GitHub Actions 中执行。GitHub 原生 `schedule` 已移除，避免同一任务被触发两次。
 
@@ -81,9 +83,17 @@ Cloudflare Cron 只负责触发；更新和部署仍在 GitHub Actions 中执行
 在 GitHub Actions 页面选择 **Daily content update → Run workflow**，或使用命令：
 
 ```bash
+# 资讯与探索全部更新
 gh workflow run 'Daily content update' \
   --repo gechuan/dixweb \
-  --ref main
+  --ref main \
+  -f mode=all
+
+# 只更新探索
+gh workflow run 'Daily content update' \
+  --repo gechuan/dixweb \
+  --ref main \
+  -f mode=trends
 ```
 
 查看最近任务：
@@ -148,10 +158,10 @@ DEEPSEEK_API_KEY='你的-api-key' npm run build:fresh
 ```bash
 curl -I https://www.deepintox.com
 curl -L --max-time 30 -sS https://www.deepintox.com/rss | grep -m 1 'reader-item'
-curl -L --max-time 30 -sS https://www.deepintox.com/trends | grep -m 1 '更新于'
+curl -L --max-time 30 -sS https://www.deepintox.com/trends | grep -m 1 '数据日期'
 ```
 
-同时确认 GitHub Actions 全绿，并查看最新提交是否为 `自动更新资讯与探索`。
+同时确认 GitHub Actions 全绿，并查看最新提交是否为 `自动更新资讯与探索` 或 `自动更新探索`。晚间任务应只改动 `src/data/trends.json`。
 
 ## 回滚
 
@@ -171,7 +181,7 @@ npx wrangler rollback <version-id>
 ```bash
 git revert <commit-id>
 git push origin main
-gh workflow run 'Daily content update' --repo gechuan/dixweb --ref main
+gh workflow run 'Daily content update' --repo gechuan/dixweb --ref main -f mode=all
 ```
 
 只回滚 Cloudflare 不会修改 Git 中的数据快照；下一次自动任务会把旧快照重新部署回来。
@@ -190,6 +200,6 @@ gh workflow run 'Daily content update' --repo gechuan/dixweb --ref main
 
 ## 资源与成本
 
-- Cloudflare：每天一次静态资源部署，访问请求模式不变，额外成本基本为 0。
-- GitHub Actions：每次约 1–2 分钟，每月约 30–60 分钟，通常在免费额度内。
-- DeepSeek：按 API 用量计费，覆盖资讯处理与探索页 30 条改写，是唯一需要关注的可变成本。
+- Cloudflare：每天两次静态资源部署，访问请求模式不变，额外成本基本为 0。
+- GitHub Actions：早间全量更新与晚间探索更新分开执行，晚间不安装 Python 依赖，通常在免费额度内。
+- DeepSeek：按 API 用量计费；资讯每天处理一次，探索页 30 条改写每天两次，是唯一需要关注的可变成本。
