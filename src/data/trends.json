@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月7日 21:36",
+  "updatedAt": "2026年12月8日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,82 +9,82 @@
       "items": [
         {
           "id": "huggingface:2612.04464",
-          "title": "ORGWorld：在真实公司环境中评测AI代理的协作能力",
-          "summary": "现有代理基准难以判断AI能否在无人监督下完成一整天的组织工作。ORGWorld构建了56个模拟公司环境，每个环境包含九小时工作日、九套业务系统、员工手册和15位模拟同事，任务涵盖日常运营与跨部门项目，需要代理推断职责、动态调整优先级并与同事协作。值得关注的是它结合专家评审与可解性检查，检验代理在多重约束下能否可靠履行组织责任。",
+          "title": "ORGWorld：在真实公司环境中评估AI代理的协作能力",
+          "summary": "现有代理基准难以判断AI能否在无人监督下完成一整天组织工作。ORGWorld构建56个模拟公司环境，每个包含九小时工作日、九个业务系统、员工手册和15位模拟同事，任务涵盖日常运营与需同事协作的跨部门项目，考察代理推断职责、动态调整优先级和按时协调的能力。",
           "href": "https://huggingface.co/papers/2612.04464",
-          "meta": "arXiv 2612.04464 · 72 upvotes",
+          "meta": "arXiv 2612.04464 · 82 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.07395",
           "title": "MiniMax稀疏注意力2：面向前沿规模的硬件高效长上下文建模",
-          "summary": "稀疏注意力虽能降低理论计算量，却未必带来端到端加速，实际效率受GPU矩阵单元、特殊函数吞吐及计算通信内存调度制约。MSA2与硬件约束协同设计：主分支采用共享KV的MQA并扩大查询头与头维度，提升算术强度并摊销softmax开销；索引分支仅用低精度矩阵乘法和最大值归约对块打分，并用学习式softmax池化压缩键。两层前瞻机制进一步为块选择提供信息，值得关注其…",
+          "summary": "稀疏注意力虽能降低理论计算量，却未必带来实际加速，现代GPU上的效率还受矩阵单元算术强度、特殊函数吞吐及计算通信内存调度制约。MSA2与硬件约束协同设计：主分支用共享KV的MQA配合扩展查询头和更大头维度提升算术强度，索引分支以低精度矩阵乘法和最大值归约完成块评分，并引入两层前瞻。",
           "href": "https://huggingface.co/papers/2612.07395",
-          "meta": "arXiv 2612.07395 · 42 upvotes",
+          "meta": "arXiv 2612.07395 · 46 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.07890",
-          "title": "CodeV：用代理式编码驾驭视频生成",
-          "summary": "视频生成正从粗粒度合成转向细粒度导演式控制，但现有模型仍难满足复杂组合约束，如精细意图对齐、准确且富有表现力的运动动态，以及跨镜头和视角的场景状态一致性。CodeV将代码驱动的时空代理生成与基于扩散的逼真视频合成结合，通过分层代理编排协调约束理解、时空规划、自适应运动建模与代码生成，并用约束感知自适应精化做执行验证和定向迭代修正。值得关注的是它把可执行代码…",
+          "title": "CodeV：用代理式编程驾驭视频生成",
+          "summary": "视频生成正从粗粒度合成转向细粒度导演控制，但现有模型仍难满足复杂组合约束，如细粒度意图对齐、准确富有表现力的运动动态，以及跨镜头和视角的场景状态一致性。CodeV将代码驱动的时空代理生成与基于扩散的逼真视频合成结合，通过分层代理编排协调约束解读、时空规划、自适应运动建模与代码生成，并用约束感知自适应精化做执行验证和迭代修正。",
           "href": "https://huggingface.co/papers/2612.07890",
-          "meta": "arXiv 2612.07890 · 34 upvotes",
+          "meta": "arXiv 2612.07890 · 37 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2611.35062",
           "title": "迈向社交世界模型：涌现故事与可玩电影世界",
-          "summary": "该研究设想能维持持久演化虚拟社会的社交世界模型，让自主角色积累经历、发展关系并创造人们可观看、进入和影响的故事。实现这一愿景需保留连接事件、关系与用户行为的社会因果链。Zooo-WM围绕三项能力推进：长时程社会演化、显式状态控制和多代理交互，从而支持持续展开的社会历史，让有意义的故事可被发掘、从不同视角体验并经用户参与塑造。值得关注的是它把涌现叙事、电影级…",
+          "summary": "研究设想能维持持续演化虚拟社会的社交世界模型，自主角色可积累经历、发展关系并创造人们能观看、进入和影响的故事。实现这一愿景需保留连接事件、关系和用户行为的社会因果。Zooo-WM围绕长程社会演化、显式状态控制和多代理交互三项能力构建，支持从不同视角体验并参与塑造持续展开的社会历史。",
           "href": "https://huggingface.co/papers/2611.35062",
-          "meta": "arXiv 2611.35062 · 27 upvotes",
+          "meta": "arXiv 2611.35062 · 31 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.07628",
           "title": "PokéWorld：为长达数小时的角色扮演游戏训练视频世界模型",
-          "summary": "视频世界模型能根据交互输入生成看似合理的内容，但结果可能与久远历史不一致。该工作首次在《宝可梦绿宝石》中研究数小时游玩跨度下的这一差距：几分钟甚至几小时前的选择会决定屏幕内容或剧情事件是否发生。为此构建PokéLogic基准，用带程序状态标注的游戏过程测试输入效果、持久性和历史依赖事件，包括模型是否记得开局选择的伙伴。研究发现标准训练在长上下文游戏逻辑上失…",
+          "summary": "视频世界模型能根据交互输入生成看似合理的内容，但结果可能与久远历史不一致。研究首次在《宝可梦绿宝石》数小时游玩中考察这一差距：几分钟甚至几小时前的选择决定屏幕内容或剧情事件是否发生。团队构建带程序状态标注的PokéLogic基准，测试输入效果、持久性和依赖历史的事件，发现标准训练在长上下文游戏逻辑上失败，并提出三阶段训练方案PokéWorld。",
           "href": "https://huggingface.co/papers/2612.07628",
-          "meta": "arXiv 2612.07628 · 26 upvotes",
+          "meta": "arXiv 2612.07628 · 29 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.03822",
           "title": "逆向VFX：从文本和视频恢复可执行特效树",
-          "summary": "生成模型已能产出逼真的3D资产和4D动态，但游戏与影视中的实时视觉特效仍难处理：视频生成器输出不可编辑的像素，而让大模型写引擎代码又面对庞大接口且错误常被静默忽略。该工作把特效生成视为逆问题：给定文本描述和可选参考视频帧，恢复一棵特效树，即封闭词汇表程序，由确定性执行器编译为Unreal Engine、Unity或Godot中的原生特效。由于树是监督目标，…",
+          "summary": "生成模型已能产出逼真的3D资产和4D动态，但游戏影视中的实时视觉特效仍具挑战：视频生成器输出不可编辑像素，让大模型写引擎代码又面临庞大接口且错误常被静默忽略。研究将特效生成视为逆问题：给定文本描述和可选参考视频帧，恢复一棵特效树，即由确定性执行器编译为Unreal、Unity或Godot原生特效的封闭词汇程序，并用渲染在环数据引擎扩充配对语料。",
           "href": "https://huggingface.co/papers/2612.03822",
-          "meta": "arXiv 2612.03822 · 24 upvotes",
+          "meta": "arXiv 2612.03822 · 25 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.05000",
-          "title": "EasySwitch：面向长时程一致流式数字人的灵活参考切换",
-          "summary": "现有流式数字人方法支持连续音视频生成，但在电商广告等场景仍有挑战：数字人需在多个参考主体间切换，并在再次出现时忠实还原，同时保持数字人与背景一致。参考主体信息可能随时序上下文演化而丢失，生成中使用它也可能无意改变数字人或背景，导致长时程不一致。EasySwitch将持久参考存储与依赖内容的参考使用解耦：设计按参考ID跨视频块保留语义与外观特征的持久参考记忆…",
+          "title": "EasySwitch：面向长时一致流式虚拟人的灵活参考切换",
+          "summary": "现有流式虚拟人方法虽支持连续音视频生成，但在电商广告等场景仍面临挑战：需在参考主体间切换并在再次出现时忠实还原，同时保持虚拟人和背景一致。参考信息可能随时序上下文丢失，生成中使用又可能意外改变虚拟人或背景。EasySwitch将持久参考存储与依赖内容的参考使用解耦，设计按参考ID跨视频块保留语义和外观特征的持久参考记忆，并引入内容自适应参考调制器选择性融合。",
           "href": "https://huggingface.co/papers/2612.05000",
-          "meta": "arXiv 2612.05000 · 21 upvotes",
+          "meta": "arXiv 2612.05000 · 22 upvotes",
+          "date": "12月7日"
+        },
+        {
+          "id": "huggingface:2612.05783",
+          "title": "真正的老师是数据：让扩散模型 rollout 匹配数据分布",
+          "summary": "扩散模型后训练通常依赖教师分数或中间预测，但黑盒生成器无法获取这些信息，且会把学生限制在教师分布内；直接微调只监督前向加噪数据，采样状态缺乏监督。研究提出DaRo，监督信号仅来自目标图像：将每步rollout状态分布与同噪声水平的目标图像分布匹配，构建分布走廊，并用冻结视觉编码器的token特征分布能量距离鼓励模式覆盖，每个损失只更新产生对应状态的步骤。",
+          "href": "https://huggingface.co/papers/2612.05783",
+          "meta": "arXiv 2612.05783 · 22 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.05699",
           "title": "什么能迁移到动作：连接VLM能力与VLA性能",
-          "summary": "机器人操作需要跨任务、物体和场景泛化，研究者希望利用视觉语言模型预训练获得的世界先验，由此形成VLA范式。但这引出两个问题：更强的VLM表现是否对应更好的VLA表现？VLM能力能否在适配后保留并影响动作预测？为此提出VLM-VLA系统研究框架，包含面向操作相关能力的VLM-VLA-Bench基准，以及结合相关性与干预分析的VLM-VLA-Analysis。…",
+          "summary": "机器人操作需要跨任务、物体和场景泛化，研究者希望利用视觉语言模型预训练获得的世界先验，由此形成视觉-语言-动作范式。但这引出两个问题：更强的VLM表现是否对应更好的VLA表现？VLM能力能否在适配后保留并影响动作预测？研究提出VLM-VLA系统框架，包含面向操作相关能力的VLM-VLA-Bench基准，以及结合相关性与干预分析的VLM-VLA-Analys…",
           "href": "https://huggingface.co/papers/2612.05699",
-          "meta": "arXiv 2612.05699 · 19 upvotes",
+          "meta": "arXiv 2612.05699 · 21 upvotes",
           "date": "12月7日"
         },
         {
           "id": "huggingface:2612.06392",
           "title": "VideoPkg：让小视频代理用代码作为动作",
-          "summary": "代码作为动作让视频代理通过可执行Python代码收集证据并完成计算。小型视觉语言模型推理更快、可部署在内存受限设备上，但往往写不出可靠代码来完成提取视频片段、裁剪帧等任务，因而拿不到推理所需的视觉证据。VideoPkg旨在降低视频推理中的写代码负担：提供可导入的视频处理与感知辅助包供代理调用，同时保留自由编写代码的空间。配套的Code-as-Action…",
+          "summary": "代码即动作让视频代理通过可执行Python代码收集证据并计算，小型视觉语言模型推理更快、可部署在内存受限设备，但常难写出可靠代码来提取片段和裁剪帧，因而拿不到推理所需视觉证据。VideoPkg提供可导入的视频处理与感知辅助包，代理可调用同时仍能自由编写代码；配套的CAVH框架连接代码执行与视频感知服务，保留任务状态并返回反馈和选定视觉观察。",
           "href": "https://huggingface.co/papers/2612.06392",
-          "meta": "arXiv 2612.06392 · 17 upvotes",
-          "date": "12月7日"
-        },
-        {
-          "id": "huggingface:2612.05284",
-          "title": "机器人不应从头开始",
-          "summary": "新的任务回合不一定是新问题，过去的尝试可能已握有机器人下次成功的关键：成功提供可延续的策略，失败带来可继承的教训。把这些经验带入相似任务，机器人便能基于已有积累而非从头开始。SnowBall框架将过往机器人执行记录转化为冻结视觉语言模型可复用的经验：记忆代理先把执行记录变成条件案例和可复用知识，向VLM提供适用条件与支持证据；VLM据此判断经验如何应用于当…",
-          "href": "https://huggingface.co/papers/2612.05284",
-          "meta": "arXiv 2612.05284 · 17 upvotes",
+          "meta": "arXiv 2612.06392 · 19 upvotes",
           "date": "12月7日"
         }
       ]
@@ -97,8 +97,8 @@
       "items": [
         {
           "id": "producthunt:1347143",
-          "title": "Centaur Video：用 AI 辅助制作更自然的视频",
-          "summary": "一款借助 AI 辅助工具制作视频的产品，主打让成片更接近真人表达。适合需要快速产出视频、又希望保留自然感的创作者，值得关注其 AI 在视频制作流程中的介入方式。",
+          "title": "Centaur Video：用 AI 辅助工具制作更自然的视频",
+          "summary": "Centaur Video 是一款借助 AI 辅助工具来制作视频的产品，主打让成片更接近真人表达、减少机械感。适合需要批量产出视频、又希望保留自然观感的创作者参考。",
           "href": "https://www.producthunt.com/products/centaur-video",
           "meta": "Maker · Vaibhav Maheshwari",
           "date": "12月7日"
@@ -106,15 +106,15 @@
         {
           "id": "producthunt:1347090",
           "title": "Ante：面向 AI 时代的知识库",
-          "summary": "Ante 定位为 AI 时代的知识库产品，核心是围绕 AI 使用场景来组织和管理知识。适合需要把资料沉淀为可调用知识资产的团队或个人，值得看它如何衔接知识管理与 AI 工作流。",
+          "summary": "Ante 定位为 AI 时代的知识库产品，面向需要沉淀和调用知识内容的用户。具体形态和功能细节有限，值得关注它如何围绕 AI 场景组织知识。",
           "href": "https://www.producthunt.com/products/ante-3",
           "meta": "Maker · Lambros Photios",
           "date": "12月7日"
         },
         {
           "id": "producthunt:1346975",
-          "title": "HippO：在手机上掌控工作站的 AI 编程代理",
-          "summary": "HippO 把工作站上的 AI 编程代理延伸到手机端，让用户随时查看和操作。适合依赖 AI 代理写代码、又不想被固定在电脑前的开发者，值得关注移动端管理代理的交互设计。",
+          "title": "HippO：在手机上管理工作站里的 AI 编程代理",
+          "summary": "HippO 把工作站上运行的 AI 编程代理延伸到手机端，让用户随时查看和操作。适合需要远程跟进编码任务、不想被绑在电脑前的开发者了解。",
           "href": "https://www.producthunt.com/products/hippo-3",
           "meta": "Maker · Adhwaith A S",
           "date": "12月7日"
@@ -122,15 +122,15 @@
         {
           "id": "producthunt:1346828",
           "title": "Hook Demo：用自有素材剪出应用社交内容",
-          "summary": "这款产品从用户自己的视频素材中剪辑出适合应用推广的社交内容。适合需要持续产出社媒素材的团队，值得看它如何把原始素材快速转化为可发布的短视频。",
+          "summary": "Hook Demo 主打从用户自己拍摄的素材中剪辑出适合应用推广的社交内容。适合缺少专门剪辑人力、又想持续产出短视频素材的团队参考。",
           "href": "https://www.producthunt.com/products/hook-demo",
           "meta": "Maker · Alex Hubschman",
           "date": "12月7日"
         },
         {
           "id": "producthunt:1346759",
-          "title": "egomemo：让参考资料常驻视野的 Mac 笔记应用",
-          "summary": "egomemo 是一款 Mac 笔记应用，特点是让参考资料始终保持在视野中。适合写作、研究时需要边看边记的用户，值得关注它在笔记与参考材料同屏组织上的做法。",
+          "title": "egomemo：让参考资料始终可见的 Mac 笔记应用",
+          "summary": "egomemo 是一款 Mac 笔记应用，核心特点是把参考资料保持在视野内，方便写作或整理时随时对照。适合需要边看材料边记录的 Mac 用户关注。",
           "href": "https://www.producthunt.com/products/egomemo",
           "meta": "Maker · seiya osawa",
           "date": "12月7日"
@@ -138,15 +138,15 @@
         {
           "id": "producthunt:1346720",
           "title": "Dimble：面向 macOS 27 的另类菜单栏管理器",
-          "summary": "Dimble 是一款针对 macOS 27 的菜单栏管理工具，走的是不同于常见方案的路线。适合菜单栏图标较多、希望重新整理工作区秩序的用户，值得看它与系统新版本的适配思路。",
+          "summary": "Dimble 是一款针对 macOS 27 的菜单栏管理工具，走的是与常见方案不同的路线。适合菜单栏图标较多、想换一种整理方式的 Mac 用户了解。",
           "href": "https://www.producthunt.com/products/dimble",
           "meta": "Maker · Gabriel Faucon",
           "date": "12月7日"
         },
         {
           "id": "producthunt:1346704",
-          "title": "Verduni：点按翻译的语言学习 PDF 与电子书阅读器",
-          "summary": "Verduni 把语言学习和阅读结合起来，在 PDF 与电子书阅读器中支持点按翻译。适合通过原版读物学外语的用户，值得关注翻译交互如何减少阅读中断。",
+          "title": "Verduni：点按翻译 PDF 与电子书的语言学习阅读器",
+          "summary": "Verduni 把语言学习和阅读结合起来，在 PDF 与电子书阅读器里支持点按翻译。适合想通过原版材料学外语、又不想频繁切换工具的用户参考。",
           "href": "https://www.producthunt.com/products/verduni",
           "meta": "Maker · Dax Advincula",
           "date": "12月7日"
@@ -154,15 +154,15 @@
         {
           "id": "producthunt:1346700",
           "title": "Miga：把 TikTok 和 Instagram 食谱变成真正的菜谱",
-          "summary": "Miga 能把 TikTok 和 Instagram 上的食谱内容整理成可实际操作的菜谱。适合常从短视频找灵感做饭的用户，值得看它如何把松散的内容转化为清晰的步骤。",
+          "summary": "Miga 针对社交媒体上流传的食谱内容，将其整理成可实际操作的菜谱。适合常从 TikTok 和 Instagram 找灵感、但苦于视频步骤零散的用户关注。",
           "href": "https://www.producthunt.com/products/miga",
           "meta": "Maker · Tomas Morales",
           "date": "12月7日"
         },
         {
           "id": "producthunt:1346519",
-          "title": "Opaline：Claude Code、Codex 和 Antigravity 的本地分析",
-          "summary": "Opaline 为 Claude Code、Codex 和 Antigravity 提供本地分析能力。适合关注 AI 编程工具使用情况的开发者，值得看它如何在本地统计和分析这些工具的运行数据。",
+          "title": "Opaline：面向 Claude Code、Codex 和 Antigravity 的本地分析",
+          "summary": "Opaline 为 Claude Code、Codex 和 Antigravity 提供本地分析能力，帮助用户了解这些 AI 编程工具的使用情况。适合关注编码代理效率与本地数据处理的开发者参考。",
           "href": "https://www.producthunt.com/products/rudel",
           "meta": "Maker · evren",
           "date": "12月7日"
@@ -170,7 +170,7 @@
         {
           "id": "producthunt:1346337",
           "title": "Virtual Audio Cable：在 Windows 应用间录制、路由和混合音频",
-          "summary": "这款工具面向 Windows，可在不同应用之间录制、路由和混合音频。适合需要灵活管理多路声音来源的用户，值得关注它在应用级音频调度上的具体能力。",
+          "summary": "Virtual Audio Cable 用于在 Windows 应用之间录制、路由和混合音频，解决多程序音频流转的问题。适合直播、录音或需要灵活分配音频输出的用户了解。",
           "href": "https://www.producthunt.com/products/virtual-audio-cable",
           "meta": "Maker · Eugene Muzychenko",
           "date": "12月7日"
@@ -186,72 +186,72 @@
         {
           "id": "github:RinDig/icm-architect",
           "title": "RinDig/icm-architect",
-          "summary": "一个 Agent 技能：把任意流程、想法或问题设计成 ICM 工作区，用文件夹结构充当智能体架构；也能把已有文件夹重构为这种结构。适合想用目录组织 Agent 逻辑、梳理复杂任务的人参考。",
+          "summary": "一个面向 Agent 的技能：把任意流程、想法或问题设计成 ICM 工作区，用文件夹结构充当 Agent 架构；也能把已有文件夹重构为这种结构。适合想用目录组织 Agent 能力、梳理项目结构的人参考。",
           "href": "https://github.com/RinDig/icm-architect",
-          "meta": "8,019 stars · Python"
+          "meta": "8,786 stars · Python"
         },
         {
           "id": "github:Niko1221/Strata",
           "title": "Niko1221/Strata",
           "summary": "主打在普通消费级硬件上跑大模型，Windows、Linux、Mac 一键安装。其推理引擎覆盖 Intel、AMD、Nvidia 和 Apple 硬件，适合想在本地设备上部署大模型的用户关注。",
           "href": "https://github.com/Niko1221/Strata",
-          "meta": "55,542 stars · C++"
+          "meta": "56,195 stars · C++"
         },
         {
           "id": "github:bitcoin/bitcoin",
           "title": "bitcoin/bitcoin",
-          "summary": "比特币核心（Bitcoin Core）的集成与暂存代码库，是比特币节点实现的官方主仓库。适合想了解比特币协议实现、节点运行机制或参与相关开发的读者。",
+          "summary": "比特币核心（Bitcoin Core）的集成与暂存代码库，是比特币节点实现的主要上游仓库。适合想了解比特币协议实现、节点运行机制或参与相关开发的读者。",
           "href": "https://github.com/bitcoin/bitcoin",
-          "meta": "91,976 stars · C++"
+          "meta": "92,059 stars · C++"
         },
         {
           "id": "github:thesysdev/openui",
           "title": "thesysdev/openui",
-          "summary": "面向生成式 UI 的开放标准项目，试图为 AI 动态生成界面建立统一规范。适合关注生成式界面、AI 交互形态和前端标准演进的开发者了解。",
+          "summary": "面向生成式 UI 的开放标准项目，试图为 AI 生成界面建立统一规范。适合关注生成式 UI、AI 交互界面和前端标准演进的开发者了解。",
           "href": "https://github.com/thesysdev/openui",
-          "meta": "20,094 stars · TypeScript"
+          "meta": "20,575 stars · TypeScript"
         },
         {
           "id": "github:Infisical/infisical",
           "title": "Infisical/infisical",
-          "summary": "开源平台，用于保护密钥、证书、访问权限以及 AI Agent 相关凭据。适合需要统一管理敏感信息、构建安全访问体系或为智能体配置权限的团队参考。",
+          "summary": "开源平台，用于保护密钥、证书、访问权限以及 AI Agent 相关凭据。适合需要统一管理敏感信息、构建密钥与访问控制体系的团队评估。",
           "href": "https://github.com/Infisical/infisical",
-          "meta": "32,872 stars · TypeScript"
+          "meta": "33,071 stars · TypeScript"
         },
         {
           "id": "github:jesdga95/basalt",
           "title": "jesdga95/basalt",
-          "summary": "针对 NVIDIA Blackwell 架构优化的本地推理引擎，聚焦在新一代显卡上提升模型运行效率。适合使用 Blackwell 硬件、关注本地推理性能的开发者查看。",
+          "summary": "针对 NVIDIA Blackwell 架构优化的本地推理引擎。适合使用 Blackwell 显卡、希望在本地高效运行模型的用户关注其优化思路和实际表现。",
           "href": "https://github.com/jesdga95/basalt",
-          "meta": "3,809 stars · C++"
+          "meta": "4,014 stars · C++"
         },
         {
           "id": "github:magnitudedev/magnitude",
           "title": "magnitudedev/magnitude",
-          "summary": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上运行，让普通 Mac 和 PC 也能跑起来。支持 Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU，适合硬件有限但想本地跑模型的用户。",
+          "summary": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上运行，让普通 Mac 和 PC 也能跑起来。支持 Apple Silicon、NVIDIA、AMD、Intel 以及纯 CPU，适合硬件有限但想本地推理的用户。",
           "href": "https://github.com/magnitudedev/magnitude",
-          "meta": "11,113 stars · Rust"
+          "meta": "11,750 stars · Rust"
         },
         {
           "id": "github:unslothai/unsloth",
           "title": "unslothai/unsloth",
-          "summary": "提供本地界面来运行和训练 LLM 与扩散模型，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型。适合想在本地完成模型推理和微调的用户。",
+          "summary": "提供本地界面来运行和训练 LLM 与扩散模型，支持 GGUF、MLX 以及 Qwen4、DeepSeek-V4.1、MiniMax-H3、Gemma 4、FLUX 等模型。适合想在本地完成模型运行与微调的用户。",
           "href": "https://github.com/unslothai/unsloth",
-          "meta": "81,926 stars · Python"
+          "meta": "82,118 stars · Python"
         },
         {
           "id": "github:jundot/omlx",
           "title": "jundot/omlx",
-          "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存，并可从 macOS 菜单栏管理。适合在 Mac 上部署本地模型服务、关注吞吐与缓存优化的用户。",
+          "summary": "面向 Apple Silicon 的 LLM 推理服务器，支持连续批处理和 SSD 缓存，并可从 macOS 菜单栏管理。适合在 Mac 上部署本地推理服务、关注批处理与缓存优化的用户。",
           "href": "https://github.com/jundot/omlx",
-          "meta": "24,928 stars · Python"
+          "meta": "25,013 stars · Python"
         },
         {
           "id": "github:lukasz-madon/awesome-remote-job",
           "title": "lukasz-madon/awesome-remote-job",
-          "summary": "一份精选的远程工作与相关资源清单，灵感来自 awesome-python 系列。适合正在寻找远程岗位、了解远程工作工具和社区资源的读者收藏参考。",
+          "summary": "一份精选的远程工作与相关资源清单，灵感来自 awesome-python 类项目。适合正在寻找远程岗位、了解远程工作资源和实践的人群参考。",
           "href": "https://github.com/lukasz-madon/awesome-remote-job",
-          "meta": "53,585 stars"
+          "meta": "54,249 stars"
         }
       ]
     }
