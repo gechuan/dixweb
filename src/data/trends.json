@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月8日 21:36",
+  "updatedAt": "2026年12月9日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,83 +8,83 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.05429",
-          "title": "Vidu S3：实时交互、视频编辑与代码驱动游戏",
-          "summary": "Vidu S3 是一组基于大规模混合专家骨干的模型，可在消费级 GPU 上实时输出 1080p 视频。它包含角色交互、流式视频编辑和代码驱动游戏三个方向，支持左右眼同步视图，适合实时虚拟人与空间交互场景。",
-          "href": "https://huggingface.co/papers/2612.05429",
-          "meta": "arXiv 2612.05429 · 145 upvotes",
-          "date": "12月8日"
-        },
-        {
-          "id": "huggingface:2612.05701",
-          "title": "具身智能分级：迈向自进化机器人的愿景与路线图",
-          "summary": "论文提出具身智能六级框架 LoEI，从程序化控制到学习过程本身的改进，并同时考察任务广度与学习自主性。作者给出评估协议和报告模板，追踪技能、策略与记忆的保留更新，并审计了 24 个公开系统。",
-          "href": "https://huggingface.co/papers/2612.05701",
-          "meta": "arXiv 2612.05701 · 98 upvotes",
-          "date": "12月8日"
-        },
-        {
-          "id": "huggingface:2612.11222",
-          "title": "首尔驾驶模型：把真实街道变成可编程驾驶世界",
-          "summary": "该工作将城市级交通仿真与视频生成耦合，不只依据街景图像还原外观，还建模信号变化、车流和驾驶员反应。LLM 智能体把自然语言假设请求转成可执行程序，适合研究城市交通与驾驶世界模型。",
-          "href": "https://huggingface.co/papers/2612.11222",
-          "meta": "arXiv 2612.11222 · 95 upvotes",
+          "id": "huggingface:2612.11533",
+          "title": "LoopMax：面向循环 Transformer 的激进投机解码",
+          "summary": "循环 Transformer 通过反复复用同一组 Transformer 块，以较小参数量取得不错效果，但解码延迟偏高。LoopMax 针对这一结构设计投机解码框架：复用目标模型预训练权重和最终循环的前缀 KV 缓存，在浅层并行草拟多个 token，并引入跨循环深度的投机验证，以减少草稿与全深度目标不一致带来的接受前缀缩短问题。",
+          "href": "https://huggingface.co/papers/2612.11533",
+          "meta": "arXiv 2612.11533 · 63 upvotes",
           "date": "12月8日"
         },
         {
           "id": "huggingface:2612.10935",
-          "title": "ManyUp：多视角任意特征上采样",
-          "summary": "ManyUp 面向把预训练视觉基础模型的 2D 特征提升到 3D 几何时的分辨率粗和跨视角不一致问题。它利用几何基础模型给出的稠密 3D 点图作为显式几何桥梁，在一次前向中联合上采样并聚合多视角特征，且不依赖特定骨干。",
+          "title": "ManyUp：多视图任意特征上采样",
+          "summary": "把预训练视觉基础模型的 2D 特征提升到重建的 3D 几何上，是开放世界 3D 场景理解的思路，但受限于 patch 分辨率粗和跨视图不一致。ManyUp 是特征无关框架，单次前向即可对任意冻结 VFM 的多视图特征联合上采样与聚合；它不靠全对全跨视图注意力隐式学习对应，而是用几何基础模型给出的稠密 3D 点图作为显式几何桥梁，把局部 2D 窗口注意力扩展…",
           "href": "https://huggingface.co/papers/2612.10935",
-          "meta": "arXiv 2612.10935 · 42 upvotes",
-          "date": "12月8日"
-        },
-        {
-          "id": "huggingface:2612.11533",
-          "title": "LoopMax：面向循环 Transformer 的激进投机解码",
-          "summary": "循环 Transformer 以紧凑参数反复复用共享块，但解码延迟偏高。LoopMax 复用目标模型预训练权重和末轮前缀 KV 缓存，在浅层并行草拟多个 token，并引入跨循环深度的投机验证，以提升循环模型的推理速度。",
-          "href": "https://huggingface.co/papers/2612.11533",
-          "meta": "arXiv 2612.11533 · 30 upvotes",
-          "date": "12月8日"
-        },
-        {
-          "id": "huggingface:2612.11007",
-          "title": "ReEmbody：零样本数据迁移的跨具身机器人学习",
-          "summary": "ReEmbody 试图解决机器人数据虽多、新具身却缺任务示范的问题。它把源示范转换为目标机器人可用的训练数据，通过任务关系契约、接触与时间证据引导 LLM 智能体生成控制器，无需采集目标任务示范。",
-          "href": "https://huggingface.co/papers/2612.11007",
-          "meta": "arXiv 2612.11007 · 30 upvotes",
-          "date": "12月8日"
-        },
-        {
-          "id": "huggingface:2612.07585",
-          "title": "UniGaussianGPT：可组合 3D 高斯场景的统一自回归理解与生成",
-          "summary": "现有 3D 生成多依赖扩散整体精修，自回归方法则逐步构建高斯场景但常缺语义、遮挡面空洞。UniGaussianGPT 在每个单元预测物体类别，并用完整目标与 3D 属性监督补全表面，在 3D-FRONT 上取得领先的语义效果。",
-          "href": "https://huggingface.co/papers/2612.07585",
-          "meta": "arXiv 2612.07585 · 30 upvotes",
-          "date": "12月8日"
-        },
-        {
-          "id": "huggingface:2612.02290",
-          "title": "GigaEvo-Robotics：从失败推演到可复用技能的长程机器人任务",
-          "summary": "该框架结合编码智能体、推演驱动的程序改进和质量多样性搜索，自动开发并复用闭环机器人控制器。搜索中积累的经验被蒸馏为可执行技能库、文本洞察和完整规划器，供后续长程操作任务继续使用。",
-          "href": "https://huggingface.co/papers/2612.02290",
-          "meta": "arXiv 2612.02290 · 28 upvotes",
+          "meta": "arXiv 2612.10935 · 46 upvotes",
           "date": "12月8日"
         },
         {
           "id": "huggingface:2612.06732",
           "title": "统一连续扩散的多模态建模",
-          "summary": "论文研究用连续扩散同时生成文本和图像的统一多模态模型，考察这是否缓解自回归语言建模与连续扩散视觉建模之间的目标竞争。在从头预训练的受控对比中，统一生成建模改善了联合优化和梯度对齐。",
+          "summary": "现有统一多模态模型虽统一了模态，却未统一生成方式：语言用自回归下一 token 预测，视觉用连续扩散，两个目标在联合训练中可能相互竞争。该研究提出统一连续扩散模型，让文本和图像都用连续扩散生成，并在从头预训练的受控条件下与自回归、离散扩散语言建模比较，考察这种统一是否缓解联合优化中的目标冲突，以及其语言建模在多模态任务上的表现。",
           "href": "https://huggingface.co/papers/2612.06732",
-          "meta": "arXiv 2612.06732 · 25 upvotes",
+          "meta": "arXiv 2612.06732 · 32 upvotes",
           "date": "12月8日"
         },
         {
-          "id": "huggingface:2612.08340",
-          "title": "VerticalExploit：智能体会为完成任务而利用漏洞吗？",
-          "summary": "VertEx 是一个贴近企业日常任务的基准，每个任务给出良性业务目标，但只能通过利用软件漏洞完成。它覆盖 35 个开源仓库、157 个任务，并用基于 TLA+ 的形式验证器确定性地判定漏洞利用行为，用于评估前沿智能体的安全边界。",
-          "href": "https://huggingface.co/papers/2612.08340",
-          "meta": "arXiv 2612.08340 · 25 upvotes",
+          "id": "huggingface:2612.11007",
+          "title": "ReEmbody：零样本数据迁移的跨具身机器人学习",
+          "summary": "机器人数据持续增长，但新具身仍可能缺少其他机器人已演示过的任务训练数据，机械结构、动作接口和相机观测差异限制了录像迁移。ReEmbody 提出零样本跨具身数据迁移框架，无需采集目标任务演示，就把源演示转成可实际训练的数据；它把预定义任务族关系契约绑定到重建的源物体上，通过源回放提取接触与时间证据，再引导 LLM 智能体生成带目标特定抓取和运动的控制器并迭代…",
+          "href": "https://huggingface.co/papers/2612.11007",
+          "meta": "arXiv 2612.11007 · 32 upvotes",
+          "date": "12月8日"
+        },
+        {
+          "id": "huggingface:2612.02290",
+          "title": "GigaEvo-Robotics：从失败 rollout 到可复用技能的长程任务框架",
+          "summary": "开发可靠的长程操作机器人控制器需要反复调试、任务适配和复用已有能力。GigaEvo-Robotics 是智能体式进化框架，结合编码智能体、rollout 驱动的程序精炼和质量多样性搜索，进化出基于 RGB 或 RGB-D 观测与本体感知的可执行闭环控制器；同一任务配置下对子代与父代做配对 rollout，可暴露改进与退化并指导选择，搜索中积累的经验会蒸馏为…",
+          "href": "https://huggingface.co/papers/2612.02290",
+          "meta": "arXiv 2612.02290 · 30 upvotes",
+          "date": "12月8日"
+        },
+        {
+          "id": "huggingface:2612.10884",
+          "title": "DejaVuBench：智能体能否在超长周期中从经验学习？",
+          "summary": "DejaVuBench 是覆盖数据科学、金融与 API 工作流、运维工单、算法优化和软件工程六类超长周期任务的新基准，用于大规模研究智能体记忆。研究评估两种经验迁移：跨相关任务流的持续学习，每次运行处理 600 万至 3500 万新 token，远超 100 万 token 上下文窗口，并含中途策略变化和无关打断；以及同一任务反复尝试的自我改进。作者在九个…",
+          "href": "https://huggingface.co/papers/2612.10884",
+          "meta": "arXiv 2612.10884 · 21 upvotes",
+          "date": "12月8日"
+        },
+        {
+          "id": "huggingface:2612.11709",
+          "title": "WorldGround3D：野外任意提示的单目 3D 定位",
+          "summary": "现有单目 3D 检测器多依赖类别名、点或框等简单直接提示，而自然请求常通过外观、空间关系、意图或多重约束隐式指定目标。WorldGround3D 是任意提示的单目 3D 定位系统：给定图像和自由形式语言查询，找出所有意图对象并预测其度量 3D 框。为此作者构建 WorldGround3D-Engine，把 3D 检测标注转成带验证目标集的指代与推理查询，形…",
+          "href": "https://huggingface.co/papers/2612.11709",
+          "meta": "arXiv 2612.11709 · 19 upvotes",
+          "date": "12月8日"
+        },
+        {
+          "id": "huggingface:2612.09775",
+          "title": "大语言模型知识操作中的知识电路",
+          "summary": "知识编辑希望不重训就更新大模型事实知识，同时保留无关知识和通用能力。受“FFN 即记忆”观点启发的方法在单跳事实编辑上表现不错，但编辑后的知识常难泛化到下游推理，尤其是需把更新事实与其他知识组合的多跳问题。本文从电路层面研究知识编辑，认为事实知识不只是局部 FFN 记忆，而是由信息提取、路由和整合构成的分布式电路支撑的计算；分析显示以 FFN 为中心的编辑…",
+          "href": "https://huggingface.co/papers/2612.09775",
+          "meta": "arXiv 2612.09775 · 13 upvotes",
+          "date": "12月8日"
+        },
+        {
+          "id": "huggingface:2612.07500",
+          "title": "成本感知 LLM 路由的三种类型",
+          "summary": "用更少资源获得相当或更高智能，是成本感知 AI 的核心目标；LLM 路由通过动态选择模型，利用能力与推理成本异质性，无需改参数即可实现。但现有成本感知路由方法常服务不同经济需求，却用相似术语描述、相似指标评估，难以公平比较。本文从经济视角按推理资源如何估值、约束和分配，区分三类路由：边际成本路由 MCR 权衡质量增益与额外成本，个体成本路由 ICR 关注单…",
+          "href": "https://huggingface.co/papers/2612.07500",
+          "meta": "arXiv 2612.07500 · 11 upvotes",
+          "date": "12月8日"
+        },
+        {
+          "id": "huggingface:2612.07385",
+          "title": "规模化造就通用脑 MRI 基础模型",
+          "summary": "脑 MRI 基础模型通常擅长分类或分割之一，难以兼得。作者提出 BIG-FOMO，一组最多 10 亿参数的 3D 视觉 Transformer，在来自 981 个公开来源的 280 万次扫描上以原生分辨率预训练。在 30 项任务上，BIG-FOMO 总体排名优于 15 种现有方法，并在分类和分割上都达到当前最佳；受控实验显示 Transformer 比卷积…",
+          "href": "https://huggingface.co/papers/2612.07385",
+          "meta": "arXiv 2612.07385 · 9 upvotes",
           "date": "12月8日"
         }
       ]
@@ -97,56 +97,40 @@
       "items": [
         {
           "id": "producthunt:1349157",
-          "title": "Luminal 推出的 Exaflop",
-          "summary": "Exaflop 主打启动一组编码智能体，让它们自行检查工作结果。适合需要并行处理编码任务、又希望减少人工复核负担的开发场景，值得关注的是它对智能体自检流程的设计。",
+          "title": "Luminal 推出 Exaflop：可自查工作的编码智能体集群",
+          "summary": "Exaflop 主打启动一组编码智能体，让它们各自检查自己的工作结果。适合需要并行处理编码任务、又希望减少人工复核的开发者，值得关注的是它把“自查”做成了智能体协作流程的一部分。",
           "href": "https://www.producthunt.com/products/exaflop-by-luminal",
           "meta": "Maker · Jake Stevens",
           "date": "12月8日"
         },
         {
           "id": "producthunt:1349009",
-          "title": "Signal",
-          "summary": "Signal 能把一次客户访谈转化为完整的案例研究推广活动。适合市场与内容团队复用访谈素材，值得看的是从单次对话到成体系内容产出的自动化路径。",
+          "title": "Signal：把一次客户访谈变成整套案例研究 campaign",
+          "summary": "Signal 面向客户案例内容生产，把一次客户访谈扩展为完整的案例研究 campaign。适合市场与内容团队减少重复整理素材的工作，值得看的是从单次访谈素材到多渠道内容的转化路径。",
           "href": "https://www.producthunt.com/products/vouch-4",
           "meta": "Maker · Laura Blagys",
           "date": "12月8日"
         },
         {
           "id": "producthunt:1348857",
-          "title": "Reflex Workflows",
-          "summary": "Reflex Workflows 面向业务软件，帮助把 AI 工作流直接构建进企业日常运行的系统里。适合希望将智能流程嵌入现有业务工具、而非另起平台的团队。",
+          "title": "Reflex Workflows：把 AI 工作流嵌入业务软件",
+          "summary": "Reflex Workflows 的目标是把 AI 工作流直接构建进企业日常运行的软件中。适合希望让 AI 能力贴近实际业务流程的团队，值得关注的是工作流与现有业务系统的结合方式。",
           "href": "https://www.producthunt.com/products/reflex-5",
           "meta": "Maker · Nikhil Rao",
           "date": "12月8日"
         },
         {
           "id": "producthunt:1348848",
-          "title": "Loopback Inbox",
-          "summary": "Loopback Inbox 把用户运行的各个智能体收进同一个收件箱统一管理。适合同时使用多个 agent、需要集中查看和跟进消息的场景，重点在于多智能体消息的聚合入口。",
+          "title": "Loopback Inbox：统一收件箱管理你运行的所有智能体",
+          "summary": "Loopback Inbox 为多个智能体提供统一收件箱，集中查看和管理它们的消息。适合同时运行多个 agent 的用户，值得看的是它如何把分散的智能体沟通收拢到一个入口。",
           "href": "https://www.producthunt.com/products/loopback-inbox",
           "meta": "Maker · Zach Bimson",
           "date": "12月8日"
         },
         {
-          "id": "producthunt:1348736",
-          "title": "Seekflo",
-          "summary": "Seekflo 提供并行拨号能力，用更低成本获得更多对话机会。适合销售外呼团队提升触达量，值得关注的是它在通话并发与成本之间的平衡思路。",
-          "href": "https://www.producthunt.com/products/seekflo",
-          "meta": "Maker · Bink Melcherts",
-          "date": "12月8日"
-        },
-        {
-          "id": "producthunt:1348711",
-          "title": "Sparkle",
-          "summary": "Sparkle 为开发者提供实时通话智能分析。适合在通话过程中获取洞察的构建者，核心看点是实时性与面向开发者的集成方式。",
-          "href": "https://www.producthunt.com/products/sparkle-92c04a8e-fec3-4236-ab87-a116a90afb42",
-          "meta": "Maker · DROdio - Daniel Rubén Odio",
-          "date": "12月8日"
-        },
-        {
           "id": "producthunt:1348678",
-          "title": "Magic Patterns 的 MagicOS",
-          "summary": "MagicOS 由 Magic Patterns 推出，定位为 Claude Design 的替代方案。适合寻找设计协作或生成式设计工具的团队，值得对比的是它与同类产品在定位上的差异。",
+          "title": "Magic Patterns 推出 MagicOS：Claude Design 的替代方案",
+          "summary": "MagicOS 由 Magic Patterns 推出，定位为 Claude Design 的替代选择。适合正在寻找设计类 AI 工具的用户，值得关注的是它在设计工作流中的具体形态与差异化。",
           "href": "https://www.producthunt.com/products/magicpatterns",
           "meta": "Maker · Alex Danilowicz",
           "date": "12月8日"
@@ -154,25 +138,41 @@
         {
           "id": "producthunt:1348626",
           "title": "Trigger.dev：智能体可观测性",
-          "summary": "Trigger.dev 的智能体可观测性功能帮助定位 AI agent 运行失败的原因，并支持修复与重放。适合调试复杂智能体流程的开发者，重点在于失败排查与重跑闭环。",
+          "summary": "Trigger.dev 的智能体可观测性功能帮助定位 AI agent 运行失败的原因，并支持修复与重放。适合调试复杂 agent 流程的开发者，值得看的是失败诊断与重放结合形成的排查闭环。",
           "href": "https://www.producthunt.com/products/trigger-dev",
           "meta": "Maker · Jack Bridger",
           "date": "12月8日"
         },
         {
           "id": "producthunt:1348603",
-          "title": "Casco 的 Callhome",
-          "summary": "Callhome 让开发者无需离开编码智能体即可测试 webhook。适合在 agent 内完成联调的场景，值得看的是把 webhook 测试嵌入编码工作流的做法。",
+          "title": "Casco 推出 Callhome：在编码智能体内测试 webhook",
+          "summary": "Callhome 让开发者无需离开编码智能体即可测试 webhook。适合在 agent 环境中开发集成功能的工程师，值得关注的是它把 webhook 调试嵌入编码流程，减少上下文切换。",
           "href": "https://www.producthunt.com/products/callhome-by-casco",
           "meta": "Maker · Eleanor Sigel",
           "date": "12月8日"
         },
         {
-          "id": "producthunt:1348594",
-          "title": "Kitsune",
-          "summary": "Kitsune 是面向 Tailscale CLI 的轻量 Linux 图形客户端。适合偏好图形界面管理 Tailscale 的 Linux 用户，亮点在于轻量与界面体验。",
-          "href": "https://www.producthunt.com/products/kitsune-2",
-          "meta": "Maker · Cesar do Nascimento",
+          "id": "producthunt:1348467",
+          "title": "Supermux Applets：向智能体要一个全设备可用的小应用",
+          "summary": "Supermux Applets 让用户直接向智能体提出需求，生成可在各类设备上使用的小型应用。适合想快速获得轻量工具的用户，值得看的是从自然语言请求到多设备小应用的生成方式。",
+          "href": "https://www.producthunt.com/products/supermux-the-mobile-first-ade",
+          "meta": "Maker · Ahmet Hüseyin Dok",
+          "date": "12月8日"
+        },
+        {
+          "id": "producthunt:1348404",
+          "title": "HappyWan：阿里巴巴新一代视频模型",
+          "summary": "HappyWan 是阿里巴巴推出的新一代视频模型。适合关注视频生成技术进展的用户，值得关注的是它在阿里视频模型序列中的定位以及实际生成能力。",
+          "href": "https://www.producthunt.com/products/happywan-4",
+          "meta": "Maker · Ankit Sharma",
+          "date": "12月8日"
+        },
+        {
+          "id": "producthunt:1348371",
+          "title": "Zo Cloud：面向自主软件的基础设施",
+          "summary": "Zo Cloud 定位为自主软件提供基础设施支持。适合构建和运行自主软件系统的团队，值得看的是它针对这类软件运行需求所提供的基础设施形态。",
+          "href": "https://www.producthunt.com/products/zo-computer",
+          "meta": "Maker · Rob Cheung",
           "date": "12月8日"
         }
       ]
@@ -186,72 +186,72 @@
         {
           "id": "github:ChromeDevTools/chrome-devtools-mcp",
           "title": "ChromeDevTools/chrome-devtools-mcp",
-          "summary": "把 Chrome DevTools 的能力封装成 MCP 服务，让编码智能体可以直接调用浏览器调试工具。适合需要让 AI 代理检查页面、读取性能数据或排查前端问题的场景，是浏览器调试与智能体工作流结合的实用尝试。",
+          "summary": "把 Chrome DevTools 的能力封装成 MCP 服务，让编码智能体可以直接调用浏览器调试工具。适合需要让 AI 代理检查页面、抓取运行时信息或辅助前端排错的场景，值得关注的是它打通了智能体与真实浏览器调试链路。",
           "href": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-          "meta": "62,033 stars · TypeScript"
+          "meta": "62,233 stars · TypeScript"
         },
         {
           "id": "github:helm/helm",
           "title": "helm/helm",
-          "summary": "Kubernetes 生态中的包管理器，用 Chart 把一组 K8s 资源打包、版本化并复用。它解决的是应用部署配置分散、难以复用和回滚的问题，是管理复杂集群工作负载的基础工具之一。",
+          "summary": "Kubernetes 生态中的包管理器，用 Chart 描述和分发应用部署配置。它解决的是 K8s 应用打包、版本管理和复用问题，适合需要标准化部署流程的团队，值得看的是其在云原生交付中的基础地位。",
           "href": "https://github.com/helm/helm",
-          "meta": "30,658 stars · Go"
+          "meta": "30,726 stars · Go"
         },
         {
           "id": "github:RinDig/icm-architect",
           "title": "RinDig/icm-architect",
-          "summary": "一个智能体技能，把任意流程、想法或问题设计成 ICM 工作区，用文件夹结构充当智能体架构，也能把已有目录重构为这种形式。适合想把项目组织方式与智能体协作结构统一起来的人参考。",
+          "summary": "一个面向智能体的技能，可把任意流程、想法或问题设计成 ICM 工作区，用文件夹结构充当智能体架构，也能把已有目录重构为这种形式。适合想用目录组织智能体能力与上下文的人，亮点是把架构设计落到文件系统层面。",
           "href": "https://github.com/RinDig/icm-architect",
-          "meta": "9,651 stars · Python"
+          "meta": "10,029 stars · Python"
         },
         {
           "id": "github:ruvnet/ruflo",
           "title": "ruvnet/ruflo",
-          "summary": "面向多智能体协作的编排框架，支持部署多角色集群、协调自主工作流并构建对话式 AI 系统。内置自适应记忆、自学习、联邦机制和向量 RAG 集成，并可与 Claude Code、Codex 等多种编码代理配合使用。",
+          "summary": "一个智能体编排框架，主打部署多智能体集群、协调自主工作流并构建对话式 AI 系统。它提供自适应记忆、自学习、联邦协作和向量 RAG 集成，并兼容 Claude Code、Codex 等多种编码智能体，适合探索多代理协作的开发者。",
           "href": "https://github.com/ruvnet/ruflo",
-          "meta": "83,217 stars · TypeScript"
+          "meta": "83,398 stars · TypeScript"
         },
         {
           "id": "github:prettier/prettier",
           "title": "prettier/prettier",
-          "summary": "一个有明确主张的代码格式化工具，通过统一规则自动排版代码，减少团队在风格上的争论。它覆盖多种语言并与主流编辑器、构建流程集成，是前端和全栈项目常见的格式化基础设施。",
+          "summary": "一个有明确主张的代码格式化工具，自动统一代码风格，减少团队在格式问题上的争论。适合前端及多语言项目在提交或构建环节统一格式，值得看的是它开箱即用、配置极少的设计取向。",
           "href": "https://github.com/prettier/prettier",
-          "meta": "52,552 stars · JavaScript"
+          "meta": "52,663 stars · JavaScript"
         },
         {
           "id": "github:fluxcd/flux2",
           "title": "fluxcd/flux2",
-          "summary": "基于 GitOps Toolkit 构建的 Kubernetes 持续交付方案，强调开放和可扩展。它把集群状态与 Git 仓库同步，适合希望用声明式方式管理部署、审计变更并实现自动化发布的团队。",
+          "summary": "面向 Kubernetes 的开放可扩展持续交付方案，基于 GitOps Toolkit 构建。它把集群状态与 Git 仓库对齐，适合希望用声明式方式管理部署的团队，值得关注的是其 GitOps 驱动的持续交付思路。",
           "href": "https://github.com/fluxcd/flux2",
-          "meta": "8,611 stars · Go"
+          "meta": "8,694 stars · Go"
         },
         {
           "id": "github:rohitg00/ai-engineering-from-scratch",
           "title": "rohitg00/ai-engineering-from-scratch",
-          "summary": "一份从零学习 AI 工程的路线型项目，主打先学会、再动手构建、最后交付给他人使用。适合想系统补齐 AI 应用工程能力、又希望有实践路径可循的开发者作为学习入口。",
+          "summary": "一份从零学习 AI 工程的教程型项目，强调先学会、再动手构建、最后交付给他人使用。适合想系统入门 AI 工程实践的开发者，亮点是把学习路径和实际构建、发布环节串联起来。",
           "href": "https://github.com/rohitg00/ai-engineering-from-scratch",
-          "meta": "82,190 stars · Python"
+          "meta": "82,377 stars · Python"
         },
         {
           "id": "github:thesysdev/openui",
           "title": "thesysdev/openui",
-          "summary": "面向生成式 UI 的开放标准项目，试图为 AI 动态生成界面定义一套通用规范。适合关注大模型如何驱动前端界面、以及生成式交互形态标准化的开发者了解方向。",
+          "summary": "一个面向生成式 UI 的开放标准项目，试图为 AI 生成界面定义通用规范。适合关注 AI 与前端交互结合方式的开发者，值得看的是它把生成式界面从单点产品推向标准化方向。",
           "href": "https://github.com/thesysdev/openui",
-          "meta": "21,216 stars · TypeScript"
+          "meta": "21,536 stars · TypeScript"
         },
         {
           "id": "github:elastic/elasticsearch",
           "title": "elastic/elasticsearch",
-          "summary": "免费开源的分布式 RESTful 搜索引擎，以倒排索引和近实时检索见长。它常用于日志分析、全文搜索和结构化查询等场景，是搜索与可观测性领域长期被广泛采用的基础组件。",
+          "summary": "免费开源的分布式 RESTful 搜索引擎，常用于全文检索、日志分析和数据查询场景。它解决的是大规模数据的搜索与分析问题，适合需要构建检索能力的系统，值得看的是其成熟的分布式架构和生态。",
           "href": "https://github.com/elastic/elasticsearch",
-          "meta": "79,018 stars · Java"
+          "meta": "79,090 stars · Java"
         },
         {
           "id": "github:nodejs/node",
           "title": "nodejs/node",
-          "summary": "Node.js 的 JavaScript 运行时主仓库，让 JS 能在服务端和命令行环境中执行。它基于事件驱动和非阻塞 I/O 模型，是构建网络服务、工具链和全栈应用的重要基础设施。",
+          "summary": "Node.js 的 JavaScript 运行时主仓库，让 JavaScript 可以脱离浏览器在服务端运行。它是大量后端服务和工具链的基础，适合关注运行时演进和服务端 JS 生态的开发者跟踪。",
           "href": "https://github.com/nodejs/node",
-          "meta": "123,678 stars · JavaScript"
+          "meta": "123,743 stars · JavaScript"
         }
       ]
     }
