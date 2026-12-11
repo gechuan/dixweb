@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月11日 08:37",
+  "updatedAt": "2026年12月11日 21:36",
   "sources": [
     {
       "id": "huggingface",
@@ -8,84 +8,84 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.11463",
-          "title": "CausalViT：百万级 token 规模的原生因果视觉编码器",
-          "summary": "CausalViT 是一种原生因果视觉编码器，在恒定历史记忆下可扩展到百万级视觉 token，同时保留细粒度空间语义。其核心是 3:1 混合时空骨干，将帧内双向交互与严格跨帧因果性结合，兼顾长程时序上下文与近期邻域访问。模型经两阶段预训练，可作为独立可迁移的视觉骨干，并配合 PatchSelector 降低下游 LLM 预填充成本。",
-          "href": "https://huggingface.co/papers/2612.11463",
-          "meta": "arXiv 2612.11463 · 153 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.14777",
+          "title": "Object Anchor：以实例为中心的生成式视频渲染规模化框架",
+          "summary": "生成式渲染能把粗糙的3D渲染结果转成照片级视频，但几何条件只控制物体出现位置，无法建立跨视角与跨时间的对应关系，物体在运动和场景重访时外观容易不一致。作者提出为每个物体设置持久空间锚点，并设计InstRoPE，在旋转位置嵌入中加入实例身份和6自由度相机到锚点的变换，让注意力机制能围绕共享参考推理各次观测。",
+          "href": "https://huggingface.co/papers/2612.14777",
+          "meta": "arXiv 2612.14777 · 81 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.15097",
-          "title": "WeMM-Embedding-Omni：跨模态、跨任务、跨规模推进嵌入前沿",
-          "summary": "WeMM-Embedding-Omni 是通用全模态嵌入模型系列，覆盖 0.9B 到 35B-A3B 多种规模，支持文本、图像、视觉文档、独立音频及音视频等任意交错输入。所有变体经三阶段流程训练，结合大规模全模态对齐、多教师蒸馏与联合训练。35B-A3B 在 MMEB-v3 上达到 65.4，0.9B 版本也超过多数更大基线。",
-          "href": "https://huggingface.co/papers/2612.15097",
-          "meta": "arXiv 2612.15097 · 52 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.17246",
+          "title": "理解并利用大型基础模型中的潜在知识",
+          "summary": "大型基础模型学到的知识并不总会稳定表达或使用，例如换个问法就可能影响事实回忆，模型也可能不看图像就答对视觉问题。论文把这类在特定任务和访问条件下表达或使用受限的信息定义为潜在知识，梳理其形成与组织，并比较行为对比、探针和干预等方法在证据上的差异，讨论如何更可靠地识别和调用模型内部已有的知识。",
+          "href": "https://huggingface.co/papers/2612.17246",
+          "meta": "arXiv 2612.17246 · 80 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.13254",
-          "title": "Spec2Repo：从行为规格生成软件的编码智能体基准",
-          "summary": "Spec2Repo 用于评估语言模型仅凭行为规格和空工作区生成软件仓库代码的能力，覆盖 5 种编程语言的 150 个任务。基准不提供模块布局或函数签名，把设计决策留给智能体，并用 16,597 个测试用例仅通过公开接口验证提交正确性，更贴近从零构建软件的真实场景。",
-          "href": "https://huggingface.co/papers/2612.13254",
-          "meta": "arXiv 2612.13254 · 34 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.17181",
+          "title": "3D Coding：基础、表示、方法、基准与应用综述",
+          "summary": "现代3D生成模型能产出逼真的网格、辐射场和高斯泼溅，但这些结果缺少便于编辑、仿真和制造的结构。3D Coding把空间与动态内容表示为可执行程序，由宿主软件生成几何、外观和行为。论文给出统一的形式化与分类体系，覆盖草图、参数化CAD、程序化几何、着色器、关节物理、交互场景和动画脚本等，并梳理生成、重建、编辑与库学习相关方法。",
+          "href": "https://huggingface.co/papers/2612.17181",
+          "meta": "arXiv 2612.17181 · 80 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.14240",
-          "title": "SAMTok-v2：面向大规模稠密定位数据的灵活提示对象分词器",
-          "summary": "SAMTok-v2 改进用两个离散 token 表示图像区域的对象分词方案，支持点、框、掩码等灵活提示映射到共享表示。作者构建 DenseWorld-v2，为 1120 万张 SA-1B 图像标注对象掩码与稠密描述，并通过短语到对象的关联串联文本与对象 token。该工作还通过后训练构建专家，以平衡区域理解与掩码生成。",
-          "href": "https://huggingface.co/papers/2612.14240",
-          "meta": "arXiv 2612.14240 · 34 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.17172",
+          "title": "PyRUA-Coder 1.0：面向实时开放世界的机器人使用智能体",
+          "summary": "机器人使用智能体需要同时满足实时执行和开放世界泛化。作者观察到显式推理的必要性与文本动作表示密切相关，而可执行代码本身已包含空间关系、时间依赖和组合逻辑，因此提出残差上下文推理，用行级语义标注补充代码未表达的任务上下文，把末端执行器控制和高层函数调用统一到代码这一共享表示中。",
+          "href": "https://huggingface.co/papers/2612.17172",
+          "meta": "arXiv 2612.17172 · 44 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.11116",
-          "title": "ClickWise：从目标存在到可操作性的 GUI 定位基准",
-          "summary": "GUI 智能体需判断何时不该点击：目标可见但被弹窗遮挡或处于禁用状态时，应拒绝操作。ClickWise 包含来自 97 个真实应用的 3,473 组指令-截图对，评估模型对可操作性的判断及恢复能力，例如关闭弹窗。在 15 个模型中，GUI 专用模型对缺失目标的拒绝率最高达 42%，但对被遮挡目标的拒绝率不超过 2%。",
-          "href": "https://huggingface.co/papers/2612.11116",
-          "meta": "arXiv 2612.11116 · 29 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.15631",
+          "title": "Qwen-SVG：基于纯代码表示的统一视觉、语言与音频生成",
+          "summary": "多模态模型通常把视觉和声音压缩成隐表示再与语言对齐，语义鸿沟明显。论文提出用可执行代码作为共享表示，代码元素既说明渲染什么，也暴露控制结果的参数。Qwen-SVG把视觉、语言和音频生成统一为代码生成问题，分别用CodeLanguage表示多语言文字、CodeImage描述路径与渐变、CodeVideo规定对象运动方式。",
+          "href": "https://huggingface.co/papers/2612.15631",
+          "meta": "arXiv 2612.15631 · 36 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.15486",
-          "title": "CROSSBOW：基于冻结权重的高效交叉门控 4D 表示精炼",
-          "summary": "CROSSBOW 是一个轻量适配器，用于精炼冻结的预训练重建模型表示，从而实现细粒度高分辨率 3D/4D 重建。其核心思路是将高分辨率空间细节与多帧推理解耦，把冻结 2D 基础模型的特征注入编码器中间层，使冻结解码器无需昂贵重训练即可读出清晰几何，并绕开稀缺的高分辨率训练数据。",
-          "href": "https://huggingface.co/papers/2612.15486",
-          "meta": "arXiv 2612.15486 · 27 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.16321",
+          "title": "JoyAI-Retail-VL：电商原生多模态基础模型",
+          "summary": "电商场景既需要应对嘈杂开放世界的通用能力，也需要面向消费者、商家和平台的领域专长，同时延迟和成本约束使千亿参数模型难以大规模落地。JoyAI-Retail-VL提供27B稠密、35B-A3B MoE和4B稠密三种规模，覆盖视觉搜索、购物助手、内容审核和质量检测等任务，并从数据、训练和基础设施三方面构建领域能力。",
+          "href": "https://huggingface.co/papers/2612.16321",
+          "meta": "arXiv 2612.16321 · 30 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.05870",
-          "title": "擦除指数：你的模型仍记得它已遗忘的内容",
-          "summary": "现有遗忘基准只检查模型是否停止输出目标事实，无法区分知识被移除还是被隐藏。作者提出擦除指数 EI，用重新学习遗忘事实所需步数除以遗忘前学习虚构事实的步数来衡量。审计三个模型家族、六种方法和三个事实问答基准后发现，许多看似干净遗忘的检查点重新学习速度明显更快，说明事实往往只是被隐藏。",
-          "href": "https://huggingface.co/papers/2612.05870",
-          "meta": "arXiv 2612.05870 · 23 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.16851",
+          "title": "Planopolis：从单张布局生成逼真3D城市世界",
+          "summary": "从俯视布局生成逼真3D城市场景很难兼顾细节几何与布局保真，新生成几何也缺少可用的语义引导。Planopolis直接从语义图和高度图生成带语义的精细城市网格，提出级联语义条件，在生成各阶段逐步注入语义条件与解码，并用高度感知的语义分布提升引导稀疏结构生成，为后续视频扩散提供空间对齐的深度和语义条件。",
+          "href": "https://huggingface.co/papers/2612.16851",
+          "meta": "arXiv 2612.16851 · 28 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.15485",
-          "title": "DiFF3R：通过跨视角特征补全实现无干扰前馈 3D 重建",
-          "summary": "无干扰 3D 重建需从随意拍摄的图像中恢复静态场景，但瞬态物体遮挡会造成空洞。DiFF3R 把该问题视为补全任务，直接在 3D 基础模型的表示空间中完成：识别被干扰物污染的 token，并从其他视角检索被遮挡内容。方法学习流匹配模型来迁移特征，而非仅过滤干扰物，从而填补重建缺失区域。",
-          "href": "https://huggingface.co/papers/2612.15485",
-          "meta": "arXiv 2612.15485 · 21 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.16918",
+          "title": "MiDiVLA：利用互联网视频多尺度解耦潜在动作预训练VLA模型",
+          "summary": "视觉-语言-动作模型依赖大规模遥操作轨迹，扩展性受限。MiDiVLA尝试从无标注互联网视频中学习潜在动作，基于两个观察：动作信息分布在多个量化尺度上，而非局限于单一尺度；尺度特定约束能重塑这种分布，且最粗尺度是唯一没有上游动作泄漏路径的位置。方法据此施加退化约束，把时间关键动态集中到最粗尺度，以抑制外观信息并保留动作相关轨迹。",
+          "href": "https://huggingface.co/papers/2612.16918",
+          "meta": "arXiv 2612.16918 · 28 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.15352",
-          "title": "Robot Daily Exam：评估日常工作中自我改进的机器人使用智能体",
-          "summary": "现有具身基准多评估孤立任务，忽略持续人机交互、持久物理状态和跨天自我改进。Robot Daily Exam 让智能体在家庭、办公室、医院、图书馆、餐厅和超市六类场景中连续工作 10 个工作日，每个场景配有模拟日常作息的有状态用户模拟器。智能体需把交互反馈提炼为可复用的工作区笔记和控制代码，以检验物理环境中的自我改进能力。",
-          "href": "https://huggingface.co/papers/2612.15352",
-          "meta": "arXiv 2612.15352 · 16 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.16984",
+          "title": "编程智能体能构建搜索引擎吗？",
+          "summary": "论文提出Search-Engine Bench，用于系统评估编程智能体开发和优化搜索引擎的能力。基准包含47个贴近真实的任务，覆盖搜索流水线搭建与优化、骨干模型训练以及检索增强生成系统开发，并把公开验证数据上的交互开发与私有留出查询上的隔离评测分开。实验显示，智能体多数运行能产出可执行方案，但在适应任务变化等方面仍有明显局限。",
+          "href": "https://huggingface.co/papers/2612.16984",
+          "meta": "arXiv 2612.16984 · 28 upvotes",
+          "date": "12月11日"
         },
         {
-          "id": "huggingface:2612.14355",
-          "title": "Bind-and-Reconstruct：面向 VLA 上下文学习的后训练方法",
-          "summary": "视觉-语言-动作策略通常需针对每个新任务微调，带来累积计算成本和执行延迟。BRIDGE 是一种后训练方案，通过将动作 token 与演示中的观察和指令 token 绑定，并重建演示动作，更充分地利用上下文演示中的多模态信息，从而提升 VLA 策略的上下文学习与任务适应能力。",
-          "href": "https://huggingface.co/papers/2612.14355",
-          "meta": "arXiv 2612.14355 · 16 upvotes",
-          "date": "12月10日"
+          "id": "huggingface:2612.15230",
+          "title": "超越权重：搜索智能体通过递归自我改进演化执行框架",
+          "summary": "搜索智能体的开放网络能力不仅取决于模型权重，也取决于其执行框架，因此论文研究测试时的框架递归自我改进。针对开放网络搜索在验证、归因和编辑上的困难，SearchEvo把系统拆成七个层次，将沙箱、零缓存网关和评判器设为锁定评估层，把检索工具、证据记忆、循环控制和研究规划设为有因果顺序的可演化执行层，并只在练习任务上执行自底向上的诊断与演化。",
+          "href": "https://huggingface.co/papers/2612.15230",
+          "meta": "arXiv 2612.15230 · 27 upvotes",
+          "date": "12月11日"
         }
       ]
     },
@@ -96,84 +96,84 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
-          "id": "producthunt:1353559",
-          "title": "TakTakBeam：用光在 iPhone 与 Android 间传文件",
-          "summary": "TakTakBeam 尝试用光作为传输介质，在 iPhone 和 Android 之间发送文件，绕开常见的蓝牙或网络配对流程。值得关注的是它跨系统传输的思路，以及实际传输速度和稳定性表现。",
-          "href": "https://www.producthunt.com/products/taktakbeam",
-          "meta": "Maker · Mourad GHAFIRI",
-          "date": "12月10日"
+          "id": "producthunt:1355434",
+          "title": "Lumo Code：终端里的私密 AI 编程助手",
+          "summary": "面向终端的私有 AI 编程工具，主打在本地终端环境中完成编码辅助，强调隐私保护。适合关注代码不外泄、习惯命令行工作流的开发者了解。",
+          "href": "https://www.producthunt.com/products/proton-2",
+          "meta": "Maker · Zac Zuo",
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1353406",
-          "title": "Writesonic 推出 AI Search Console",
-          "summary": "Writesonic 的 AI Search Console 面向 ChatGPT 等 AI 搜索场景，追踪品牌被提及的情况，并尝试把提及转化为实际转化。适合关注 AI 搜索曝光与流量归因的团队了解。",
-          "href": "https://www.producthunt.com/products/writesonic-2",
-          "meta": "Maker · Samanyou Garg",
-          "date": "12月10日"
+          "id": "producthunt:1355295",
+          "title": "Pane：把数据变成 Mac 动态壁纸",
+          "summary": "一款 Mac 动态壁纸应用，将用户数据转化为抽象艺术呈现。适合想让桌面更有个人风格、同时关注数据可视化表达方式的 Mac 用户。",
+          "href": "https://www.producthunt.com/products/pane-3",
+          "meta": "Maker · Pedro Thomaz",
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1353201",
-          "title": "Mac 可编程工具提示",
-          "summary": "这款 Mac 工具让你选中文本后立即执行自定义动作，把常用操作绑定到划词场景。适合希望减少重复点击、按自己习惯定制快捷流程的用户。",
-          "href": "https://www.producthunt.com/products/programmable-tooltip-for-mac",
+          "id": "producthunt:1355182",
+          "title": "Claude Duet：能主动发现问题的 AI 同事",
+          "summary": "定位为 AI 协作伙伴，能主动识别需要关注的事项，而不是被动等待提问。适合希望让 AI 参与日常工作、帮忙盯住关键变化的团队尝试。",
+          "href": "https://www.producthunt.com/products/claude-cowork-plugins",
+          "meta": "Maker · Surya",
+          "date": "12月11日"
+        },
+        {
+          "id": "producthunt:1355159",
+          "title": "Superintendent：人和 AI 共用的 SQL 桌面应用",
+          "summary": "一款 SQL 桌面应用，支持用户与 AI 共同处理 CSV 和数据库。适合需要在本地分析表格数据、又想借助 AI 提升查询效率的数据工作者。",
+          "href": "https://www.producthunt.com/products/superintendent-app",
           "meta": "Maker · Tanin Na Nakorn",
-          "date": "12月10日"
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1353028",
-          "title": "Dicta：本地听写与语音触发",
-          "summary": "Dicta 提供本地运行的听写功能，并支持用语音触发自定义动作。核心卖点是语音数据留在本地，同时把听写和操作自动化结合起来，适合注重隐私的效率用户。",
-          "href": "https://www.producthunt.com/products/dicta-2",
-          "meta": "Maker · chumbi Chumbiauca",
-          "date": "12月10日"
+          "id": "producthunt:1354819",
+          "title": "Brandfetch for ChatGPT：在对话中查品牌视觉资产",
+          "summary": "把 Brandfetch 的品牌资料接入 ChatGPT，可查询 5000 万以上品牌的真实 logo、配色和字体。适合做设计、营销或内容创作时需要快速核对品牌视觉的人。",
+          "href": "https://www.producthunt.com/products/brandfetch",
+          "meta": "Maker · Nicolas Grenié",
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1352983",
-          "title": "camelAI 推出 camelRun",
-          "summary": "camelRun 由 camelAI 推出，主打快速搭建可靠的 AI 智能体，支持任意模型，空闲时不产生费用。适合想低成本试验多模型智能体流程的开发者关注。",
-          "href": "https://www.producthunt.com/products/camelai",
-          "meta": "Maker · illiana reed",
-          "date": "12月10日"
+          "id": "producthunt:1354818",
+          "title": "Vibe Kids：教 5-12 岁孩子用 AI 做游戏",
+          "summary": "面向 5 至 12 岁儿童的编程产品，用 vibe coding 的方式做游戏并学习 AI。适合家长或教育者寻找低门槛、趣味性强的儿童 AI 启蒙工具。",
+          "href": "https://www.producthunt.com/products/vibe-kids",
+          "meta": "Maker · Uldis",
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1352678",
-          "title": "Tavus PAL Portal：会对话的线下 AI 终端",
-          "summary": "Tavus PAL Portal 是一个线下 AI 自助终端，能与人对话、倾听并接受下单。它把语音交互智能体放到实体场景中，适合零售、接待等需要现场服务的场景参考。",
-          "href": "https://www.producthunt.com/products/tavus",
+          "id": "producthunt:1354719",
+          "title": "Exa 3.1：为 AI 智能体提速的搜索",
+          "summary": "Exa 搜索的新版本，面向 AI 智能体提供更快的搜索，并扩大了结构化索引。适合构建智能体应用、需要高质量检索能力的开发者关注。",
+          "href": "https://www.producthunt.com/products/exa-ai",
           "meta": "Maker · Rohan Chaubey",
-          "date": "12月10日"
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1352652",
-          "title": "Gemini Minis：面向隐私与协作的智能体模型",
-          "summary": "Gemini Minis 被描述为面向隐私和团队协作的智能体模型。值得关注的是它如何在多人和敏感数据场景下处理智能体协作，以及隐私保护的具体实现方式。",
-          "href": "https://www.producthunt.com/products/g-suite-2",
-          "meta": "Maker · Ankit Sharma",
-          "date": "12月10日"
+          "id": "producthunt:1354577",
+          "title": "Clarify Signals：把购买信号放进 CRM",
+          "summary": "一款把购买信号直接呈现在 CRM 中的工具，帮助团队在客户记录里识别采购意向。适合销售和营收团队用来判断跟进时机。",
+          "href": "https://www.producthunt.com/products/clarify-6",
+          "meta": "Maker · Patrick Thompson",
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1352607",
-          "title": "Paranormal Activity Monitor：清理 Mac 上残留的智能体进程",
-          "summary": "这款工具用于发现并终止 AI 智能体在 Mac 上遗留的后台进程。适合经常运行本地智能体、又担心进程悄悄占用资源的用户，解决的是智能体运行后的清理问题。",
-          "href": "https://www.producthunt.com/products/paranormal-activity-monitor",
-          "meta": "Maker · Josselin Colletta",
-          "date": "12月10日"
+          "id": "producthunt:1354573",
+          "title": "Behavly：面向 SaaS 的智能分析与生命周期邮件",
+          "summary": "为 SaaS 产品提供智能体式分析和生命周期邮件能力，把用户行为洞察与触达流程结合起来。适合关注用户留存和自动化运营的 SaaS 团队。",
+          "href": "https://www.producthunt.com/products/behavly-2",
+          "meta": "Maker · Ardit Karavidaj",
+          "date": "12月11日"
         },
         {
-          "id": "producthunt:1352597",
-          "title": "Ideogram 4.6 Dev：可在 24GB 显存运行的开放权重图像编辑模型",
-          "summary": "Ideogram 4.6 Dev 是开放权重的图像编辑模型，可在 24GB 显存环境下运行。值得看的是它在本地部署图像编辑能力上的门槛，以及开放权重带来的可定制空间。",
-          "href": "https://www.producthunt.com/products/ideogram",
-          "meta": "Maker · Rohan Chaubey",
-          "date": "12月10日"
-        },
-        {
-          "id": "producthunt:1352551",
-          "title": "Encore：让智能体部署到你自己的云",
-          "summary": "Encore 主打让 AI 智能体直接部署到用户自己的云环境并进入生产。适合关心部署可控性、数据归属和生产上线的团队，核心看点是自有云环境下的智能体交付流程。",
-          "href": "https://www.producthunt.com/products/encore-3",
-          "meta": "Maker · Chris Messina",
-          "date": "12月10日"
+          "id": "producthunt:1354505",
+          "title": "Texthyper：围绕高亮的开源稍后读应用",
+          "summary": "一款开源稍后读应用，以高亮标注为核心组织阅读内容。适合重视笔记沉淀、希望数据自主可控的阅读和知识管理用户。",
+          "href": "https://www.producthunt.com/products/texthyper",
+          "meta": "Maker · Marc Köhlbrugge",
+          "date": "12月11日"
         }
       ]
     },
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
-          "id": "github:langbot-app/LangBot",
-          "title": "langbot-app/LangBot",
-          "summary": "让 AI 在聊天工具里真正干活的 Agent 项目，支持工作流、Agent、知识库编排和插件系统。可接入 Discord、Slack、LINE、Telegram、企业微信、飞书、钉钉、QQ、Matrix 等平台，并能对接 ChatGPT、DeepSeek、Dify、n8n、Coze、Claude、Gemini、Ollama 等模型与工具。",
-          "href": "https://github.com/langbot-app/LangBot",
-          "meta": "21,740 stars · Python"
-        },
-        {
-          "id": "github:magnitudedev/magnitude",
-          "title": "magnitudedev/magnitude",
-          "summary": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上运行，让普通 Mac 和 PC 也能跑起来。兼容 Apple Silicon、NVIDIA、AMD、Intel，甚至纯 CPU 环境，适合想在本地设备上尝试大模型的用户。",
-          "href": "https://github.com/magnitudedev/magnitude",
-          "meta": "16,460 stars · Rust"
-        },
-        {
           "id": "github:mksglu/context-mode",
           "title": "mksglu/context-mode",
-          "summary": "本地免费插件，把工具输出挡在编码 Agent 的上下文窗口之外，通过沙箱和 SQLite FTS5 搜索来检索，号称上下文字节数减少 99%。支持 Claude Code、Codex、Gemini CLI、Copilot CLI 等十余种 Agent，且零遥测。",
+          "summary": "一个免费本地插件，把工具输出挡在编码智能体的上下文窗口之外，通过沙箱和 SQLite FTS5 检索按需取用，号称上下文字节数可减少 99%。兼容 Claude Code、Codex、Gemini CLI 等十余种智能体，且零遥测。",
           "href": "https://github.com/mksglu/context-mode",
-          "meta": "35,849 stars · JavaScript"
+          "meta": "36,208 stars · JavaScript"
         },
         {
-          "id": "github:forcedotcom/sf-skills",
-          "title": "forcedotcom/sf-skills",
-          "summary": "Salesforce 官方整理的 Agent 技能集合，面向应用构建场景。针对 Agentforce Vibes 做了优化，同时兼容各类 AI 工具，适合在 Salesforce 生态里做 Agent 开发的人参考。",
-          "href": "https://github.com/forcedotcom/sf-skills",
-          "meta": "1,343 stars · Python"
+          "id": "github:cloudflare/security-audit-skill",
+          "title": "cloudflare/security-audit-skill",
+          "summary": "Cloudflare 推出的编码智能体技能，用于分阶段执行安全审计，产出可机器读取且经过独立验证的发现结果。适合把安全审查流程接入智能体工作流，关注点在于结论可复核、格式可程序化处理。",
+          "href": "https://github.com/cloudflare/security-audit-skill",
+          "meta": "84,539 stars · JavaScript"
         },
         {
-          "id": "github:NousResearch/hermes-agent",
-          "title": "NousResearch/hermes-agent",
-          "summary": "NousResearch 推出的 Agent 项目，主打随使用不断成长的特性。适合关注 Agent 长期演进和能力积累方向的开发者了解。",
-          "href": "https://github.com/NousResearch/hermes-agent",
-          "meta": "270,219 stars · Python"
-        },
-        {
-          "id": "github:hindsightai/hindsight",
-          "title": "hindsightai/hindsight",
-          "summary": "Hindsight 是一个会学习的 Agent 记忆项目，重点解决 Agent 如何积累和利用历史经验的问题。适合研究 Agent 记忆机制和长期上下文管理的开发者。",
-          "href": "https://github.com/hindsightai/hindsight",
-          "meta": "69,651 stars · Python"
-        },
-        {
-          "id": "github:XiaomingX/ai-money-maker-handbook",
-          "title": "XiaomingX/ai-money-maker-handbook",
-          "summary": "一份中文 AI 副业赚钱合集，介绍如何利用 AI 做副业项目、获取额外收益。内容偏实操方向，适合想找 AI 变现思路的读者，另附英文版。",
-          "href": "https://github.com/XiaomingX/ai-money-maker-handbook",
-          "meta": "10,968 stars · CSS"
-        },
-        {
-          "id": "github:zed-industries/gpui",
-          "title": "zed-industries/gpui",
-          "summary": "Zed 团队开源的 Rust UI 框架，基于 GPU 加速，融合即时模式和保留模式两种思路。适合关注 Rust 桌面应用和高性能界面开发的开发者。",
-          "href": "https://github.com/zed-industries/gpui",
-          "meta": "4,527 stars · Rust"
+          "id": "github:langbot-app/LangBot",
+          "title": "langbot-app/LangBot",
+          "summary": "让 AI 智能体直接在各种聊天平台里干活，支持 Discord、Slack、Telegram、企业微信、飞书、钉钉、QQ 等。提供工作流、智能体、知识库编排与插件系统，可对接 ChatGPT、DeepSeek、Dify、n8n、Ollama 等多种模型和工具。",
+          "href": "https://github.com/langbot-app/LangBot",
+          "meta": "22,642 stars · Python"
         },
         {
           "id": "github:koala73/worldmonitor",
           "title": "koala73/worldmonitor",
-          "summary": "开源实时全球情报仪表盘，同时提供 REST API 和 MCP 服务器。覆盖地缘政治、冲突、航运咽喉要道、市场和国别风险等数据，适合做实时情报监控和 Agent 数据接入。",
+          "summary": "开源实时全球情报仪表盘，同时提供 REST API 和 MCP 服务器，覆盖地缘政治、冲突、航运咽喉要道、市场和国家风险等动态信息。适合需要把实时世界态势接入自有系统或智能体的场景。",
           "href": "https://github.com/koala73/worldmonitor",
-          "meta": "92,273 stars · TypeScript"
+          "meta": "92,686 stars · TypeScript"
+        },
+        {
+          "id": "github:KKKKhazix/khazix-skills",
+          "title": "KKKKhazix/khazix-skills",
+          "summary": "数字生命卡兹克开源的 AI Skills 合集，包含多模型协作的 agent-cast、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer 等技能。面向 Claude Code、Codex 及 40 多种智能体，可直接取用或参考其组织方式。",
+          "href": "https://github.com/KKKKhazix/khazix-skills",
+          "meta": "23,347 stars · Python"
+        },
+        {
+          "id": "github:hindsightai/hindsight",
+          "title": "hindsightai/hindsight",
+          "summary": "Hindsight 是一个会学习的智能体记忆项目，核心思路是让智能体在运行中积累并改进记忆，而非仅做静态存储。适合关注智能体长期上下文与经验复用能力的开发者了解。",
+          "href": "https://github.com/hindsightai/hindsight",
+          "meta": "70,334 stars · Python"
+        },
+        {
+          "id": "github:forcedotcom/sf-skills",
+          "title": "forcedotcom/sf-skills",
+          "summary": "Salesforce 官方整理的智能体技能集合，用于构建应用，针对 Agentforce Vibes 做了优化，同时兼容各类 AI 工具。适合在 Salesforce 生态内做智能体开发的团队参考其技能组织与用法。",
+          "href": "https://github.com/forcedotcom/sf-skills",
+          "meta": "1,442 stars · Python"
         },
         {
           "id": "github:MiniMax-AI/minimax-code",
           "title": "MiniMax-AI/minimax-code",
-          "summary": "MiniMax 的代码项目，主题是在成本和注意力约束下交付智能能力。适合关注代码模型在资源受限场景中如何权衡效果与开销的开发者。",
+          "summary": "MiniMax Code 项目，主题是在成本与注意力约束下交付智能能力。适合关注编码智能体如何在有限预算和上下文注意力下保持效果的开发者研究其实现思路。",
           "href": "https://github.com/MiniMax-AI/minimax-code",
-          "meta": "2,987 stars · TypeScript"
+          "meta": "3,218 stars · TypeScript"
+        },
+        {
+          "id": "github:MervinPraison/PraisonAI",
+          "title": "MervinPraison/PraisonAI",
+          "summary": "开源 Python 智能体框架，可完全离线运行，面向高度受监管的团队以及希望把 AI 放在自己电脑上的人。强调私有部署，适合对数据不出本地有硬性要求的场景。",
+          "href": "https://github.com/MervinPraison/PraisonAI",
+          "meta": "9,946 stars · Python"
+        },
+        {
+          "id": "github:DietrichGebert/ponytail",
+          "title": "DietrichGebert/ponytail",
+          "summary": "让 AI 智能体像房间里最懒的资深开发者那样思考，核心理念是最好的代码就是没写过的代码。适合想约束智能体少改代码、优先复用和精简实现的开发者尝试。",
+          "href": "https://github.com/DietrichGebert/ponytail",
+          "meta": "208,920 stars · JavaScript"
         }
       ]
     }
