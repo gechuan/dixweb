@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月14日 08:37",
+  "updatedAt": "2026年12月14日 21:36",
   "sources": [
     {
       "id": "huggingface",
@@ -8,84 +8,84 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.17181",
-          "title": "3D Coding：基础、表示、方法、基准与应用",
-          "summary": "现有3D生成模型能产出逼真的网格、辐射场和高斯泼溅，但结果缺乏可编辑、可仿真、可制造的结构。本文把3D编码统一为“可执行程序”表示，将草图、参数化CAD、程序化几何、着色器、物理与动画脚本等纳入同一分类框架，并梳理生成、重建、编辑与库学习中的训练和搜索方法，为该领域提供共享表述与评测参照。",
-          "href": "https://huggingface.co/papers/2612.17181",
-          "meta": "arXiv 2612.17181 · 136 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.16318",
+          "title": "LingSante-3.1-flash：推进医疗智能前沿",
+          "summary": "LingSante-3.1-flash 是一个开放权重的混合专家模型，总参数 560B、每 token 激活 25B，目标是强化医疗推理与专业判断，同时保留通用能力。它面向需要解读不断变化的证据、决定查询什么并在环境中行动交付结果的医疗流程，采用从知识获取到临床决策执行的多阶段训练管线。",
+          "href": "https://huggingface.co/papers/2612.16318",
+          "meta": "arXiv 2612.16318 · 121 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.17172",
-          "title": "PyRUA-Coder 1.0：面向实时开放世界机器人操作的开源智能体",
-          "summary": "机器人操作智能体需同时兼顾实时执行与开放世界泛化。作者观察到显式推理的必要性与文本动作表示相关，而可执行代码本身已编码空间关系、时序依赖和组合逻辑，因此提出残差上下文推理，用行级语义标注替代独立思维链。该工作将末端执行器直接控制与高层函数调用统一到代码表示中，兼顾动作、推理与记忆。",
-          "href": "https://huggingface.co/papers/2612.17172",
-          "meta": "arXiv 2612.17172 · 97 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.17072",
+          "title": "从我的机器人到你的：把本地经验变成可迁移的机器人技能",
+          "summary": "机器人开发者在实现和调试任务时会积累经验，但迁移到新本体、相机或场景通常需要新数据和重新训练权重。作者探索让编码智能体把经验蒸馏成显式任务技能，供另一智能体无需新数据或重训练即可适配不同机器人。OpenSauce 将平台无关的任务技能与平台绑定的环境 MCP 分离，并在八个仿真平台和两种真实机器人本体上评估迁移效果。",
+          "href": "https://huggingface.co/papers/2612.17072",
+          "meta": "arXiv 2612.17072 · 60 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.14777",
-          "title": "Object Anchor：面向实例的生成式视频渲染扩展",
-          "summary": "生成式渲染能把粗糙3D渲染转成逼真视频，但几何条件只控制物体出现位置，难以保证跨视角、跨时间的实例对应，运动或重访场景时物体外观容易不一致。本文提出Object Anchor，为每个物体在世界坐标中设定持久空间锚点，并用InstRoPE把实例身份与相机到锚点的6自由度变换注入注意力，使不同观测共享同一参考。",
-          "href": "https://huggingface.co/papers/2612.14777",
-          "meta": "arXiv 2612.14777 · 95 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.18627",
+          "title": "Lento 1.0：用最小完备接口解锁实时通用机器人操作智能体",
+          "summary": "基于大型专有视觉语言模型的机器人操作智能体泛化能力强，但受远程 API、冗长思维链代码和不断增长的视觉历史拖累，难以实时控制；紧凑开放权重模型更快，却在操作任务上明显落后。作者研究视觉语言模型与机器人硬件之间的智能体—机器人接口，发现缺失原语或闭环反馈会带来近似偏差，冗余 API 和无约束编码会放大有限数据下的学习方差，平衡两者指向接近表达力饱和的最小完备…",
+          "href": "https://huggingface.co/papers/2612.18627",
+          "meta": "arXiv 2612.18627 · 49 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.17246",
-          "title": "理解与利用大型基础模型中的潜在知识",
-          "summary": "大型基础模型学到的知识并不总能稳定表达或使用：换个问法就可能影响事实回忆，模型也可能不看图像就答对视觉问题。本文把潜在知识定义为在特定任务和访问条件下表达或使用受限的学习信息与规律，梳理其形成与组织，区分参数化知识、隐式知识和蒸馏中的暗知识，并比较行为对比、探针与干预等研究手段。",
-          "href": "https://huggingface.co/papers/2612.17246",
-          "meta": "arXiv 2612.17246 · 90 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.17541",
+          "title": "评估并改进面对非受控伙伴时序变化时的机器人策略",
+          "summary": "机械臂与另一台机器人或人这类非受控伙伴协作时，必须跟上对方节奏。作者提出 CollaParte 基准，用双臂演示让学习策略只控制左臂、右臂作为独立伙伴，并通过暂停或改变速度来改变时序。结果显示现有策略成功率大幅下降，例如伙伴在交接点长时间暂停时，π_{0.5} 的成功率从 46% 降到 10%。",
+          "href": "https://huggingface.co/papers/2612.17541",
+          "meta": "arXiv 2612.17541 · 38 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.15631",
-          "title": "Qwen-SVG：基于纯代码表示的统一视觉-语言-音频生成",
-          "summary": "语言以字词承载明确语义，图像视频记录像素外观与运动，音频则是波形，多模态模型通常把视听觉信号压缩到隐空间再与语言对齐。本文提出以可执行代码作为共享表示，用CodeLanguage表示多语言文字或书法轮廓，用CodeImage描述路径与渐变，用CodeVideo规定对象运动，从而把视觉、语言和音频生成统一为单一代码生成问题。",
-          "href": "https://huggingface.co/papers/2612.15631",
-          "meta": "arXiv 2612.15631 · 71 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.18985",
+          "title": "以动作条件视频世界模型构建通用机器人数据平台",
+          "summary": "真实机器人视频本身不会告诉学习者执行了什么动作，也不会说明任务是否成功。Echo-RoboWorld 将动作条件视频世界模型适配到头部相机视角，并把同步的末端执行器目标投影到每个视角以引导双臂。每个经审核的 H-pack 把完整生成片段与原始指令动作和来源配对，但不标注任务成功；在共享 WorldArena 场景和 ERWBench 运动评估中，它取得优于…",
+          "href": "https://huggingface.co/papers/2612.18985",
+          "meta": "arXiv 2612.18985 · 32 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.15464",
-          "title": "超越动作复制：基于指令对比的指令引导角色动画",
-          "summary": "角色图像动画通常用参考视频驱动静态角色，目标是忠实复现动作，但创作者常需修改运动方向或肢体姿态等局部属性。本文提出EditAnimate，在跟随参考视频的同时按文本指令编辑动作。作者发现直接微调视频生成模型会陷入“参考捷径”：模型照抄参考动作而忽略指令，因为图像和参考视频已决定大部分目标视频，并据此设计指令对比训练。",
-          "href": "https://huggingface.co/papers/2612.15464",
-          "meta": "arXiv 2612.15464 · 45 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.10413",
+          "title": "SuperArt：用一致超二次曲面分解铰接物体",
+          "summary": "超二次曲面分解能为三维物体提供紧凑且可解释的表示，但现有前馈方法逐个处理不同铰接状态的点云，难以得到一致分解并恢复运动。SuperArt 从多状态点云中联合恢复共享的超二次曲面分解与铰接运动，在状态内和状态间交替使用注意力预测共享几何，并把一起运动的超二次曲面分组。每组分配共享螺旋轴和状态相关关节参数，在 PartNet-Mobility 上取得有竞争力的…",
+          "href": "https://huggingface.co/papers/2612.10413",
+          "meta": "arXiv 2612.10413 · 23 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.15910",
-          "title": "StruC：基于轮廓隐流的结构化SVG生成",
-          "summary": "从栅格图恢复可编辑矢量图形，需要推断形状、着色和绘制顺序。本文提出StruC，把SVG表示为有序图层上的粗粒度轮廓占据，以及携带几何与外观属性的局部轮廓片段，并用空间采样的轮廓点解耦几何学习与曲线参数化。结构化隐流模型生成轮廓支撑与局部内容，再解码组装为支持开放笔画、闭合形状和复合填充的可编辑SVG。",
-          "href": "https://huggingface.co/papers/2612.15910",
-          "meta": "arXiv 2612.15910 · 43 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.15490",
+          "title": "StreamJIT：面向及时主动视频交互的双工推理",
+          "summary": "主动式流视频交互需要系统持续执行监控请求，并在目标事件发生时及时响应。现有方法把答案生成留在触发后的关键路径上，而仅靠事件覆盖也无法判断通知时机和频率是否满足请求。StreamJIT 将答案准备与通知投递解耦，采用双工架构在共享视觉特征上并行推进感知和候选答案生成，并用时间通知模块学习何时投递候选答案。",
+          "href": "https://huggingface.co/papers/2612.15490",
+          "meta": "arXiv 2612.15490 · 22 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.17346",
-          "title": "代码即像素：用语言模型程序改进图像扩散",
-          "summary": "传统计算机图形学把场景布局与几何构建和像素渲染分开，而扩散与流匹配模型虽主导图像生成编辑，却难以精确控制文字、布局和结构，自然语言提示无法指定字形、数量或坐标。本文提出Code as Pixels，一种免训练框架：在中间步骤解码一步干净隐变量估计，让编码智能体检查并编辑像素，再仅对修改区域重新编码去噪，把精确控制放回显式像素空间。",
-          "href": "https://huggingface.co/papers/2612.17346",
-          "meta": "arXiv 2612.17346 · 40 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.18226",
+          "title": "CoWISE：联合训练 LLM 智能体与世界模型以表达和利用世界信息",
+          "summary": "世界模型可帮助大语言模型智能体预判动作结果，但多数模型被训练来复现真实下一观测，指导决策时会把容量浪费在无关细节上。CoWISE 从智能体任务结果中学习世界模型预测的内容和形式：冷启动先教它多样化的文本与代码形式，联合训练时智能体根据预测保留或修改动作，由任务结果筛选有帮助的预测。两者共享同一骨干，使世界模型能随智能体能力变化调整表达。",
+          "href": "https://huggingface.co/papers/2612.18226",
+          "meta": "arXiv 2612.18226 · 19 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.16918",
-          "title": "MiDiVLA：从互联网视频学习多尺度解耦潜在动作预训练视觉-语言-动作模型",
-          "summary": "视觉-语言-动作模型有望实现通用机器人操作，但依赖大规模遥操作轨迹，扩展性受限。本文提出MiDiVLA，从无标注互联网视频中通过多尺度解耦动力学建模学习潜在动作。其依据两点观察：动作信息分布在多个量化尺度上，且尺度约束可重塑该分布；最粗尺度没有上游泄漏路径，定位最清晰。方法用退化约束把时间关键动力学集中到最粗尺度，压缩外观信息而保留动作相关轨迹。",
-          "href": "https://huggingface.co/papers/2612.16918",
-          "meta": "arXiv 2612.16918 · 38 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.18769",
+          "title": "RSI-Compass：评估自主研究、自我改进与递归自我改进的可扩展框架",
+          "summary": "AI 系统能否从自身研究经验中学习、成为更强研究者并最终加速自我改进，是该领域的核心开放问题。现有评估存在盲区：自主研究基准冻结智能体且只评单个任务结果，智能体自进化基准则依赖短而简化的任务，既不反映真实研究复杂度，也不检验收益能否迁移或累积。RSI-Compass 是开放、可扩展的评估框架与基准套件，用于衡量自主研究、自我改进和递归自我改进。",
+          "href": "https://huggingface.co/papers/2612.18769",
+          "meta": "arXiv 2612.18769 · 15 upvotes",
+          "date": "12月14日"
         },
         {
-          "id": "huggingface:2612.15230",
-          "title": "超越权重：通过递归自我改进演化搜索智能体框架",
-          "summary": "搜索智能体的开放网络能力不仅取决于模型权重，也取决于其运行框架，因此作者提出测试时框架递归自我改进。将现有方法用于开放网络搜索时，验证、归因和编辑都面临困难：静默检索失败和噪声评分削弱验证，耦合层缺乏因果顺序难以归因，长而嘈杂的执行轨迹使编辑效果难预测。SearchEvo把系统分为三层锁定评测层和四层按因果排序的可演化执行层，并只在练习任务上做自底向上诊断…",
-          "href": "https://huggingface.co/papers/2612.15230",
-          "meta": "arXiv 2612.15230 · 37 upvotes",
-          "date": "12月11日"
+          "id": "huggingface:2612.18943",
+          "title": "Qwen-Image-2.1：通用、快速且强大的开放图像生成基础模型",
+          "summary": "现有开放图像生成模型在文字渲染、人像和美学等垂直方向表现突出，而专有模型虽展示初步通用生成能力，其管线却不透明、常带智能体流程且计算开销大。Qwen-Image-2.1 在单一框架中统一文生图、单图与多图编辑以及透明图像生成。它使用潜在对齐的 RGB 与 RGBA VAE，使在 RGB 潜在空间训练的模型无需重训练即可采用 RGBA 解码器，并提出解耦的…",
+          "href": "https://huggingface.co/papers/2612.18943",
+          "meta": "arXiv 2612.18943 · 14 upvotes",
+          "date": "12月14日"
         }
       ]
     },
@@ -96,84 +96,84 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
+          "id": "producthunt:1360081",
+          "title": "Enio：本地 AI 电脑代理",
+          "summary": "Enio 是一款在本地运行的 AI 代理，可以直接在你的电脑上执行操作。它把 AI 能力落到本机任务上，适合希望让代理帮忙处理电脑事务、又关注本地运行方式的用户。",
+          "href": "https://www.producthunt.com/products/enio",
+          "meta": "Maker · Mariz Melo",
+          "date": "12月14日"
+        },
+        {
+          "id": "producthunt:1359970",
+          "title": "Workout Notes：健身记录与训练指导",
+          "summary": "Workout Notes 是一款便捷的健身记录工具，除了记录训练，还能陪你梳理训练流程。它面向日常健身人群，把训练日志和按计划推进的指导放在一起。",
+          "href": "https://www.producthunt.com/products/workout-notes-gym-tracker-log",
+          "meta": "Maker · Volodymyr Akimenko",
+          "date": "12月14日"
+        },
+        {
+          "id": "producthunt:1359874",
+          "title": "Searchlight：Mac 应用与 AI 对话搜索",
+          "summary": "Searchlight 可以搜索 Mac 上的应用、文件，以及 Codex 和 Claude 的对话线程。它把本机内容与 AI 对话记录纳入统一检索，适合需要快速找回文件或历史讨论的用户。",
+          "href": "https://www.producthunt.com/products/searchlight-3",
+          "meta": "Maker · Pandelis Zembashis",
+          "date": "12月14日"
+        },
+        {
+          "id": "producthunt:1359487",
+          "title": "Google Antigravity v2.39.0：对话分叉与自带 Gemini 密钥",
+          "summary": "Google Antigravity v2.39.0 新增对话分叉能力，并支持使用自己的 Gemini API 密钥。前者便于从同一对话衍生不同探索路径，后者让用户自行管理模型调用凭据。",
+          "href": "https://www.producthunt.com/products/google-antigravity",
+          "meta": "Maker · Shivam Kushwaha",
+          "date": "12月14日"
+        },
+        {
+          "id": "producthunt:1359227",
+          "title": "PixVerse V7：旗舰 AI 视频模型",
+          "summary": "PixVerse V7 是一款旗舰级 AI 视频模型，主打快速且精确的生产流程。它面向需要高效产出视频内容的创作场景，强调速度与可控性之间的平衡。",
+          "href": "https://www.producthunt.com/products/pixverse",
+          "meta": "Maker · UniG",
+          "date": "12月13日"
+        },
+        {
+          "id": "producthunt:1358487",
+          "title": "Oey! by VoiceTaking：AI 会议笔记与一句话日记",
+          "summary": "Oey! by VoiceTaking 提供带 AI 伙伴的会议笔记功能，并附带一句话日记。它把会议记录与轻量日常记录结合起来，适合希望用更简单方式整理工作与生活片段的用户。",
+          "href": "https://www.producthunt.com/products/voicetaking",
+          "meta": "Maker · M Gilang Januar",
+          "date": "12月13日"
+        },
+        {
+          "id": "producthunt:1357983",
+          "title": "SocialInbox：用邮箱式收件箱读 Threads 和 X",
+          "summary": "SocialInbox 把 Threads 和 X 的内容放进类似 Gmail 或 Outlook 的收件箱界面中阅读。它借用熟悉的邮件阅读方式组织社交信息，适合想集中浏览这两个平台动态的用户。",
+          "href": "https://www.producthunt.com/products/socialinbox",
+          "meta": "Maker · codingjff",
+          "date": "12月13日"
+        },
+        {
+          "id": "producthunt:1357802",
+          "title": "Filament：朋友与 AI 代理的免费群聊",
+          "summary": "Filament 是一款面向朋友及其 AI 代理的免费群聊工具。它把人和代理放进同一个聊天空间，适合希望让 AI 助手参与朋友间协作或对话的场景。",
+          "href": "https://www.producthunt.com/products/filament-3",
+          "meta": "Maker · Chris Messina",
+          "date": "12月12日"
+        },
+        {
           "id": "producthunt:1357662",
-          "title": "LittlePost：对着手机说话，就能寄出实体照片明信片",
-          "summary": "LittlePost 把语音输入和实体邮寄结合起来：用户对着手机说话，系统据此制作并寄出一张真实照片明信片。适合想用更轻量的方式寄送实体问候的人，值得关注的是它把数字语音交互落到线下邮寄这一实体动作上。",
+          "title": "LittlePost：语音生成真实照片明信片",
+          "summary": "LittlePost 让你对着手机说话，随后会寄出一张真实的照片明信片。它把语音输入与实体明信片邮寄结合起来，适合想把日常片段变成可寄送实物的用户。",
           "href": "https://www.producthunt.com/products/littlepost",
           "meta": "Maker · Nate Westheimer",
           "date": "12月12日"
         },
         {
-          "id": "producthunt:1357281",
-          "title": "CabinCRM：住在 Mac 里的简洁 CRM，一次买断",
-          "summary": "CabinCRM 是一款运行在 Mac 上的轻量 CRM，主打简单和一次性付费买断，而不是订阅制。适合不想被云端 CRM 复杂度拖住、又需要本地管理客户关系的个人或小团队，值得看的是它把 CRM 做成桌面本地工具的取舍。",
-          "href": "https://www.producthunt.com/products/cabincrm",
-          "meta": "Maker · MELVIN GEORGE",
+          "id": "producthunt:1357294",
+          "title": "Doc2Doodle：文档转 AI 讲解视频",
+          "summary": "Doc2Doodle 可以在几分钟内把任意文档转成 AI 讲解视频。它面向需要把文档内容快速转化为可视化说明的场景，降低制作讲解视频的门槛。",
+          "href": "https://www.producthunt.com/products/doc2doodle",
+          "meta": "Maker · Anoy Roy Chowdhury",
           "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1357246",
-          "title": "Kite：为 Mac 打造的安静、私密、侧边栏优先浏览器",
-          "summary": "Kite 是一款 Mac 浏览器，强调安静、私密和侧边栏优先的交互方式。它把侧边栏作为主要操作入口，适合希望减少干扰、更注重隐私的浏览场景，值得关注的是这种不同于主流标签页浏览器的产品形态。",
-          "href": "https://www.producthunt.com/products/kite-14",
-          "meta": "Maker · Mayank Jha",
-          "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1357161",
-          "title": "POKO：拥有超能力的宠物猫",
-          "summary": "POKO 围绕一只拥有超能力的宠物猫展开，从现有材料看更像是一个以猫为主角的趣味产品。具体形态和玩法信息有限，适合对宠物主题和轻松互动体验感兴趣的人留意。",
-          "href": "https://www.producthunt.com/products/poko",
-          "meta": "Maker · Siddhesh Kulthe",
-          "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1357136",
-          "title": "Free AI Mastering：在浏览器里完成 AI 母带处理，无需上传",
-          "summary": "Free AI Mastering 把 AI 母带处理放在浏览器本地运行，音频不需要上传到服务器就能完成处理。适合对隐私和上传成本敏感的音乐创作者，值得看的是它把母带处理这一环节做成浏览器内即可使用的免费工具。",
-          "href": "https://www.producthunt.com/products/free-ai-mastering",
-          "meta": "Maker · Wiktor Sierociński",
-          "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1356712",
-          "title": "DocsAlot Support Widget：用你的文档在网站上提供 AI 客服回答",
-          "summary": "DocsAlot Support Widget 是一个网站客服组件，基于用户自己的文档内容生成 AI 回答，直接嵌入网站。适合已有帮助文档、想减少重复客服问题的团队，值得看的是它把文档变成可即时回答的站点内支持入口。",
-          "href": "https://www.producthunt.com/products/docsalot-2",
-          "meta": "Maker · faizan khan",
-          "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1356662",
-          "title": "GPT-6.3 Astra：OpenAI 新旗舰，能看、能听、可连续工作数小时",
-          "summary": "GPT-6.3 Astra 是 OpenAI 的新旗舰模型，材料称其具备视觉和听觉能力，并能连续工作数小时。适合关注多模态和长时任务执行能力的读者，值得看的是它在感知输入和持续工作这两方面的定位。",
-          "href": "https://www.producthunt.com/products/openai",
-          "meta": "Maker · KP",
-          "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1356393",
-          "title": "Aucert：用专家 AI 代理验证每一次移动端发布",
-          "summary": "Aucert 提供专家型 AI 代理，用来验证每一次移动应用发布。它面向移动端发布流程中的质量把关环节，适合希望在上线前增加自动化验证的团队，值得看的是把 AI 代理用在发布验证这一具体场景。",
-          "href": "https://www.producthunt.com/products/aucert",
-          "meta": "Maker · Nico Lumma",
-          "date": "12月12日"
-        },
-        {
-          "id": "producthunt:1356260",
-          "title": "Roma：管理 AI 代理的待办清单",
-          "summary": "Roma 是一个面向 AI 代理的待办清单工具，用来组织和跟踪代理需要完成的任务。适合同时使用多个 AI 代理、需要统一管理任务的人，值得看的是它把代理工作流抽象成待办列表这一简单形态。",
-          "href": "https://www.producthunt.com/products/roma-2",
-          "meta": "Maker · Nico Lumma",
-          "date": "12月11日"
-        },
-        {
-          "id": "producthunt:1356257",
-          "title": "SoloRiff：主动找线索、跑演示、促成交的 AI 销售代理",
-          "summary": "SoloRiff 是一个主动型 AI 销售代理，材料称其能寻找潜在客户、运行演示并推动成交。适合希望把销售前端流程自动化的团队，值得看的是它覆盖从线索发现到成交推进的完整销售动作。",
-          "href": "https://www.producthunt.com/products/soloriff",
-          "meta": "Maker · Yury Seliverstov",
-          "date": "12月11日"
         }
       ]
     },
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
+          "id": "github:heygen-com/hyperframes",
+          "title": "heygen-com/hyperframes",
+          "summary": "HeyGen 开源的 AI 视频编辑器，既能剪辑自己的素材，也能借助 Claude Code、Codex 或免费 Studio 应用创建和重制视频。其特色是用 HTML 编写内容再渲染为 MP4，适合想把视频制作流程代码化的开发者。",
+          "href": "https://github.com/heygen-com/hyperframes",
+          "meta": "102,846 stars · TypeScript"
+        },
+        {
           "id": "github:mksglu/context-mode",
           "title": "mksglu/context-mode",
-          "summary": "一个免费本地插件，把工具输出挡在编码代理的上下文窗口之外，通过沙箱和 SQLite FTS5 检索，让上下文中的字节数减少约 99%。兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等多种代理，且零遥测。",
+          "summary": "一个免费本地插件，把工具输出挡在编码代理的上下文窗口之外，通过沙箱和 SQLite FTS5 搜索来检索结果，号称可减少 99% 的上下文字节。支持 Claude Code、Codex、Gemini CLI、Copilot CLI 等多种代理，且零遥测。",
           "href": "https://github.com/mksglu/context-mode",
-          "meta": "39,045 stars · JavaScript"
+          "meta": "39,941 stars · JavaScript"
         },
         {
-          "id": "github:DietrichGebert/ponytail",
-          "title": "DietrichGebert/ponytail",
-          "summary": "让 AI 代理像房间里最懒的资深开发者那样思考：最好的代码是根本没写出来的代码。项目以此理念约束代理行为，减少不必要的代码生成，适合关注代理输出精简与工程克制的人。",
-          "href": "https://github.com/DietrichGebert/ponytail",
-          "meta": "211,944 stars · JavaScript"
+          "id": "github:abhinavxd/libredesk",
+          "title": "abhinavxd/libredesk",
+          "summary": "开源、可自托管的客服工单系统，以单个二进制文件部署，定位为 Intercom、Zendesk、Chatwoot 的轻量替代方案。适合希望自行掌控数据、又不想维护复杂基础设施的团队。",
+          "href": "https://github.com/abhinavxd/libredesk",
+          "meta": "4,656 stars · Go"
         },
         {
-          "id": "github:cloudflare/security-audit-skill",
-          "title": "cloudflare/security-audit-skill",
-          "summary": "面向编码代理的安全审计技能，支持多阶段审计流程，产出可独立验证、机器可读的发现结果。适合把安全审查嵌入代理工作流，并需要结构化、可复核结论的场景。",
-          "href": "https://github.com/cloudflare/security-audit-skill",
-          "meta": "87,029 stars · JavaScript"
+          "id": "github:horizon-rust/horizon",
+          "title": "horizon-rust/horizon",
+          "summary": "用 Rust 重写的 Minecraft 26.3 项目。对关注游戏引擎、Rust 性能实践或 Minecraft 兼容实现的开发者来说，是一个值得观察的移植案例。",
+          "href": "https://github.com/horizon-rust/horizon",
+          "meta": "12,334 stars · Rust"
+        },
+        {
+          "id": "github:openai/skills",
+          "title": "openai/skills",
+          "summary": "OpenAI 为 Codex 提供的 Skills 目录，集中收录可供 Codex 使用的技能条目。适合想了解 Codex 技能体系、寻找可复用能力配置的开发者参考。",
+          "href": "https://github.com/openai/skills",
+          "meta": "29,673 stars · Python"
+        },
+        {
+          "id": "github:Alishahryar1/free-claude-code",
+          "title": "Alishahryar1/free-claude-code",
+          "summary": "一个让 Claude Code、Codex、Antigravity、VSCode、Pi、OpenCode 等十余种工具免费使用的项目，宣称提供 13 亿以上免费 token。可从终端、应用、IDE、手机或浏览器使用，支持多工具与多模型，并带语音和浏览器原生会话。",
+          "href": "https://github.com/Alishahryar1/free-claude-code",
+          "meta": "79,675 stars · Python"
         },
         {
           "id": "github:twobirdsfly/Hentai-Park",
           "title": "twobirdsfly/Hentai-Park",
-          "summary": "跨平台成人内容聚合客户端，覆盖图集、视频、音声、小说与游戏资源，提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载和隐私保护等功能。",
+          "summary": "跨平台成人内容聚合客户端，覆盖图集、视频、音声、小说与游戏资源。提供聚合搜索、排行榜、阅读播放、订阅追更、离线下载和隐私保护等功能，适合关注多源内容聚合与客户端体验的开发者。",
           "href": "https://github.com/twobirdsfly/Hentai-Park",
-          "meta": "11,621 stars · TypeScript"
-        },
-        {
-          "id": "github:koala73/worldmonitor",
-          "title": "koala73/worldmonitor",
-          "summary": "开源实时全球情报仪表盘，同时提供 REST API 和 MCP 服务器，覆盖地缘政治、冲突、航运咽喉要道、市场和国家风险等实时信息，适合做态势监控与数据集成。",
-          "href": "https://github.com/koala73/worldmonitor",
-          "meta": "94,159 stars · TypeScript"
-        },
-        {
-          "id": "github:KeygraphHQ/shannon",
-          "title": "KeygraphHQ/shannon",
-          "summary": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具：分析源码、识别攻击向量，并执行真实利用来证明漏洞，目标是在上线前暴露问题。适合把安全验证前移到开发流程。",
-          "href": "https://github.com/KeygraphHQ/shannon",
-          "meta": "53,394 stars · TypeScript"
+          "meta": "14,220 stars · TypeScript"
         },
         {
           "id": "github:AlexsJones/llmfit",
           "title": "AlexsJones/llmfit",
-          "summary": "汇集数百个模型与提供商，用一条命令找出哪些模型能在你的硬件上运行。适合本地部署前快速评估硬件适配性，减少逐个试错。",
+          "summary": "面向数百个模型与提供商的硬件适配工具，用一条命令判断哪些模型能在你的机器上运行。适合本地部署大模型前快速筛选可行方案，避免盲目下载和试错。",
           "href": "https://github.com/AlexsJones/llmfit",
-          "meta": "40,181 stars · Rust"
+          "meta": "40,566 stars · Rust"
+        },
+        {
+          "id": "github:KeygraphHQ/shannon",
+          "title": "KeygraphHQ/shannon",
+          "summary": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具，会分析源码、识别攻击向量，并执行真实利用来验证漏洞。其价值在于把漏洞证明提前到生产环境之前，适合安全团队做上线前验证。",
+          "href": "https://github.com/KeygraphHQ/shannon",
+          "meta": "53,808 stars · TypeScript"
         },
         {
           "id": "github:NousResearch/hermes-agent",
           "title": "NousResearch/hermes-agent",
-          "summary": "NousResearch 的代理项目，定位是随你一起成长的代理。适合关注代理框架演进、希望代理能力可随使用逐步扩展的开发者了解。",
+          "summary": "NousResearch 推出的代理项目，主打“随你成长”的定位。适合关注代理框架演进、希望了解 NousResearch 在 agent 方向探索的开发者。",
           "href": "https://github.com/NousResearch/hermes-agent",
-          "meta": "271,658 stars · Python"
-        },
-        {
-          "id": "github:shiyu-coder/Kronos",
-          "title": "shiyu-coder/Kronos",
-          "summary": "Kronos 是面向金融市场语言的基础模型，把金融市场的表达当作一种语言来建模。适合关注金融时序、领域基础模型和市场数据分析的研究者与开发者。",
-          "href": "https://github.com/shiyu-coder/Kronos",
-          "meta": "49,060 stars · Python"
-        },
-        {
-          "id": "github:MervinPraison/PraisonAI",
-          "title": "MervinPraison/PraisonAI",
-          "summary": "开源 Python 代理框架，可完全离线运行，面向高度受监管的团队以及希望把 AI 放在自己电脑上的人。适合对数据隐私和本地部署有硬性要求的场景。",
-          "href": "https://github.com/MervinPraison/PraisonAI",
-          "meta": "10,282 stars · Python"
+          "meta": "272,034 stars · Python"
         }
       ]
     }
