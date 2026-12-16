@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月16日 08:37",
+  "updatedAt": "2026年12月16日 21:36",
   "sources": [
     {
       "id": "huggingface",
@@ -8,84 +8,84 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.18501",
-          "title": "OpenPhysics-Bench：衡量前沿物理中的自主 AI 研究",
-          "summary": "OpenPhysics-Bench 是一个包含 50 个物理研究任务的基准，其中 41 个为开放问题，旨在评估自主 AI 智能体能否在最优解未知时取得可验证进展。每个任务基于文献或已验证结果建立参考，并用程序化验证器衡量进一步进展。在 20 种模型-框架配置、1200 次自主研究运行中，智能体在 41 个开放问题中的 30 个上超越了既有研究参考。",
-          "href": "https://huggingface.co/papers/2612.18501",
-          "meta": "arXiv 2612.18501 · 104 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.22573",
+          "title": "360°-JEPA：仅靠潜在预测就足够",
+          "summary": "该研究探索预训练视觉编码器能否仅通过潜在预测掌握360°全景几何。方法利用球面视角的射线对应关系，在无标注全景图上预测动量教师表征，单次训练仅需1.5 GPU小时且不增加部署推理成本，在极区语义保持和深度精度上均有明显提升。",
+          "href": "https://huggingface.co/papers/2612.22573",
+          "meta": "arXiv 2612.22573 · 159 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.19038",
-          "title": "ArcheOne-3D：在真实场景中定位任意 3D 物体",
-          "summary": "ArcheOne-3D 是一个 3D 原生多模态大语言模型，将图像-语言理解扩展到指令引导的 3D 物体定位。给定图像和自然语言指令，它能识别所指物体并直接输出结构化 3D 边界框，还可解读深度输入以增强空间感知。该工作引入四类基于自然语言指令的 3D 定位任务，面向需要与物理世界交互的空间智能系统。",
-          "href": "https://huggingface.co/papers/2612.19038",
-          "meta": "arXiv 2612.19038 · 70 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.22951",
+          "title": "即时世界：随用户探索而生长的智能体世界模型",
+          "summary": "论文提出一种不预先构建、而是随用户移动即时生成新区域的世界模型思路。核心是让智能体只指定物体级空间意图，把细节几何、外观和运动交给视频先验，从而兼顾显式世界状态更新与实时视频生成能力，适合交互式探索场景。",
+          "href": "https://huggingface.co/papers/2612.22951",
+          "meta": "arXiv 2612.22951 · 54 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.20313",
-          "title": "NexTron：面向前沿模型的下一代训练引擎",
-          "summary": "NexTron 是 Physion Labs 推出的 GPU 无关训练引擎，采用以 RAM 为中心的架构：持久模型状态驻留主机内存，GPU 高带宽内存只保存计算工作集。这种分离支持更大批次、更少重计算和更长上下文，并将数据移动与状态更新和 GPU 执行重叠。在 4B 至 2.8T 参数的 14 个开源稠密与 MoE 模型上，它最高达到 54.9% 的 BF…",
-          "href": "https://huggingface.co/papers/2612.20313",
-          "meta": "arXiv 2612.20313 · 52 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.11004",
+          "title": "AV-DuplexBench：全双工音视频对话交互动态基准",
+          "summary": "现有基准难以统一评估全双工音视频交互中助手何时改变或保持行为。AV-DuplexBench按助手状态、线索模态和预期行为构建2×2×2分类，并实例化为九项交互任务、845段音视频片段，覆盖说话与静默状态下的音频和视觉线索。",
+          "href": "https://huggingface.co/papers/2612.11004",
+          "meta": "arXiv 2612.11004 · 36 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.21487",
-          "title": "感谢失败：从错误尝试中获得更好的测试时搜索",
-          "summary": "测试时扩展方法常用于提升 LLM 推理准确率，并支持拒绝采样和搜索或验证器引导的轨迹生成。独立采样探索更多样解，但无法利用先前失败；顺序修订依赖先前失败，却多样性下降且易陷入错误推理。该工作系统研究四种结合独立与顺序采样预测的方法，试图兼取两者优势。",
-          "href": "https://huggingface.co/papers/2612.21487",
-          "meta": "arXiv 2612.21487 · 44 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.21257",
+          "title": "InnovatorVL-v2：面向科学发现与产业的多模态大模型",
+          "summary": "InnovatorVL-v2是基于Qwen3.5-9B-Base构建的9B参数稠密多模态模型，训练流程围绕公开多模态语料系统化整理展开。其结合数据筛选、指令合成、混合优化和token级信用分配，并用递归自改进与失败引导合成增强科学理解能力。",
+          "href": "https://huggingface.co/papers/2612.21257",
+          "meta": "arXiv 2612.21257 · 33 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.21728",
-          "title": "AuxGeoWAM：面向世界动作模型的辅助几何去噪",
-          "summary": "世界动作模型通过联合视觉预测与动作生成学习机器人操作，但重建场景外观并未显式约束夹爪、物体与放置目标的相对 3D 位置，几厘米的深度误差就可能导致抓取失败或放置错误。AuxGeoWAM 增加一个辅助几何扩散 Transformer，以主干视觉特征为条件对当前和未来 XYZ 点图去噪。研究在仿真中用真值深度构建目标，以限制估计误差影响并考察几何监督对策略学习…",
-          "href": "https://huggingface.co/papers/2612.21728",
-          "meta": "arXiv 2612.21728 · 43 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.24800",
+          "title": "Sage Evolve：黑盒动态观察驱动的自进化框架",
+          "summary": "该开源框架采用双循环架构，将模型优化与动态能力观察配对，避免静态基准饱和和评测泄漏。其Sage Atlas评测组件独立于训练反馈演化，通过动态题库、能力矩阵和黑盒隔离持续暴露真实能力缺口，并借助实验树记忆把诊断转为迭代更新。",
+          "href": "https://huggingface.co/papers/2612.24800",
+          "meta": "arXiv 2612.24800 · 30 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.19433",
-          "title": "OpenOCRv2 技术报告：迈向开源通用 OCR 系统的 2.0 时代",
-          "summary": "OpenOCRv2 面向实用光学字符识别，目标是跨场景、文档和语言准确高效地返回文本及其位置。它结合文本检测与识别进展，并构建基于异构模型预测的大规模自动化数据引擎，以对齐三类异构模型的预测。相比易产生文本幻觉、定位困难且难以部署到边缘设备的通用视觉语言模型，该系统强调多识别范式、多语言覆盖与快速推理。",
-          "href": "https://huggingface.co/papers/2612.19433",
-          "meta": "arXiv 2612.19433 · 38 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.13532",
+          "title": "Touch in the Loop：面向富接触操作的分层视触觉世界动作模型",
+          "summary": "论文发布TouchAtlas大规模视触觉语言动作数据集，包含32,081条多模态轨迹、105项任务和26种接触行为。并提出TouchCompass分层范式，在慢速世界动作模型、快速触觉修正和中间交互状态三个时间尺度上闭合触觉反馈回路。",
+          "href": "https://huggingface.co/papers/2612.13532",
+          "meta": "arXiv 2612.13532 · 28 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.18082",
-          "title": "CAMEL 框架：扩展智能体系统与应用的综合框架",
-          "summary": "CAMEL 是一个多智能体框架，旨在为探索智能体扩展规律提供研究基础设施，假设这些规律来自智能体数量、环境和演化的扩展。框架围绕可演化、可扩展、有状态和代码即提示四项原则，提供即插即用模块化组件，并设计面向自主编码智能体与人类开发者的接口。它在 30 多个基准和应用上进行了评估，并以 Apache-2.0 许可证开源。",
-          "href": "https://huggingface.co/papers/2612.18082",
-          "meta": "arXiv 2612.18082 · 37 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.23625",
+          "title": "为人工智能寻找科学机会",
+          "summary": "研究开发AI Science Navigator，从科学文献中识别AI可推进的研究机会。在24个领域、24,349条问题记录中，多数研究计划优先建立学习与验证条件；在5,261条符合AI就绪标准且进展有限的记录中，47.2%在考虑全部科学方法后显示出实质进展。",
+          "href": "https://huggingface.co/papers/2612.23625",
+          "meta": "arXiv 2612.23625 · 18 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.22942",
-          "title": "Track Action Model：将 3D 点跟踪器改造成可泛化的操作策略",
-          "summary": "Track Action Model（TAM）将预训练的视频扩散 3D 点跟踪器改造成机器人操作策略。给定单次 RGB-D 观测和指令，它预测锚定于初始场景的稠密 3D 场景运动，动作头在任务相关点读取运动潜变量，输出完整机器人位姿序列和夹爪命令。仅在合成数据上训练的 TAM 可零样本迁移到含遮挡、干扰物和倾倒的真实任务，并在十次演示后学习新任务。",
-          "href": "https://huggingface.co/papers/2612.22942",
-          "meta": "arXiv 2612.22942 · 30 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.15996",
+          "title": "Edge-Expert VLA：面向视觉语言动作模型的高效多视角融合",
+          "summary": "EE-VLA针对多视角VLA模型视觉编码和token开销大的问题，保留主机模型的视觉语言通路，同时为额外相机分配轻量视觉专家。每个专家只提取一个紧凑token直接条件化动作生成，可并行运行或部署在相机附近，以降低训练和推理成本。",
+          "href": "https://huggingface.co/papers/2612.15996",
+          "meta": "arXiv 2612.15996 · 14 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.20551",
-          "title": "SENS：通过 OPD 进行需求驱动合成的自演化 LLM",
-          "summary": "SENS 提出一种需求驱动的 LLM 自演化方法，用模型的后 RL 副本通过 token 级 KL 散度暴露能力缺口，并在固定流程中合成针对性问题。它从基础模型分叉出学生和教师副本，先在 1024 个外部数学问题上做一次冷启动 RL 更新，之后在固定有限整数解释器下完全脱离外部题库。每轮训练合成器放大师生条件散度，通过在线策略蒸馏传递偏好，并结合散度重新选…",
-          "href": "https://huggingface.co/papers/2612.20551",
-          "meta": "arXiv 2612.20551 · 28 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.24999",
+          "title": "灵巧操作的分层策略学习：现状与未来",
+          "summary": "该综述从系统视角梳理多指灵巧手操作，将系统划分为负责任务决策的System 2、运动生成的System 1和接触执行的System 0。文章回顾各层代表性方法及层间接口，涵盖仿真强化学习、示范学习和VLA、WAM等基础模型路线。",
+          "href": "https://huggingface.co/papers/2612.24999",
+          "meta": "arXiv 2612.24999 · 12 upvotes",
+          "date": "12月16日"
         },
         {
-          "id": "huggingface:2612.22396",
-          "title": "HiDream Video：从原生生成迈向智能体化、可编程与交互世界",
-          "summary": "HiDream Video 系列包含 HiDream-O1-Video 和 HiDream-A1，目标是让视频生成不仅追求视觉保真，还忠实呈现物理动态与因果后果。HiDream-O1-Video 通过结构、分布和偏好层面的多级因果绑定学习事件连贯性，支持 1080p 下 5 至 20 秒的内容自适应生成，并在 VBench 以 89.74 总分排名第一。H…",
-          "href": "https://huggingface.co/papers/2612.22396",
-          "meta": "arXiv 2612.22396 · 27 upvotes",
-          "date": "12月15日"
+          "id": "huggingface:2612.24502",
+          "title": "TileStream：面向离线和流式视频理解的编解码引导全模态模型",
+          "summary": "TileStream是同时支持离线视频问答和流式音视频交互的编解码引导全模态VLM。它以因果的一秒窗口交错视觉块、对齐音频和文本，并用编解码比特成本决定RGB空间粒度，将可预测区域合并为粗块，从而降低长视频处理开销。",
+          "href": "https://huggingface.co/papers/2612.24502",
+          "meta": "arXiv 2612.24502 · 10 upvotes",
+          "date": "12月16日"
         }
       ]
     },
@@ -96,83 +96,83 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
+          "id": "producthunt:1364586",
+          "title": "Clypy Teams：团队共享快捷回复",
+          "summary": "Clypy Teams 面向团队提供共享的快捷回复，成员可在不同设备上使用同一套预设内容。它解决的是团队沟通中重复回复、口径不统一的问题，适合客服、销售等高频沟通场景。",
+          "href": "https://www.producthunt.com/products/clypy",
+          "meta": "Maker · Fayeed Pawaskar",
+          "date": "12月16日"
+        },
+        {
+          "id": "producthunt:1364487",
+          "title": "Insta360 Toast：可远程更新的彩色电子墨水相框",
+          "summary": "Insta360 Toast 是一款小型彩色电子墨水相框，支持从任意地点更新显示内容。电子墨水屏适合低功耗、常驻展示照片或信息，远程更新则让相框不必依赖本地操作。",
+          "href": "https://www.producthunt.com/products/insta-360",
+          "meta": "Maker · Zac Zuo",
+          "date": "12月16日"
+        },
+        {
+          "id": "producthunt:1364459",
+          "title": "Opendive：面向 Windows 和 macOS 的开源 Skydive 替代方案",
+          "summary": "Opendive 是面向 Windows 和 macOS 的开源工具，定位为 Skydive 的替代方案。它值得关注的点在于把相关能力带到桌面系统，并采用开源方式提供。",
+          "href": "https://www.producthunt.com/products/opendive-2",
+          "meta": "Maker · Sourabh",
+          "date": "12月16日"
+        },
+        {
+          "id": "producthunt:1364453",
+          "title": "Nemotron 3.5 Decision：面向 AI Agent 的智能决策",
+          "summary": "Nemotron 3.5 Decision 聚焦 AI Agent 的智能决策能力，目标是让代理在任务中做出更合理的判断。它适合关注 Agent 工作流与决策环节的开发者了解。",
+          "href": "https://www.producthunt.com/products/nvidia",
+          "meta": "Maker · Deepak    🏆",
+          "date": "12月16日"
+        },
+        {
+          "id": "producthunt:1364381",
+          "title": "Willow Notetaker：无需邀请机器人入会的会议记录工具",
+          "summary": "Willow Notetaker 用于记录会议内容，特点是不需要把机器人邀请进会议。它面向希望减少会议干扰、同时保留会议纪要的用户，值得关注其无机器人介入的记录方式。",
+          "href": "https://www.producthunt.com/products/willow-voice",
+          "meta": "Maker · Sharath Kuruganty",
+          "date": "12月16日"
+        },
+        {
+          "id": "producthunt:1363736",
+          "title": "Google Lyria 4：支持分轨与歌曲规划的音乐创作工具",
+          "summary": "Google Lyria 4 支持制作、编辑和混音歌曲，并提供分轨与歌曲规划能力。它面向音乐创作场景，值得看的是把歌曲结构规划与分轨编辑结合起来的工作方式。",
+          "href": "https://www.producthunt.com/products/google",
+          "meta": "Maker · Rohan Chaubey",
+          "date": "12月16日"
+        },
+        {
+          "id": "producthunt:1363387",
+          "title": "Validere：环境运营软件",
+          "summary": "Validere 是一款环境运营软件，面向环境相关业务的运营管理需求。它适合需要集中处理环境运营流程与数据的团队了解。",
+          "href": "https://www.producthunt.com/products/validere",
+          "meta": "Maker · Darren Belgrave",
+          "date": "12月15日"
+        },
+        {
+          "id": "producthunt:1363371",
+          "title": "Cra：具备 Arc 同类功能的开源浏览器",
+          "summary": "Cra 是一款开源浏览器，提供与 Arc 相同的功能特性。它适合希望获得类似 Arc 使用体验、同时看重开源属性的用户关注。",
+          "href": "https://www.producthunt.com/products/cra",
+          "meta": "Maker · Victor Kildahl Petersen",
+          "date": "12月15日"
+        },
+        {
+          "id": "producthunt:1363145",
+          "title": "Geekflare Crawl API：一次调用抓取整站并转为 Markdown",
+          "summary": "Geekflare Crawl API 可通过一次 API 调用抓取整个网站，并将内容转换为 Markdown。它适合需要批量获取网站内容、用于知识库或内容处理的开发者。",
+          "href": "https://www.producthunt.com/products/geekflare-api",
+          "meta": "Maker · Chandan Kumar",
+          "date": "12月15日"
+        },
+        {
           "id": "producthunt:1362597",
-          "title": "Nuv1：DIY 口袋 AI 伙伴",
-          "summary": "一款可自行组装的便携式 AI 伙伴，主打随身陪伴，并带有自己的性格设定。适合关注 DIY 硬件与个性化 AI 交互的用户，亮点在于把 AI 从屏幕里带到口袋中。",
+          "title": "Nuv1：带个性的 DIY 口袋 AI 伴侣",
+          "summary": "Nuv1 是一款 DIY 口袋 AI 伴侣，主打自带个性与情绪气质。它面向喜欢动手制作、希望拥有随身 AI 交互设备的用户，值得关注其可 DIY 的产品形态。",
           "href": "https://www.producthunt.com/products/nuv1",
           "meta": "Maker · Massimo Di Leo",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1362474",
-          "title": "Sakana Code：面向 Sakana Fugu Max 的编程智能体",
-          "summary": "一款专为 Sakana Fugu Max 打造的编程智能体，聚焦代码生成与开发辅助场景。值得看的是它围绕特定模型做深度适配，而非通用型编程助手。",
-          "href": "https://www.producthunt.com/products/sakana-fugu",
-          "meta": "Maker · Zac Zuo",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1362444",
-          "title": "面向智能体的 Stack Overflow",
-          "summary": "一个让 AI 智能体搜索、分享并验证有效做法的平台，形态类似面向智能体的 Stack Overflow。核心价值在于把智能体积累的经验沉淀为可复用、可核验的知识。",
-          "href": "https://www.producthunt.com/products/stack-overflow",
-          "meta": "Maker · Chris Messina",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1362421",
-          "title": "Stoic Browser：为每个智能体提供独立登录工作区",
-          "summary": "一款浏览器产品，为每个 AI 智能体分配各自已登录的独立工作区。适合需要让多个智能体并行操作网页的场景，亮点是用隔离的登录环境减少相互干扰。",
-          "href": "https://www.producthunt.com/products/stoic-browser",
-          "meta": "Maker · Khoa Nguyen",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1362075",
-          "title": "Claude Widgets：让 Claude 生成手机主屏小组件",
-          "summary": "用户可以直接向 Claude 提出需求，生成自定义的手机主屏小组件。产品把 AI 生成能力落到手机桌面这一高频入口，适合想快速定制小组件的用户。",
-          "href": "https://www.producthunt.com/products/claude",
-          "meta": "Maker · KP",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1361857",
-          "title": "Rook-1：常驻代码安全智能体",
-          "summary": "一组常驻运行的安全智能体，用于发现并修复代码中的风险。它把安全检测从阶段性扫描变成持续值守，值得关注的是发现问题后还能直接给出修复。",
-          "href": "https://www.producthunt.com/products/staysecure-2",
-          "meta": "Maker · Othmane N.",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1361853",
-          "title": "HeatmapSEO：开源 Google 地图排名热力图",
-          "summary": "一款开源的 Google 地图排名热力图工具，面向本地 SEO 场景。它把不同位置的搜索排名可视化，帮助用户直观看出本地曝光的地域差异。",
-          "href": "https://www.producthunt.com/products/heatmapseo",
-          "meta": "Maker · Bennett Black",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1361796",
-          "title": "在 ChatGPT 里用 Skydive 操控 Mac",
-          "summary": "用户通过语音或文字指令，让 ChatGPT 直接操作自己的 Mac，官方称速度提升可达 10 倍。产品把对话式 AI 与桌面自动化结合，适合希望用自然语言完成电脑操作的用户。",
-          "href": "https://www.producthunt.com/products/openai",
-          "meta": "Maker · KP",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1361775",
-          "title": "Tabbit：Mac 全应用免费 AI 自动补全",
-          "summary": "一款面向 Mac 的免费 AI 自动补全工具，可在各类应用中提供补全能力。亮点是跨应用通用，不局限于单一编辑器或输入场景。",
-          "href": "https://www.producthunt.com/products/tabbit-3",
-          "meta": "Maker · Alex Platret",
-          "date": "12月15日"
-        },
-        {
-          "id": "producthunt:1361767",
-          "title": "GoSearch GoAI Proactive Intelligence：企业级主动式 AI 助手",
-          "summary": "GoSearch 推出的企业级主动式 AI 助手，强调主动提供智能支持而非被动应答。面向企业使用场景，值得看的是它把 AI 助手定位为持续主动介入的工作伙伴。",
-          "href": "https://www.producthunt.com/products/gosearch",
-          "meta": "Maker · Garry Tan",
           "date": "12月15日"
         }
       ]
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
-          "id": "github:BitterSecurity/Decepticon",
-          "title": "BitterSecurity/Decepticon",
-          "summary": "面向红队场景的自主黑客代理项目，主打让代理自动执行渗透测试相关任务。适合关注自动化攻防、红队工具链和安全代理设计的读者了解其思路。",
-          "href": "https://github.com/BitterSecurity/Decepticon",
-          "meta": "16,031 stars · Python"
-        },
-        {
-          "id": "github:heygen-com/hyperframes",
-          "title": "heygen-com/hyperframes",
-          "summary": "HeyGen 开源的 AI 视频编辑器，可编辑自有素材，也能借助 Claude Code、Codex 或免费 Studio 应用生成与重制视频。其特点是写 HTML 再渲染成 MP4，适合想把视频制作流程代码化的用户。",
-          "href": "https://github.com/heygen-com/hyperframes",
-          "meta": "106,723 stars · TypeScript"
-        },
-        {
-          "id": "github:NousResearch/hermes-agent",
-          "title": "NousResearch/hermes-agent",
-          "summary": "NousResearch 推出的代理项目，定位是“随你一起成长”的 agent。材料信息较少，适合关注代理框架与长期演进能力的研究者进一步查看。",
-          "href": "https://github.com/NousResearch/hermes-agent",
-          "meta": "273,019 stars · Python"
-        },
-        {
-          "id": "github:horizon-rust/horizon",
-          "title": "horizon-rust/horizon",
-          "summary": "用 Rust 重写的 Minecraft 26.3 项目，核心看点是以 Rust 实现游戏客户端或相关能力。适合对 Rust 游戏开发、Minecraft 生态和性能优化感兴趣的开发者关注。",
-          "href": "https://github.com/horizon-rust/horizon",
-          "meta": "13,984 stars · Rust"
-        },
-        {
-          "id": "github:twobirdsfly/Hentai-Park",
-          "title": "twobirdsfly/Hentai-Park",
-          "summary": "跨平台成人内容聚合客户端，覆盖图集、视频、音声、小说与游戏资源。支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载和隐私保护，适合关注多源内容聚合与客户端体验的开发者参考。",
-          "href": "https://github.com/twobirdsfly/Hentai-Park",
-          "meta": "17,292 stars · TypeScript"
-        },
-        {
-          "id": "github:obra/superpowers",
-          "title": "obra/superpowers",
-          "summary": "一个面向 agent 的技能框架与软件开发方法论，强调可实际落地的工作方式。适合想为编码代理组织技能、规范开发流程的团队参考。",
-          "href": "https://github.com/obra/superpowers",
-          "meta": "338,508 stars · Shell"
-        },
-        {
-          "id": "github:mksglu/context-mode",
-          "title": "mksglu/context-mode",
-          "summary": "本地免费插件，把工具输出挡在编码代理的上下文窗口之外，通过沙箱与 SQLite FTS5 搜索按需取用，宣称可减少 99% 的上下文字节。兼容 Claude Code、Codex、Gemini CLI、Copilot CLI 等多种代理，且无遥测。",
-          "href": "https://github.com/mksglu/context-mode",
-          "meta": "41,175 stars · JavaScript"
-        },
-        {
-          "id": "github:shiyu-coder/Kronos",
-          "title": "shiyu-coder/Kronos",
-          "summary": "Kronos 是面向金融市场“语言”的基础模型项目，试图用基础模型思路处理金融序列数据。适合关注金融时序建模与领域基础模型的研究者查看。",
-          "href": "https://github.com/shiyu-coder/Kronos",
-          "meta": "49,448 stars · Python"
-        },
-        {
-          "id": "github:mattpocock/skills",
-          "title": "mattpocock/skills",
-          "summary": "来自作者 .agents 目录的一组技能集合，定位是给“真正的工程师”使用的实用技能。适合想了解如何为编码代理沉淀可复用技能与工作流的开发者参考。",
-          "href": "https://github.com/mattpocock/skills",
-          "meta": "348,278 stars · Shell"
+          "id": "github:openai/plugins",
+          "title": "openai/plugins",
+          "summary": "OpenAI 的插件项目，当前材料仅给出名称，未提供更多功能说明。适合关注 OpenAI 插件生态与扩展能力的开发者留意。",
+          "href": "https://github.com/openai/plugins",
+          "meta": "9,573 stars · JavaScript"
         },
         {
           "id": "github:danieldaeschle/rusty-teams",
           "title": "danieldaeschle/rusty-teams",
-          "summary": "用 Rust 实现的 Microsoft Teams 原生聊天客户端，主打快速与原生体验。适合关注桌面客户端性能、Rust 应用开发以及 Teams 替代客户端的用户了解。",
+          "summary": "一个用原生方式实现的 Microsoft Teams 聊天客户端，主打快速响应。适合希望获得更轻快 Teams 聊天体验的用户关注。",
           "href": "https://github.com/danieldaeschle/rusty-teams",
-          "meta": "1,860 stars · Rust"
+          "meta": "2,295 stars · Rust"
+        },
+        {
+          "id": "github:heygen-com/hyperframes",
+          "title": "heygen-com/hyperframes",
+          "summary": "HeyGen 开源的 AI 视频编辑器，可编辑自有素材，也可借助 Claude Code、Codex 或免费 Studio 应用创建和重制视频。其特点是写 HTML、渲染 MP4，适合探索代码化视频工作流。",
+          "href": "https://github.com/heygen-com/hyperframes",
+          "meta": "107,902 stars · TypeScript"
+        },
+        {
+          "id": "github:shanraisshan/claude-code-best-practice",
+          "title": "shanraisshan/claude-code-best-practice",
+          "summary": "围绕 Claude Code 的实践项目，主题是从 vibe coding 走向 agentic engineering。适合想了解如何通过持续练习提升 Claude 使用效果的人参考。",
+          "href": "https://github.com/shanraisshan/claude-code-best-practice",
+          "meta": "70,775 stars · HTML"
+        },
+        {
+          "id": "github:mattpocock/skills",
+          "title": "mattpocock/skills",
+          "summary": "面向真实工程师的技能集合，内容直接来自作者的 .agents 目录。适合关注编码智能体技能组织方式与工程实践的人查看。",
+          "href": "https://github.com/mattpocock/skills",
+          "meta": "349,084 stars · Shell"
+        },
+        {
+          "id": "github:BitterSecurity/Decepticon",
+          "title": "BitterSecurity/Decepticon",
+          "summary": "面向红队的自主黑客智能体项目。材料未展开具体能力，适合关注自动化安全测试与红队智能体方向的人留意。",
+          "href": "https://github.com/BitterSecurity/Decepticon",
+          "meta": "17,278 stars · Python"
+        },
+        {
+          "id": "github:Zaneris/passenger",
+          "title": "Zaneris/passenger",
+          "summary": "基于 Avalonia 构建的开源 C# 与 .NET IDE，支持 Windows、macOS 和 Linux。包含 Roslyn 编辑器、带热重载的调试器、CPU 与内存分析器、Avalonia 和 WPF 的 XAML 工具，以及面向编码智能体的 MCP 服务器。",
+          "href": "https://github.com/Zaneris/passenger",
+          "meta": "1,703 stars · C#"
+        },
+        {
+          "id": "github:horizon-rust/horizon",
+          "title": "horizon-rust/horizon",
+          "summary": "用 Rust 重写的 Minecraft 26.3 项目。适合关注 Rust 游戏实现、Minecraft 兼容性以及重写工程实践的人查看。",
+          "href": "https://github.com/horizon-rust/horizon",
+          "meta": "14,533 stars · Rust"
+        },
+        {
+          "id": "github:jamwithai/production-agentic-rag-course",
+          "title": "jamwithai/production-agentic-rag-course",
+          "summary": "一个面向生产环境的 agentic RAG 课程项目。材料仅提供仓库名称与趋势信息，适合关注智能体检索增强生成落地实践的人留意。",
+          "href": "https://github.com/jamwithai/production-agentic-rag-course",
+          "meta": "10,718 stars · Python"
+        },
+        {
+          "id": "github:vllm-project/vllm-ascend",
+          "title": "vllm-project/vllm-ascend",
+          "summary": "由社区维护的 vLLM 硬件插件，用于在华为 Ascend 上运行 vLLM。适合关注大模型推理框架与昇腾硬件适配的开发者查看。",
+          "href": "https://github.com/vllm-project/vllm-ascend",
+          "meta": "3,305 stars · Python"
         }
       ]
     }
