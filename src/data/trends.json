@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月17日 21:36",
+  "updatedAt": "2026年12月18日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,82 +9,82 @@
       "items": [
         {
           "id": "huggingface:2612.21936",
-          "title": "Embodied-SafeWorld：面向具身AI以人为本安全性的综合基准",
-          "summary": "现有具身AI安全评测多聚焦机器运动与物理约束，却忽略物理合规并不等于现实无害，且安全取决于任务与环境。论文提出以人为本的安全视角，关注机器人行为是否对人和相关方造成现实伤害，并构建Embodied-SafeWorld基准，先由广泛安全概念推导危害机制，再合成多样化危险场景。",
+          "title": "Embodied-SafeWorld：面向具身AI以人为中心安全性的综合基准",
+          "summary": "现有具身AI安全评估多关注机器运动与物理约束，却忽略物理合规并不等于现实无害。该工作提出以人为中心的安全视角，并构建Embodied-SafeWorld基准，通过从广泛安全概念推导危险机制来合成多样危险场景，用于评估机器人行为对人和相关方的现实危害。",
           "href": "https://huggingface.co/papers/2612.21936",
-          "meta": "arXiv 2612.21936 · 188 upvotes",
+          "meta": "arXiv 2612.21936 · 192 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.11568",
-          "title": "当下什么最重要？拆解多轮人机交互中的注意力错位",
-          "summary": "AI助手常给出切题但夹杂大量用户当下不关注内容的回复，迫使用户自行筛选，形成沟通摩擦与协作成本。作者提出用户注意力预测任务，构建40,375轮真实交互基准，检验模型能否预判后续回复中的明确焦点；近半数轮次焦点出现在回复结束前，焦点后新内容被主动采纳的比例不足1%。",
+          "title": "当下什么最重要？解析多轮人机交互中的注意力错位",
+          "summary": "AI助手常给出切题但包含大量用户当下不关注内容的回复，迫使用户自行筛选，造成沟通摩擦。该研究提出用户注意力预测任务，构建含40,375轮真实交互的基准，检验模型能否预判用户关注点；实验显示将预测焦点前置可在不改回复文本的情况下减少对话轮次并恢复任务完成。",
           "href": "https://huggingface.co/papers/2612.11568",
-          "meta": "arXiv 2612.11568 · 95 upvotes",
+          "meta": "arXiv 2612.11568 · 98 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.25958",
-          "title": "超越试错：面向可靠全模态视频生成的范式转变",
-          "summary": "PixVerse-Omni宣称是首个原生生成90秒、2K分辨率视频的视频模型，单一骨干即可支持文本、图像和多模态参考的生成与编辑，无需按任务或模态路由到专门模型。其Omni-One架构运行于OmniCore引擎，针对超百万token的时空上下文采用Flow-Adaptive稀疏注意力与Pix-MoE，双分支设计在最高99%视频注意力稀疏度下保留局部细节与全…",
+          "title": "超越试错：迈向可靠全模态视频生成的范式转变",
+          "summary": "PixVerse-Omni宣称是首个原生生成90秒2K视频的视频模型，单一骨干即可支持文本、图像和多模态参考的生成与编辑，无需按任务或模态路由到专用模型。其OmniCore引擎结合流自适应稀疏注意力与Pix-MoE，在超百万token时空上下文中控制信息交换并保持局部细节与全局连贯。",
           "href": "https://huggingface.co/papers/2612.25958",
-          "meta": "arXiv 2612.25958 · 53 upvotes",
+          "meta": "arXiv 2612.25958 · 54 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.26075",
           "title": "调和过去与现在：基于互补在线自蒸馏的流式视频理解",
-          "summary": "流式视频理解要求多模态大模型在固定记忆预算下回答无界视频流中的查询，但仅用近期帧的简单基线就能匹敌复杂记忆系统，令历史记忆的有效性存疑。作者发现保留视觉历史提升长期回忆却干扰实时感知，紧凑片段描述可蒸馏过去事件语义而不稀释注意力，原始近期帧则保留当下细粒度线索，两者构成互补的自提升信息源。",
+          "summary": "流式视频理解要求多模态大模型在固定记忆预算下回答无界视频流中的查询，但保留视觉历史会提升长期回忆却干扰实时感知。该研究用紧凑片段描述蒸馏过去事件语义，同时保留近期原始帧以维持细粒度感知，并利用这两类互补输入作为自改进的特权信息。",
           "href": "https://huggingface.co/papers/2612.26075",
-          "meta": "arXiv 2612.26075 · 40 upvotes",
+          "meta": "arXiv 2612.26075 · 42 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.21769",
-          "title": "Pull-Push向量量化：无需辅助损失即可学习每个码字",
-          "summary": "自回归图像生成器依赖向量量化分词器把图像表示为离散token序列，但最近码字分配不向码本传梯度，训练需借助码本损失和承诺损失。作者发现码本损失梯度与重建梯度对齐不佳，承诺损失梯度对多数编码器特征甚至相反，于是提出PPVQ，通过高斯核把重建梯度传给每个码字，按是否降低损失来拉近或推远码字。",
+          "title": "Pull-Push向量量化：无需辅助损失学习每个码字",
+          "summary": "自回归图像生成依赖VQ分词器，但最近码字分配不向码本传梯度，需借助码本损失和承诺损失训练，而这些损失与重建目标并不一致。PPVQ通过高斯核把重建梯度传给每个码字：当选中该码字能降低损失时拉近编码器特征，否则推远，从而无需辅助损失学习码字。",
           "href": "https://huggingface.co/papers/2612.21769",
-          "meta": "arXiv 2612.21769 · 37 upvotes",
+          "meta": "arXiv 2612.21769 · 38 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.26709",
           "title": "AuraWorld：面向自演化代码世界模型的智能体框架",
-          "summary": "在代码驱动的世界模型中，编码智能体用可执行程序构建世界，并以粗略代理视频引导视频扩散模型生成逼真观测。AuraWorld把智能体置于世界创建中心，让其利用编码与审查能力持续改进渲染该世界的视频扩散模型；从单张参考图出发，智能体先搭建带验证任务代理的可执行世界，再训练轻量世界专属适配器。",
+          "summary": "在代码驱动的世界模型中，编码智能体编写可执行程序，其粗略代理视频引导视频扩散模型生成逼真观测。AuraWorld让智能体处于世界创建中心，利用编码与审查能力持续改进渲染器；从单张参考图出发，先构建带验证任务代理的可执行世界，再训练轻量世界专用适配器。",
           "href": "https://huggingface.co/papers/2612.26709",
-          "meta": "arXiv 2612.26709 · 32 upvotes",
+          "meta": "arXiv 2612.26709 · 33 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.23913",
           "title": "Cosmos-Latent-Policy：视频基础模型即潜空间动作策略学习器",
-          "summary": "世界-动作模型把未来预测与机器人控制耦合，但依赖大型视频生成器导致训练昂贵、推理因迭代合成未来而变慢。作者观察到视频世界模型生成器的条件潜状态已携带提示中的运动先验，策略可直接利用而无需生成视频，因此提出两阶段框架Cosmos-Latent-Policy，用约1M参数的可学习查询作为冻结视觉语言推理器与视频生成器之间的唯一条件接口。",
+          "summary": "世界-动作模型将未来预测与机器人控制结合，但依赖大型视频生成器导致训练昂贵、推理缓慢。该工作发现视频世界模型生成器的条件潜状态已携带运动先验，因此提出两阶段框架，通过约1M参数的可学习查询连接冻结的视觉语言推理器与视频生成器，在不生成视频的情况下学习动作。",
           "href": "https://huggingface.co/papers/2612.23913",
-          "meta": "arXiv 2612.23913 · 29 upvotes",
+          "meta": "arXiv 2612.23913 · 32 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2611.09218",
           "title": "BOXBOX：面向长时性能优化的递归式框架自改进",
-          "summary": "自动框架优化通过轨迹和任务反馈改进智能体，但现有离线方法依赖参考答案，难以应对开放式任务和长时运行中新出现的困难。作者提出PerfRace基准，用于软件项目的长时性能优化，并研究智能体能否在任务进行中利用任务经验递归改进自身框架；BOXBOX支持智能体触发框架修订与内核管理的热重载，同时保留执行上下文。",
+          "summary": "现有离线框架优化依赖参考答案，难以应对开放式任务和长时运行中出现的新困难。该工作提出PerfRace长时软件性能优化基准，并推出BOXBOX，使智能体可在任务进行中触发框架修订，由内核管理热重载并保留执行上下文，从而利用任务经验递归改进自身框架。",
           "href": "https://huggingface.co/papers/2611.09218",
-          "meta": "arXiv 2611.09218 · 26 upvotes",
+          "meta": "arXiv 2611.09218 · 28 upvotes",
+          "date": "12月17日"
+        },
+        {
+          "id": "huggingface:2612.25636",
+          "title": "Apriel Agent Preview：面向企业智能体的高效后训练",
+          "summary": "Apriel Agent Preview是基于google/gemma4-26B-A4B-it后训练的开源权重企业智能体，在约12,500 GPU小时的有限算力下强化企业场景表现并保留基础模型能力。其方法侧重任务选择与监督信号最大化，用AutoSynthData生成针对能力缺口的可验证问题，再经分阶段训练、蒸馏与合并整合专家改进。",
+          "href": "https://huggingface.co/papers/2612.25636",
+          "meta": "arXiv 2612.25636 · 24 upvotes",
           "date": "12月17日"
         },
         {
           "id": "huggingface:2612.26190",
           "title": "VideoFoundry：面向可扩展视频采集与标注的自演化智能体数据引擎",
-          "summary": "让视频大模型适配新领域和任务需要大规模相关视频与可靠标注，人工构建成本高且费力。现有智能体流水线多依赖预采集视频池和固定标注策略，缺少目标视频模型的反馈。VideoFoundry联合自动化视频采集与标注，由采集器依据基准描述从YouTube检索视频，标注器为视频生成标注，以最少人工干预构建领域相关训练数据。",
+          "summary": "将视频大模型适配到新领域需要大量相关视频和可靠标注，人工构建成本高昂，而现有智能体流程多依赖预采集视频池和固定标注策略。VideoFoundry联合自动化视频采集与标注：采集器依据基准描述从YouTube检索视频，标注器为视频生成标注，以少量人工干预构建领域相关训练数据。",
           "href": "https://huggingface.co/papers/2612.26190",
           "meta": "arXiv 2612.26190 · 18 upvotes",
-          "date": "12月17日"
-        },
-        {
-          "id": "huggingface:2612.23105",
-          "title": "规划器该告诉动作模型什么？视觉-语言-动作模型上下文条件化的实证研究",
-          "summary": "在智能体机器人系统中，视觉语言模型规划器可调用视觉-语言-动作模型执行指令，但规划器该传递什么信息尚不明确。作者把上下文分解为感知、知识、记忆和预测四个层级，在六类VLA模型和三个基准上逐因素控制实验，发现可见细节往往无效，只有经训练纳入的未观测信息才有帮助，且VLA即使收到无用文本也会将其编码进动作预测。",
-          "href": "https://huggingface.co/papers/2612.23105",
-          "meta": "arXiv 2612.23105 · 16 upvotes",
           "date": "12月17日"
         }
       ]
@@ -98,15 +98,15 @@
         {
           "id": "producthunt:1366819",
           "title": "Gemini Live 1 与 Gemini Live Duplex 1",
-          "summary": "两款实时 AI 产品，主打同时看、听、说的多模态交互能力。适合关注实时语音与视觉理解结合场景的读者，值得看的是它把感知与对话放在同一实时流程中。",
+          "summary": "这是一款实时 AI 产品，能够同时看、听和说，强调多模态交互的同步性。适合需要实时语音对话与视觉理解的场景，值得关注的是它把感知和回应整合在同一流程中。",
           "href": "https://www.producthunt.com/products/google",
           "meta": "Maker · Shivam Kushwaha",
           "date": "12月17日"
         },
         {
           "id": "producthunt:1366611",
-          "title": "Context.dev 的全网搜索 API",
-          "summary": "Context.dev 推出一个统一 API，覆盖网页、论文、新闻、人物和公司等多类信息检索。适合需要跨来源搜索能力的开发者，值得看的是用单一接口整合多种内容类型。",
+          "title": "Context.dev 的 Search Everything",
+          "summary": "Context.dev 推出统一搜索接口，用一个 API 覆盖网页、论文、新闻、人物和公司等五类信息源。适合需要跨来源检索的应用开发场景，值得看的是它把多种搜索对象收敛到同一入口。",
           "href": "https://www.producthunt.com/products/context-dev",
           "meta": "Maker · Ely",
           "date": "12月17日"
@@ -114,7 +114,7 @@
         {
           "id": "producthunt:1366436",
           "title": "Hermes Mobile",
-          "summary": "Hermes Agent 的官方移动端应用，支持 iOS 和 Android。适合希望在手机上使用 Hermes Agent 的用户，值得看的是官方应用形态与跨平台覆盖。",
+          "summary": "Hermes Mobile 是 Hermes Agent 的官方移动应用，提供 iOS 和 Android 版本。它把 Agent 能力带到手机端，适合需要随时使用智能代理的用户，值得关注的是官方原生应用的形态。",
           "href": "https://www.producthunt.com/products/hermes-4",
           "meta": "Maker · Zac Zuo",
           "date": "12月17日"
@@ -122,7 +122,7 @@
         {
           "id": "producthunt:1366370",
           "title": "Metergraph 微调模型",
-          "summary": "Metergraph 提供基于生产环境追踪数据进行微调的能力，面向开放权重模型。适合想把线上运行数据用于模型优化的团队，值得看的是从生产轨迹到微调的闭环思路。",
+          "summary": "Metergraph 提供基于生产环境追踪数据的开放权重模型微调能力。它面向已有真实运行记录的团队，值得看的是把线上 trace 直接用于模型定制，而不是依赖通用训练数据。",
           "href": "https://www.producthunt.com/products/metergraph",
           "meta": "Maker · Samuel Bretz",
           "date": "12月17日"
@@ -130,7 +130,7 @@
         {
           "id": "producthunt:1366350",
           "title": "Google Maps 驾驶模拟器",
-          "summary": "一个可在浏览器中驾驶汽车和火车、探索地球任意地点的模拟器。适合对地图交互和驾驶体验感兴趣的读者，值得看的是无需安装即可在网页中运行。",
+          "summary": "这是一个在浏览器中运行的驾驶模拟器，可以在地球上任意地点驾驶汽车和火车。它把地图数据变成可交互的驾驶体验，适合探索地理场景和模拟驾驶，值得看的是无需安装即可使用。",
           "href": "https://www.producthunt.com/products/google-maps-driving-simulator",
           "meta": "Maker · Ciprian Popescu",
           "date": "12月17日"
@@ -138,7 +138,7 @@
         {
           "id": "producthunt:1365820",
           "title": "Caramel-2",
-          "summary": "Caramel-2 是一款免费开源的语音模型，主打接近真人的声音表现。适合关注语音合成与开源语音模型的读者，值得看的是免费开源与拟人化音色。",
+          "summary": "Caramel-2 是一款免费开源的语音模型，主打接近真人的声音表现。它适合语音合成与对话类应用，值得关注的是开源可获取且强调自然听感。",
           "href": "https://www.producthunt.com/products/caramel-2-3",
           "meta": "Maker · KP",
           "date": "12月17日"
@@ -146,7 +146,7 @@
         {
           "id": "producthunt:1365737",
           "title": "InferCloud",
-          "summary": "InferCloud 聚焦本地 AI 推理的配置与连接，帮助用户把本地推理环境接入使用。适合需要本地部署推理能力的开发者，值得看的是配置与连接环节的简化。",
+          "summary": "InferCloud 聚焦本地 AI 推理的配置与连接，帮助用户把本地推理环境接入使用流程。它面向希望在本地运行模型的场景，值得看的是对部署和连接环节的简化。",
           "href": "https://www.producthunt.com/products/infercloud",
           "meta": "Maker · Stephen Oni",
           "date": "12月17日"
@@ -154,7 +154,7 @@
         {
           "id": "producthunt:1365673",
           "title": "Mailspring 2.0",
-          "summary": "Mailspring 2.0 是一款可用一句话重塑的邮件客户端。适合希望更灵活定制邮件工作流的用户，值得看的是用自然语言描述来调整客户端形态。",
+          "summary": "Mailspring 2.0 是一款邮件客户端，支持用一句话来重塑界面或使用方式。它把自然语言指令引入邮件工具，适合希望个性化工作流的用户，值得关注的是可对话式调整的产品形态。",
           "href": "https://www.producthunt.com/products/mailspring",
           "meta": "Maker · Ben Gotow",
           "date": "12月17日"
@@ -162,7 +162,7 @@
         {
           "id": "producthunt:1365541",
           "title": "ZPLAYER",
-          "summary": "ZPLAYER 是一款受 Zune HD 启发的 Spotify 播放器，支持 Windows、Android 和 TV。适合怀念 Zune 设计语言并希望跨设备听歌的用户，值得看的是复古界面与多平台覆盖。",
+          "summary": "ZPLAYER 是一款受 Zune HD 启发的 Spotify 播放器，覆盖 Windows、Android 和 TV 平台。它面向喜欢经典播放器设计又使用 Spotify 的用户，值得看的是跨平台覆盖与复古界面风格。",
           "href": "https://www.producthunt.com/products/zplayer",
           "meta": "Maker · Piyush Dubey",
           "date": "12月16日"
@@ -170,7 +170,7 @@
         {
           "id": "producthunt:1365450",
           "title": "Clueso AI",
-          "summary": "Clueso AI 支持通过聊天方式编辑任意视频。适合需要快速修改视频内容的创作者，值得看的是把视频编辑操作转化为对话交互。",
+          "summary": "Clueso AI 支持通过聊天来编辑任意视频，把视频修改变成对话式操作。它适合需要快速调整视频内容的创作者，值得关注的是用自然语言替代传统剪辑步骤的交互方式。",
           "href": "https://www.producthunt.com/products/clueso",
           "meta": "Maker · Neel Balar",
           "date": "12月16日"
@@ -186,72 +186,72 @@
         {
           "id": "github:openai/plugins",
           "title": "openai/plugins",
-          "summary": "OpenAI 官方插件仓库，集中展示插件机制与相关实现。适合想了解如何为 OpenAI 生态扩展能力的开发者参考，也便于观察插件接口的组织方式。",
+          "summary": "OpenAI 的插件项目，聚焦插件机制本身。适合关注大模型工具调用与扩展能力的人了解其组织方式。",
           "href": "https://github.com/openai/plugins",
-          "meta": "10,782 stars · JavaScript"
+          "meta": "11,230 stars · JavaScript"
         },
         {
           "id": "github:mattpocock/skills",
           "title": "mattpocock/skills",
-          "summary": "作者从自己的 .agents 目录中整理出的技能集合，面向真实工程场景。内容强调可直接复用的实践，适合想搭建个人或团队 agent 技能库的开发者参考。",
+          "summary": "作者从自己的 .agents 目录中整理出的技能集合，面向真实工程场景。适合想参考如何为 AI 编码代理沉淀可复用技能的人。",
           "href": "https://github.com/mattpocock/skills",
-          "meta": "350,352 stars · Shell"
+          "meta": "350,843 stars · Shell"
         },
         {
           "id": "github:shanraisshan/claude-code-best-practice",
           "title": "shanraisshan/claude-code-best-practice",
-          "summary": "围绕 Claude Code 的实践合集，主题是从氛围编程走向 agentic engineering。仓库强调通过持续练习打磨使用方式，适合想系统提升 Claude Code 工作流的开发者。",
+          "summary": "围绕 Claude Code 的实践合集，主题是从氛围编程走向代理式工程。适合想系统梳理 Claude Code 使用方式与工程化经验的人。",
           "href": "https://github.com/shanraisshan/claude-code-best-practice",
-          "meta": "72,012 stars · HTML"
+          "meta": "72,500 stars · HTML"
         },
         {
           "id": "github:google-gemini/gemini-skills",
           "title": "google-gemini/gemini-skills",
-          "summary": "面向 Gemini API、SDK 以及模型与 agent 交互的技能集合。适合正在接入 Gemini 的开发者参考，帮助梳理调用模型和构建 agent 交互时的常见做法。",
+          "summary": "面向 Gemini API、SDK 以及模型与代理交互的技能集合。适合正在接入 Gemini 生态、希望复用现成交互经验的开发者参考。",
           "href": "https://github.com/google-gemini/gemini-skills",
-          "meta": "5,697 stars · Python"
+          "meta": "5,946 stars · Python"
         },
         {
           "id": "github:danieldaeschle/rusty-teams",
           "title": "danieldaeschle/rusty-teams",
-          "summary": "一个用原生方式实现的 Microsoft Teams 聊天客户端，主打速度。适合希望获得更轻快 Teams 聊天体验的用户关注，也值得对原生桌面客户端实现感兴趣的开发者查看。",
+          "summary": "一个用原生方式实现的 Microsoft Teams 聊天客户端，主打速度。适合对桌面聊天客户端性能或原生实现感兴趣的人关注。",
           "href": "https://github.com/danieldaeschle/rusty-teams",
-          "meta": "2,918 stars · Rust"
+          "meta": "3,058 stars · Rust"
         },
         {
           "id": "github:gofiber/fiber",
           "title": "gofiber/fiber",
-          "summary": "受 Express 启发的 Go Web 框架，以简洁的路由和中间件风格降低上手成本。适合熟悉 Express 或希望在 Go 中快速搭建 HTTP 服务的开发者参考。",
+          "summary": "受 Express 启发的 Go Web 框架，强调轻量与高性能。适合熟悉 Express 风格、希望在 Go 中快速搭建 Web 服务的开发者。",
           "href": "https://github.com/gofiber/fiber",
-          "meta": "40,860 stars · Go"
+          "meta": "40,969 stars · Go"
         },
         {
           "id": "github:commaai/openpilot",
           "title": "commaai/openpilot",
-          "summary": "openpilot 定位为机器人操作系统，目前用于升级 300 多款受支持车型的驾驶辅助系统。项目覆盖车载感知与控制场景，适合关注开源驾驶辅助和机器人软件栈的读者了解。",
+          "summary": "openpilot 定位为机器人操作系统，目前用于升级 300 多款受支持车型的驾驶辅助系统。适合关注开源驾驶辅助与机器人软件栈的人。",
           "href": "https://github.com/commaai/openpilot",
-          "meta": "64,982 stars · Python"
+          "meta": "65,321 stars · Python"
         },
         {
           "id": "github:aquasecurity/trivy",
           "title": "aquasecurity/trivy",
-          "summary": "Trivy 用于发现漏洞、错误配置和密钥泄露，并生成 SBOM。扫描范围覆盖容器、Kubernetes、代码仓库和云环境，适合纳入 DevSecOps 与供应链安全检查流程。",
+          "summary": "Trivy 用于发现漏洞、配置错误和密钥泄露，并生成 SBOM。覆盖容器、Kubernetes、代码仓库与云环境，适合做安全扫描与供应链检查。",
           "href": "https://github.com/aquasecurity/trivy",
-          "meta": "40,688 stars · Go"
+          "meta": "40,806 stars · Go"
         },
         {
           "id": "github:Zaneris/passenger",
           "title": "Zaneris/passenger",
-          "summary": "基于 Avalonia 的开源 C# 与 .NET IDE，支持 Windows、macOS 和 Linux。内置 Roslyn 编辑器、带热重载的调试器、CPU 与内存分析器、Avalonia 和 WPF 的 XAML 工具，以及面向编码 agent 的 MCP 服务器。",
+          "summary": "面向 C# 与 .NET 的免费开源 IDE，支持 Windows、macOS 和 Linux。提供回退调试、热重载、CPU 与内存分析、数据库工具、XAML 实时预览，以及可供 AI 编码代理使用的工具。",
           "href": "https://github.com/Zaneris/passenger",
-          "meta": "2,057 stars · C#"
+          "meta": "2,152 stars · C#"
         },
         {
           "id": "github:BitterSecurity/Decepticon",
           "title": "BitterSecurity/Decepticon",
-          "summary": "面向红队场景的自主黑客 agent，尝试让攻击性安全测试中的部分流程自动化。适合关注 agent 在安全攻防中应用边界的从业者了解其定位与能力范围。",
+          "summary": "面向红队场景的自主黑客代理项目。适合关注自动化渗透测试与安全代理能力边界的人了解其思路。",
           "href": "https://github.com/BitterSecurity/Decepticon",
-          "meta": "18,662 stars · Python"
+          "meta": "19,174 stars · Python"
         }
       ]
     }
