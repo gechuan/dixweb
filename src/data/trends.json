@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月19日 21:36",
+  "updatedAt": "2026年12月20日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,83 +8,83 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.23279",
-          "title": "AASIST4：跨基础模型、数据与基准的语音深度伪造检测大规模研究",
-          "summary": "针对语音伪造检测器在新生成器、语言和信道下泛化差的问题，AASIST4 采用 W2V-BERT 2.0 前端与更深 AASIST 图后端，在 42 个语料库、40 多种语言、2.6 万小时数据上训练。它在 15 个公开基准上达到 4.05% 的汇总 EER，并在 20 个测试集中的 16 个表现最佳，还新增了阿拉伯语、俄语和构音障碍测试集。",
-          "href": "https://huggingface.co/papers/2612.23279",
-          "meta": "arXiv 2612.23279 · 350 upvotes",
+          "id": "huggingface:2612.28817",
+          "title": "ARC-AGI-3D：在模拟3D环境中从抽象目标执行任务的基准",
+          "summary": "该基准评估智能体在3D环境中通过视觉交互执行抽象目标的能力，覆盖12个场景、5个领域和48项任务，并沿指令抽象与机器人控制两个维度设置变体。它同时考察规则发现、规划、记忆和应急处理，值得关注的是将高层认知决策与底层接触物理控制分开评测。",
+          "href": "https://huggingface.co/papers/2612.28817",
+          "meta": "arXiv 2612.28817 · 82 upvotes",
           "date": "12月18日"
         },
         {
-          "id": "huggingface:2612.28817",
-          "title": "ARC-AGI-3D：在模拟 3D 环境中从抽象目标执行任务的基准",
-          "summary": "该基准关注智能体能否通过视觉交互在 3D 环境中执行抽象目标，覆盖 12 个场景、5 个领域和 48 个任务。每个任务配对标准与抽象提示，并沿指令抽象和机器人控制两个维度设置变体，用于考察规则发现、规划、记忆和应急处理。高层控制轨道隔离认知决策，原生轨道则暴露关节、夹爪和传感器控制。",
-          "href": "https://huggingface.co/papers/2612.28817",
-          "meta": "arXiv 2612.28817 · 78 upvotes",
+          "id": "huggingface:2612.23279",
+          "title": "AASIST4：跨基础模型、数据与基准的语音深度伪造检测大规模研究",
+          "summary": "针对语音深度伪造检测器在新生成器、语言和信道下泛化差的问题，AASIST4采用W2V-BERT 2.0前端与加深的AASIST图后端，在42个语料库、超40种语言的2.6万小时数据上训练。它在15个公开基准上取得4.05%的汇总EER，并在20个测试集中的16个表现最佳，还分析了80多个模型以解释前端与训练数据的作用。",
+          "href": "https://huggingface.co/papers/2612.23279",
+          "meta": "arXiv 2612.23279 · 77 upvotes",
           "date": "12月18日"
         },
         {
           "id": "huggingface:2612.29160",
-          "title": "ESPA：在消费级设备上运行万亿参数模型的高效安全个人助手",
-          "summary": "ESPA 面向云端推理的隐私顾虑，探索在笔记本和手机上本地运行前沿模型。其思路是分块输入 token，并把模型权重分布到整个内存层级，而非只依赖传统大模型推理内存；同时协同优化计算与访存，重叠数据移动和计算，并预测缓存复用。系统还强调对敏感个人数据的用户授权访问。",
+          "title": "ESPA：在消费设备上运行万亿参数模型的高效安全个人助手",
+          "summary": "ESPA面向本地个人助手场景，试图在消费级笔记本和手机上运行前沿模型，以缓解云端推理的隐私问题。其思路是分块输入token并把模型权重分布到整个内存层级，通过计算与访存协同优化、数据搬运与计算重叠以及缓存复用预测来提升吞吐，同时限制对敏感个人数据的访问。",
           "href": "https://huggingface.co/papers/2612.29160",
-          "meta": "arXiv 2612.29160 · 63 upvotes",
+          "meta": "arXiv 2612.29160 · 67 upvotes",
           "date": "12月18日"
         },
         {
           "id": "huggingface:2612.29238",
           "title": "WorldAtlas：面向世界智能的统一大规模世界生成基准",
-          "summary": "WorldAtlas 针对视频合成、相机条件生成、显式 3D/4D 生成和交互式世界模型评估口径不一的问题，提供统一基准。它包含 5000 个核心图像条件世界规格、960 个时长相关记忆输入和 4961 个评估侧参考视频，并通过共享的下一状态协议把规格映射到模型原生接口。所有输出统一按视频评估，便于跨范式比较生成质量、时空一致性和物理表现。",
+          "summary": "WorldAtlas旨在统一评测视频合成、相机条件生成、显式3D/4D生成和交互式世界模型，避免不同任务与指标掩盖世界一致性。它包含5000个核心图像条件世界规格、960个时长相关记忆输入和4961个评测侧参考视频，通过共享的下一状态协议把规格映射到模型原生接口，并统一以视频形式评估生成质量、时空一致性与物理表现。",
           "href": "https://huggingface.co/papers/2612.29238",
-          "meta": "arXiv 2612.29238 · 57 upvotes",
+          "meta": "arXiv 2612.29238 · 58 upvotes",
+          "date": "12月18日"
+        },
+        {
+          "id": "huggingface:2612.25628",
+          "title": "FEAL：首个面向自主实验室智能体的考试",
+          "summary": "FEAL评估AI智能体能否可靠、安全地自主开展实验室实验，重点不是特定仪器接口技能，而是通用科学能力与安全能力。它考察智能体能否维持有证据支撑的实验状态，包括选择有信息量的测量、识别受损数据并安全停止，虚拟实验由记录测量构建，适合检验自主实验中的失败识别与风险控制。",
+          "href": "https://huggingface.co/papers/2612.25628",
+          "meta": "arXiv 2612.25628 · 52 upvotes",
           "date": "12月18日"
         },
         {
           "id": "huggingface:2612.29132",
           "title": "Recurva：通过嵌套循环实现显式递归自我改进",
-          "summary": "Recurva 关注递归自我改进中“系统变好”与“改进机制变好”难以区分的问题，提供用于设计、执行、调试和审计 RSI 算法的基础设施。其核心是与算法无关的嵌套循环协议：每层封装自包含的自我改进循环，外层优化其下的改进机制，并通过执行内层循环评估候选。模块化循环层将方法可见特性分离，便于归因和审计。",
+          "summary": "Recurva针对递归自我改进难以显式验证的问题，提供设计、执行、调试和审计RSI算法的基础设施。其核心是与算法无关的嵌套循环协议：每层封装自包含的自我改进循环，外层优化改进机制并用内层循环执行结果评估候选，模块化循环层将方法可见反馈分离，便于归因改进效果与检查泛化。",
           "href": "https://huggingface.co/papers/2612.29132",
-          "meta": "arXiv 2612.29132 · 48 upvotes",
+          "meta": "arXiv 2612.29132 · 50 upvotes",
           "date": "12月18日"
         },
         {
           "id": "huggingface:2612.29408",
           "title": "AutoCV-Bench：前沿模型能否自主解决计算机视觉问题？",
-          "summary": "AutoCV-Bench 不把前沿模型当作直接预测器，而是考察其自主构建可部署视觉系统的能力。基准包含 6 个领域、46 个应用级计算机视觉问题，配有专家参考和计算预算。研究让四个前沿模型分别作为独立 CV 智能体端到端开发，或作为 CV 专家指导固定编码智能体；结果显示模型平均可达到人类参考水平，但排名随设置变化。",
+          "summary": "AutoCV-Bench不把前沿模型当作直接预测器，而是考察它们能否自主构建可部署的视觉系统。基准包含6个领域、46个应用级计算机视觉问题，配有专家参考和计算预算，并比较独立CV智能体与CV专家指导固定编码智能体两种设置。结果显示前沿模型平均可达到人类参考水平，但排名随设置变化，委派方式能提升表现。",
           "href": "https://huggingface.co/papers/2612.29408",
-          "meta": "arXiv 2612.29408 · 43 upvotes",
-          "date": "12月18日"
-        },
-        {
-          "id": "huggingface:2612.25628",
-          "title": "FEAL：首个面向智能体实验室的考试",
-          "summary": "FEAL 评估 AI 智能体能否可靠、安全地自主开展实验室实验，重点不是特定仪器接口技能，而是通用科学能力与安全意识。它考察智能体能否维持有证据支撑的实验状态，包括选择有信息量的测量、识别受损数据并安全停止。虚拟实验由记录测量构建，用于检验智能体在自主实验中的判断与风险控制。",
-          "href": "https://huggingface.co/papers/2612.25628",
-          "meta": "arXiv 2612.25628 · 42 upvotes",
-          "date": "12月18日"
-        },
-        {
-          "id": "huggingface:2612.29005",
-          "title": "SubtleLens：面向双人互动中非语言变化的智能体行为感知",
-          "summary": "SubtleLens 把行为观察重新定义为对完整双人互动流的主动、情境化调查，而非固定标签片段分类或通用视频问答。研究构建了多模态提取与查询引擎 DyadKit，以及用于演化 harness 的受控测试平台 SubtleLens。实验显示，无引导智能体更认同同伴而非人类，容易漏掉多数人类行为变化；仅暴露全部多模态信号也未必优于视频单独输入。",
-          "href": "https://huggingface.co/papers/2612.29005",
-          "meta": "arXiv 2612.29005 · 42 upvotes",
+          "meta": "arXiv 2612.29408 · 47 upvotes",
           "date": "12月18日"
         },
         {
           "id": "huggingface:2612.29072",
           "title": "PEAR-Go：学习高效使用机器人",
-          "summary": "PEAR-Go 针对机器人使用智能体强化学习成本高的问题，指出二元成功奖励无法区分接近成功与毫无进展的失败，也无法区分简短推理与冗长推理的成功。方法通过原子任务训练拆分可验证短任务，并用思考额度奖励对超出每轮额度的成功进行折扣。推理时还提出动作感知上下文丢弃，以缩短上下文并降低训练成本。",
+          "summary": "PEAR-Go针对机器人使用智能体强化学习成本高的问题，指出二值成功奖励无法区分接近成功与毫无进展的失败，也无法区分简短推理与冗长推理的成功。方法通过原子任务训练拆分可验证的短任务，并用思考额度奖励对超出每轮额度的成功进行折扣；推理时采用动作感知上下文丢弃来缩短上下文。",
           "href": "https://huggingface.co/papers/2612.29072",
-          "meta": "arXiv 2612.29072 · 42 upvotes",
+          "meta": "arXiv 2612.29072 · 46 upvotes",
           "date": "12月18日"
         },
         {
-          "id": "huggingface:2612.28590",
-          "title": "RoboForcing：跨具身形态的流式动作条件世界模型",
-          "summary": "RoboForcing 是面向具身智能的流式动作条件视频世界模型，联合训练人类与机器人交互视频。为处理动作空间和相机配置差异，它用逐帧相机位姿把手和夹爪关键点投影到图像平面，统一表示为 2D 轨迹。模型采用总参数 300 亿、每 token 激活 29 亿的 MoE 扩散 Transformer，在 7227 小时视频上训练，以支持策略学习、评估和规划。",
-          "href": "https://huggingface.co/papers/2612.28590",
-          "meta": "arXiv 2612.28590 · 22 upvotes",
+          "id": "huggingface:2612.29005",
+          "title": "SubtleLens：面向双人互动中非言语变化的智能体行为感知",
+          "summary": "该工作把行为观察重新定义为对完整双人互动流的主动、情境化调查，而非固定标签片段分类或通用视频问答。作者构建了多模态提取与查询引擎DyadKit和用于演化测试框架的SubtleLens，并在留出对话上发现：无引导智能体更常与同伴一致而错过多数人类变化，直接暴露全部多模态信号也未必优于仅视频，运动线索仍保留大部分视频时序信息。",
+          "href": "https://huggingface.co/papers/2612.29005",
+          "meta": "arXiv 2612.29005 · 42 upvotes",
+          "date": "12月18日"
+        },
+        {
+          "id": "huggingface:2612.29130",
+          "title": "StereoGraft：通过立体分支实现免训练文本到立体视频生成",
+          "summary": "StereoGraft把冻结的文本到视频模型转为可控立体视频生成器，无需训练。其关键观察是中间视频预测估计的深度在采样早期、外观细节出现前就趋于稳定，因此可通过深度引导的潜变量变形从左侧采样轨迹分支生成右视图，并用供体链周期性刷新共享表面，同时保留右分支对遮挡解除区域的预测。",
+          "href": "https://huggingface.co/papers/2612.29130",
+          "meta": "arXiv 2612.29130 · 22 upvotes",
           "date": "12月18日"
         }
       ]
@@ -98,55 +98,31 @@
         {
           "id": "producthunt:1369847",
           "title": "HeyGen 身份保险库",
-          "summary": "HeyGen 推出的身份保护工具，主打防止个人肖像被未经授权地用于生成 AI 虚拟形象。它面向担心深度伪造和身份滥用的创作者与普通用户，值得关注的是其围绕“ likeness 授权”这一现实痛点提供的防护思路。",
+          "summary": "HeyGen 推出的身份保护产品，主打防止个人肖像被未经授权地用于生成 AI 虚拟形象。它关注的是 AI 时代的人脸与身份滥用问题，适合需要保护自身形象权益的创作者和普通用户。",
           "href": "https://www.producthunt.com/products/heygen",
           "meta": "Maker · Deepak    🏆",
           "date": "12月18日"
         },
         {
-          "id": "producthunt:1369117",
-          "title": "Purrsuit：和朋友一起撸猫的治愈 3D 游戏",
-          "summary": "一款主打轻松治愈的 3D 猫咪互动游戏，支持与朋友一起游玩。产品形态偏休闲社交，适合想找低压力、可多人共享体验的玩家，亮点在于把“撸猫”这种放松行为做成了可联机的 3D 场景。",
-          "href": "https://www.producthunt.com/products/purrsuit-2",
-          "meta": "Maker · Daniel Dafoe",
-          "date": "12月18日"
-        },
-        {
           "id": "producthunt:1368835",
           "title": "TinySearch：面向智能体的网页搜索 API",
-          "summary": "TinySearch 是一个专为 AI 智能体设计的网页搜索 API，帮助智能体在任务中获取外部网页信息。它面向需要联网检索能力的 agent 开发者，值得看的是其把搜索能力做成可直接接入的 API 形态。",
+          "summary": "TinySearch 是一个专为 AI 智能体设计的网页搜索 API，帮助智能体在任务中获取外部网页信息。它的定位不是面向人的搜索框，而是供智能体调用的搜索能力，适合构建需要联网检索的自动化流程。",
           "href": "https://www.producthunt.com/products/tinysearch",
           "meta": "Maker · Lily Nguyen",
           "date": "12月18日"
         },
         {
-          "id": "producthunt:1368776",
-          "title": "Spitball：把团队头脑风暴变成可用原型",
-          "summary": "Spitball 面向团队协作场景，目标是把头脑风暴中的想法快速转化为可运行的原型。它试图缩短从讨论到可验证产物之间的环节，适合产品与设计团队在早期探索阶段快速试错。",
-          "href": "https://www.producthunt.com/products/spitball",
-          "meta": "Maker · nathan gonzalez",
-          "date": "12月18日"
-        },
-        {
-          "id": "producthunt:1368750",
-          "title": "Gamabl：用聊天玩和做 3D 游戏",
-          "summary": "Gamabl 让用户通过对话来游玩和制作 3D 游戏，把聊天交互作为核心入口。它降低了 3D 游戏创作的门槛，适合没有专业开发经验、想快速尝试游戏想法的人，亮点是“边聊边做”的创作方式。",
-          "href": "https://www.producthunt.com/products/gamabl",
-          "meta": "Maker · Shaun Gill",
-          "date": "12月18日"
-        },
-        {
           "id": "producthunt:1368729",
-          "title": "Vaultite：人与所有 AI 共同书写的知识库",
-          "summary": "Vaultite 是一个知识库产品，强调用户与各类 AI 共同撰写和维护内容。它面向需要让多个 AI 参与知识沉淀的团队或个人，值得看的是把 AI 从单纯检索工具变成知识库的共同作者。",
+          "title": "Vaultite：人与 AI 共同书写的知识库",
+          "summary": "Vaultite 是一个由用户和各类 AI 共同编写、维护的知识库。它试图让多个 AI 与人在同一知识空间中协作沉淀内容，适合需要让 AI 持续读写团队知识的场景。",
           "href": "https://www.producthunt.com/products/vaultite",
           "meta": "Maker · Lucas Takayasu",
           "date": "12月18日"
         },
         {
           "id": "producthunt:1368689",
-          "title": "Ichi Go：从提示词到 3D 房屋与许可图纸",
-          "summary": "Ichi Go 支持从一句提示词出发，生成 3D 房屋模型以及许可相关图纸。它面向建筑与住宅设计的前期构思场景，亮点在于把自然语言输入直接连接到可查看的三维方案和报批材料。",
+          "title": "Ichi Go：从提示词生成 3D 房屋与报建图纸",
+          "summary": "Ichi Go 可以从一句提示词出发，生成 3D 房屋模型以及报建所需的图纸。它把住宅设计与许可申请材料放在同一条生成流程里，值得关注的是其面向建筑前期方案与审批准备的效率提升。",
           "href": "https://www.producthunt.com/products/ichi-go",
           "meta": "Maker · Tim Raiter",
           "date": "12月18日"
@@ -154,15 +130,23 @@
         {
           "id": "producthunt:1368685",
           "title": "Radiq：发现重复工作并自动构建自动化",
-          "summary": "Radiq 会识别用户反复执行的工作，并据此构建自动化流程。它面向希望减少重复性操作的团队和个人，值得关注的是其从“观察重复行为”到“生成自动化”的产品思路。",
+          "summary": "Radiq 会识别用户反复执行的工作，并据此构建自动化流程。它的思路是先观察重复劳动再生成自动化，适合希望减少日常重复操作、又不想手动搭建流程的团队和个人。",
           "href": "https://www.producthunt.com/products/radiq",
           "meta": "Maker · Ritvik Foujdar",
           "date": "12月18日"
         },
         {
+          "id": "producthunt:1368592",
+          "title": "FindMeProfit：逛车库拍卖时的第二双眼睛",
+          "summary": "FindMeProfit 定位为逛车库拍卖时的辅助工具，相当于多一双帮你留意物品的眼睛。它面向二手淘货场景，帮助用户在大量杂物中判断值得关注的物品，适合喜欢线下淘货的人。",
+          "href": "https://www.producthunt.com/products/findmeprofit",
+          "meta": "Maker · Christopher Rizzo",
+          "date": "12月18日"
+        },
+        {
           "id": "producthunt:1368567",
           "title": "Drift: One Life：在人体内体验完整一生",
-          "summary": "Drift: One Life 是一款让玩家从人体内部视角体验完整一生的游戏。它把生命历程做成可游玩的叙事体验，适合喜欢沉浸式、概念型互动作品的玩家，亮点是独特的体内视角设定。",
+          "summary": "Drift: One Life 是一款让玩家从人体内部视角体验完整一生的游戏。它以人体内部为舞台展开生命历程，值得看的是这种把生物视角与人生叙事结合的游戏形态。",
           "href": "https://www.producthunt.com/products/drift-one-life",
           "meta": "Maker · Divyaansh Anuj",
           "date": "12月18日"
@@ -170,9 +154,25 @@
         {
           "id": "producthunt:1368533",
           "title": "Revolte 2.0：持续运转的软件工厂",
-          "summary": "Revolte 2.0 定位为持续在线的软件工厂，由用户审批最终交付的内容。它面向希望借助自动化推进软件生产的团队，值得看的是把“生产”与“人工把关”结合的工作模式。",
+          "summary": "Revolte 2.0 把自己定位为持续在线的软件工厂，由用户决定哪些产出可以发布。它强调自动化生产与人工审批的结合，适合希望让软件交付流程持续运转、同时保留发布控制权的团队。",
           "href": "https://www.producthunt.com/products/revolte",
           "meta": "Maker · fmerian",
+          "date": "12月18日"
+        },
+        {
+          "id": "producthunt:1368474",
+          "title": "Suzu Transcribe：把歌曲转成各乐器乐谱",
+          "summary": "Suzu Transcribe 可以把一首歌曲转写成适用于各种乐器的乐谱。它面向音乐学习、编曲和演奏准备场景，值得看的是从音频到多乐器谱面的转换能力。",
+          "href": "https://www.producthunt.com/products/suzu-transcribe",
+          "meta": "Maker · Alex Chien",
+          "date": "12月18日"
+        },
+        {
+          "id": "producthunt:1368448",
+          "title": "tinytoken：在 Mac 菜单栏追踪 AI 智能体用量",
+          "summary": "tinytoken 在 Mac 菜单栏中追踪 AI 智能体的使用情况，并支持恢复此前的对话。它把用量监控和对话续接放在一个轻量入口里，适合经常使用多个 AI 智能体的 Mac 用户。",
+          "href": "https://www.producthunt.com/products/tinytoken",
+          "meta": "Maker · Junu Yang",
           "date": "12月18日"
         }
       ]
@@ -186,72 +186,72 @@
         {
           "id": "github:google/GNM",
           "title": "google/GNM",
-          "summary": "Google 开源的参数化人体模型与感知栈生态，首个组件是 GNM Head。项目面向人体建模与感知研究，值得关注其后续如何扩展成完整的开放生态。",
+          "summary": "Google 开源的参数化人体模型与感知技术栈生态，首个组件是 GNM Head。项目面向人体建模与感知研究，值得关注其后续模块如何扩展成完整生态。",
           "href": "https://github.com/google/GNM",
-          "meta": "2,419 stars · Python"
+          "meta": "2,946 stars · Python"
         },
         {
           "id": "github:Leonxlnx/cinetic",
           "title": "Leonxlnx/cinetic",
-          "summary": "用代码生成电影级发布影片与动态设计的工具，由编码智能体来“执导”。适合把产品发布、演示视频的制作流程交给 AI 代理，值得看代码驱动动效的落地方式。",
+          "summary": "用代码生成电影级发布影片与动态设计，由你的编程智能体来执导。适合希望把代码工作流延伸到视频与动效创作的开发者，值得看它如何把智能体接入设计流程。",
           "href": "https://github.com/Leonxlnx/cinetic",
-          "meta": "4,703 stars · TypeScript"
+          "meta": "5,308 stars · TypeScript"
         },
         {
           "id": "github:sickn33/agentic-awesome-skills",
           "title": "sickn33/agentic-awesome-skills",
-          "summary": "汇集 3,823 个以上可复用的 AI 智能体技能，覆盖 Claude Code、Codex、Cursor 与 Gemini CLI。AAS Core 提供本地目录发现、智能体自主选择与计划预览，并支持 CLI、MCP 和插件接入。",
+          "summary": "汇集 3800 多个可复用的 AI 智能体技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、智能体自主选择与计划预览，并支持 CLI、MCP 和插件接入。",
           "href": "https://github.com/sickn33/agentic-awesome-skills",
-          "meta": "51,860 stars · Python"
+          "meta": "52,153 stars · Python"
         },
         {
           "id": "github:HiveForensics-AI/knolo-core",
           "title": "HiveForensics-AI/knolo-core",
-          "summary": "让 AI 智能体之间共享知识的开放框架：把知识打包成可移植、可验证的 Knowledge Image，用摘要固定版本，再通过 MCP 本地挂载并证明实际使用了哪些内容。主打本地优先、确定性，且不需要向量数据库。",
+          "summary": "让 AI 智能体之间共享知识的开放框架：把知识打包成可移植、可校验的 Knowledge Image，用摘要固定版本，经 MCP 本地挂载，并能证明实际使用了哪些内容。主打本地优先、确定性，无需向量数据库。",
           "href": "https://github.com/HiveForensics-AI/knolo-core",
-          "meta": "310 stars · JavaScript"
+          "meta": "458 stars · JavaScript"
         },
         {
           "id": "github:mattpocock/skills",
           "title": "mattpocock/skills",
-          "summary": "来自作者 .agents 目录的一组技能集合，定位是给“真正的工程师”用的实用技能。适合想了解如何组织智能体技能、把日常工程经验沉淀为可复用配置的开发者参考。",
+          "summary": "来自作者 .agents 目录的工程实践技能集，面向真实工程场景。适合想了解如何为编程智能体组织可复用技能与工作方式的开发者参考。",
           "href": "https://github.com/mattpocock/skills",
-          "meta": "352,647 stars · Shell"
+          "meta": "353,059 stars · Shell"
         },
         {
           "id": "github:commaai/openpilot",
           "title": "commaai/openpilot",
-          "summary": "openpilot 定位为机器人操作系统，目前用于升级 300 多款受支持车型的驾驶辅助系统。项目把感知与控制能力做成可移植的软件栈，值得关注其在量产车辆上的工程实践。",
+          "summary": "openpilot 定位为机器人操作系统，目前用于升级 300 多款受支持车型的驾驶辅助系统。项目把感知与控制能力做成可移植的软件栈，值得关注其在真实车辆上的部署方式。",
           "href": "https://github.com/commaai/openpilot",
-          "meta": "66,023 stars · Python"
+          "meta": "66,199 stars · Python"
         },
         {
           "id": "github:fastrepl/anarlog",
           "title": "fastrepl/anarlog",
-          "summary": "面向私密会议的开源本地优先 AI 记事本，无需会议机器人，数据存于本地 SQLite，支持自带密钥。以原生 Rust/GPUI 实现，是 Granola 的替代方案，适合在意隐私的会议记录场景。",
+          "summary": "开源、本地优先的 AI 会议笔记工具，面向私密会议场景。无需机器人入会，数据存于本地 SQLite，支持自带密钥，并以 Rust/GPUI 原生实现，是 Granola 的替代方案。",
           "href": "https://github.com/fastrepl/anarlog",
-          "meta": "10,854 stars · Rust"
+          "meta": "11,086 stars · Rust"
         },
         {
           "id": "github:NVIDIA/physicsnemo",
           "title": "NVIDIA/physicsnemo",
-          "summary": "NVIDIA 开源的 Physics-AI 框架，覆盖前沿物理 AI 模型的研究、实现、训练与部署。适合需要把物理约束与神经网络结合的研究和工程团队，值得看其端到端工作流设计。",
+          "summary": "NVIDIA 开源的 Physics-AI 框架，覆盖物理 AI 模型的研究、实现、训练与部署。适合需要把物理约束与机器学习结合的研究和工程团队，值得看其端到端工作流。",
           "href": "https://github.com/NVIDIA/physicsnemo",
-          "meta": "3,974 stars · Python"
+          "meta": "4,125 stars · Python"
         },
         {
           "id": "github:antirez/ds4",
           "title": "antirez/ds4",
-          "summary": "面向 DeepSeek 4 Flash 与 PRO 的本地推理引擎，支持 Metal、CUDA 和 ROCm 后端。适合想在本地硬件上运行该系列模型的开发者，值得关注其多后端适配与推理实现。",
+          "summary": "面向 DeepSeek 4 Flash 与 PRO 的本地推理引擎，支持 Metal、CUDA 和 ROCm 后端。适合希望在本地硬件上运行该系列模型的开发者，值得关注其多后端适配情况。",
           "href": "https://github.com/antirez/ds4",
-          "meta": "24,770 stars · C"
+          "meta": "24,857 stars · C"
         },
         {
           "id": "github:0x4m4/hexstrike-ai",
           "title": "0x4m4/hexstrike-ai",
-          "summary": "HexStrike AI MCP Agents 是一个 MCP 服务器，让 Claude、GPT、Copilot 等智能体自主调用 150 多个网络安全工具。可用于自动化渗透测试、漏洞发现、漏洞赏金流程与安全研究，把大模型接到真实攻防能力上。",
+          "summary": "HexStrike AI MCP Agents 是一个 MCP 服务器，让 Claude、GPT、Copilot 等智能体自主调用 150 多个网络安全工具。面向自动化渗透测试、漏洞发现、漏洞赏金与安全研究，把大模型与真实攻防能力连接起来。",
           "href": "https://github.com/0x4m4/hexstrike-ai",
-          "meta": "15,459 stars · Python"
+          "meta": "15,745 stars · Python"
         }
       ]
     }
