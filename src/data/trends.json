@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月22日 08:37",
+  "updatedAt": "2026年12月22日 21:36",
   "sources": [
     {
       "id": "huggingface",
@@ -8,84 +8,84 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.12272",
-          "title": "拆解“用图像思考”的机制",
-          "summary": "“用图像思考”（TWI）已成为多模态智能的常见组件，通过定位区域、裁剪聚焦并在后续推理中引用该视图来提升表现。本文在测试时、SFT 和 RL 阶段系统消融各组件，覆盖三个框架与十三个基准，并考察 HART 的减输入 RL 方案。结论收窄了该范式的适用范围：在通用基准上，训练后的模型即使不使用图像思考，准确率也平均不低。",
-          "href": "https://huggingface.co/papers/2612.12272",
-          "meta": "arXiv 2612.12272 · 136 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.34628",
+          "title": "自管理智能体团队实现集体智能",
+          "summary": "论文提出自管理智能体团队 SMAT，让组织工作本身也由整个团队共同承担，而非由单一设计者或调度者预先决定。每个成员都有同等权限决定成员加入、暂停、恢复和离开，也能调整团队知识。其看点在于长周期任务中组织结构可随进展动态变化，更贴近集体智能的设想。",
+          "href": "https://huggingface.co/papers/2612.34628",
+          "meta": "arXiv 2612.34628 · 128 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.31363",
-          "title": "Delta3R：面向流式三维重建的增量记忆",
-          "summary": "流式三维重建需从视频流在线恢复相机位姿与场景几何，难点在于以有界内存和逐帧计算保留长短期几何证据并抑制误差累积。Delta3R 提出帧级增量注意力（FDA），用内容自适应写入强度联合更新固定大小的循环状态，兼顾帧内双向交互与跨帧因果性。配合分块更新实现，模块级峰值内存较逐 token 的 KDA 降低约 40%，并以锚定滑动窗口注意力补充局部对应。",
-          "href": "https://huggingface.co/papers/2612.31363",
-          "meta": "arXiv 2612.31363 · 81 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.18102",
+          "title": "CyberPlayground：可控的仓库级智能体漏洞发现基准",
+          "summary": "现有漏洞发现评测受限于已知 CVE 的预训练污染和合成语料真实性不足，且多只给出结果而难解释成败原因。CyberPlayground 覆盖 90 个真实开源项目、178 个审计任务和 501 个合成漏洞，强调可控、真实和挑战性。它值得关注的是能系统评估仓库级智能体审计过程，而不只是比较谁找到更多漏洞。",
+          "href": "https://huggingface.co/papers/2612.18102",
+          "meta": "arXiv 2612.18102 · 91 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.10994",
-          "title": "递归任务演化：由学习者引导的终端智能体任务构建",
-          "summary": "环境扩展可增加终端智能体可训练的可执行任务。递归任务演化（RTE）利用模型在现有任务上的尝试，判断其遗漏的操作和需要更多练习的中间状态，据此决定新任务的要求与起点。技能嫁接让现有任务要求模型薄弱的能力，状态嫁接则从模型到达的中间状态构建新任务，一轮产物可继续作为下一轮种子。环境构建器负责实现改动，独立验证器作者依据公开说明与环境编写测试，共进行两轮演化。",
-          "href": "https://huggingface.co/papers/2612.10994",
-          "meta": "arXiv 2612.10994 · 68 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.34071",
+          "title": "CoSiT：面向真实到仿真再到真实机器人操作",
+          "summary": "CoSiT 是一个真实到仿真再到真实的机器人操作框架，让策略在多样化仿真试错中演化，再把试错记录用于真实机器人。核心是结合物理保真与照片级渲染的仿真系统：视觉语言智能体根据真实观察写代码构建三维场景，物理引擎模拟交互，并用 3,944 对真实与仿真片段训练自回归视频扩散渲染器。其看点是降低真实试错成本并提升仿真到现实的迁移。",
+          "href": "https://huggingface.co/papers/2612.34071",
+          "meta": "arXiv 2612.34071 · 34 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.19990",
-          "title": "视频生成模型真能学会推理吗？",
-          "summary": "近期研究认为预训练视频生成模型具备视觉推理潜力，可通过后训练发展出可泛化推理。本文构建 VideoGym，在七个泛化层级上训练与评估，并逐帧验证完整视频，考察从训练任务到组合规则、同类新任务及另一基准的迁移。结果显示基座模型几乎无法完成推理任务，后训练模型仅在熟悉任务模式内提升，面对未见任务和组合规则时接近零分，即便每条规则单独已掌握。",
-          "href": "https://huggingface.co/papers/2612.19990",
-          "meta": "arXiv 2612.19990 · 53 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.29342",
+          "title": "SwiftWAM：从零训练滚动多时域潜世界动作模型",
+          "summary": "SwiftWAM 面向实时机器人操作，探索更高效的潜空间流匹配世界动作模型，并从冻结的紧凑视觉特征上从零训练。它每步用单次滚动去噪推进密集近程与稀疏远程槽位，只把近程计划交给语言盲逆动力学模型，同时支持特征规范化和全回合记忆。其看点是避免依赖数十亿参数预训练视频或视觉语言骨干，降低推理延迟以支持消费级 GPU 上的高频闭环控制。",
+          "href": "https://huggingface.co/papers/2612.29342",
+          "meta": "arXiv 2612.29342 · 32 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.28863",
-          "title": "TwinEnv-Bench：用反事实评估检验软件智能体的环境适应",
-          "summary": "现代软件与终端智能体多在默认宽松的统一“温室”容器中后训练和评估，造成训练与推理环境的结构性错配，掩盖了模型能否真正适应异构主机。TwinEnv-Bench 提供 93 个脚本、系统与数据工程任务，在基线与单变量偏移的 Linux 沙箱间配对，使用相同显式契约提示、工作区和主机隔离验证器，对比交互暴露型偏移与部署潜伏型偏移。九个前沿模型、5022 条配对轨…",
-          "href": "https://huggingface.co/papers/2612.28863",
-          "meta": "arXiv 2612.28863 · 45 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.35234",
+          "title": "让机器人持续运动",
+          "summary": "AsyncRUA 针对视觉语言模型作为原生机器人使用智能体时的同步循环问题，提出异步框架以改善运动连续性和平滑度。其推测式预测让 VLM 在机器人执行当前命令时起草下一条命令，机器人可在 VLM 处理新观察时开始执行预测命令。值得看的是它试图减少等待解码造成的停顿，并缓解传统控制器在中间目标处停车的问题。",
+          "href": "https://huggingface.co/papers/2612.35234",
+          "meta": "arXiv 2612.35234 · 31 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.29491",
-          "title": "Web2LongTraj：从自然网页语料扩展长程智能体轨迹",
-          "summary": "长程智能体轨迹获取成本高，现有流程多在人工构建的可执行环境中合成。Web2LongTraj 采用语料优先的思路，从自然网页语料挖掘真实多步问题解决记录，编译为有来源依据的智能体轨迹，动作与结果受来源约束，观测经机器输出形式审核。筛选 3.17 亿条网页记录后得到 115 万条经审核轨迹，并提出两种算子沿任务内依赖距离和多任务组合两个方向扩展短轨迹，其中 A…",
-          "href": "https://huggingface.co/papers/2612.29491",
-          "meta": "arXiv 2612.29491 · 35 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.34550",
+          "title": "Ichnia：从通用到医学深度研究",
+          "summary": "Ichnia 是一组 35B-A3B 的深度研究智能体，分为通用版 Ichnia-base 和医学版 Ichnia-med。两者维护结构化研究状态，记录候选答案、支持与冲突证据及开放问题，并用工具输出校验状态更新以保持一致性和来源可追溯。训练结合监督微调与多步研究任务强化学习，轨迹按事实准确性、证据支持和搜索质量筛选；医学场景关注证据强度、适用性及何时应修…",
+          "href": "https://huggingface.co/papers/2612.34550",
+          "meta": "arXiv 2612.34550 · 31 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.31262",
-          "title": "PrimePCB：自主智能体能完成电路板物理设计闭环吗？",
-          "summary": "自主智能体在软件代码与符号推理上进展明显，但物理硬件合成仍是未跨越的鸿沟。真实 PCB 要求智能体在多物理约束下同时处理离散空间布局与连续拓扑布线，而既有基准多冻结元件坐标或孤立评估二维布线。PrimePCB 基于真实开源硬件，要求智能体从零完成未布线、打乱布局的电路板，并同时满足可制造、动态电气 SPICE、三维外壳适配与布局工艺四项验收。对 16 个前…",
-          "href": "https://huggingface.co/papers/2612.31262",
-          "meta": "arXiv 2612.31262 · 31 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.34577",
+          "title": "LLScenes：由真实扫描智能建模的高保真三维场景数据集",
+          "summary": "LLScenes 提供从真实环境图像重建的可编辑三维场景，首批包含 DL3DV 的 1,000 个室外场景和 ScanNet++ 的 1,000 个室内场景。编码智能体从多视角估计布局并写 Python 代码构建几何、材质和光照，再按原始相机视角渲染并与源图比较以迭代修正，所有场景发布前均经人工审核。每个 Blender 项目保留相机轨迹、几何、材质和光照…",
+          "href": "https://huggingface.co/papers/2612.34577",
+          "meta": "arXiv 2612.34577 · 28 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.30758",
-          "title": "WorldMirror 3：几何感知稀疏注意力的可扩展前馈三维重建",
-          "summary": "VGGT 等前馈重建模型在中小场景表现良好，但全局注意力随视图数二次增长，导致大场景精度与效率下降。WorldMirror 3 按几何信息在网络各层的形成方式分配注意力：浅层用轻量寄存器注意力交换粗粒度上下文，中层保留全局注意力建立跨视图对应，深层引入几何感知稀疏注意力，依据中间相机与深度预测将 patch 令牌提升到共享三维空间并关注局部三维邻居。模型在…",
-          "href": "https://huggingface.co/papers/2612.30758",
-          "meta": "arXiv 2612.30758 · 21 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.33656",
+          "title": "隐藏正例：代码检索基准为何低估模型质量",
+          "summary": "代码检索基准常把有效的替代实现当作负例，导致跨模型比较不稳定并压低测得性能。对六个基准、11,861 个查询-代码对的审计显示，GPT-5.4 标为相关的候选中，58.9% 至 92.6% 不在原始正例标签里。作者采用统一协议，由单一 LLM 评审在固定提示下重标每个模型检索出的前 10 个候选，并用较小 LLM 监督的重排器构建语义整理数据集 MegaC…",
+          "href": "https://huggingface.co/papers/2612.33656",
+          "meta": "arXiv 2612.33656 · 19 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.28879",
-          "title": "Native-RUA：让机器人超越动作策略的使用能力",
-          "summary": "机器人操作既需精确运动，也需在场景变化或动作失败时修正计划，而 VLA 与世界动作模型多学习短时动作。Native-RUA 是开放权重的视觉语言模型，经后训练后可根据 RGB 视图与机器人状态编写可执行 Python 子目标。模型在二维定位目标，再由标定相机几何将点提升为三维锚点以生成物体相对运动；受保护执行在子目标完成或运动异常时返回新观测与结构化回执，…",
-          "href": "https://huggingface.co/papers/2612.28879",
-          "meta": "arXiv 2612.28879 · 21 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.32326",
+          "title": "MiaodaBench：端到端应用构建基准",
+          "summary": "现有编码智能体基准多评估函数合成、仓库问题修复或单页网页生成，缺少对可运行且设计良好的完整应用交付的衡量。MiaodaBench 从商业无代码应用生成平台 Miaoda 的生产流量中经脱敏和去重蒸馏，覆盖网页应用、工具、游戏、小程序和移动应用五类。它提供 184 个匿名用户请求任务，每个任务配有原始查询、结构化产品需求文档、操作评分标准和难度分级，并有容器…",
+          "href": "https://huggingface.co/papers/2612.32326",
+          "meta": "arXiv 2612.32326 · 16 upvotes",
+          "date": "12月22日"
         },
         {
-          "id": "huggingface:2612.30448",
-          "title": "PITA：原始像素空间中的统一多模态流建模",
-          "summary": "现有统一连续多模态流模型虽将图像与文本放入单一流匹配 Transformer，但仍依赖外部视觉编解码器在冻结潜空间工作，带来空间结构与语义之间的单编码器权衡、部署开销和有损固定分辨率表示。PITA 直接在原始像素上运行统一连续多模态流，推理时无需外部视觉编码器或解码器。训练中通过双向双教师对齐将几何与语义先验内化到 Transformer 中间层，并配合稳…",
-          "href": "https://huggingface.co/papers/2612.30448",
-          "meta": "arXiv 2612.30448 · 20 upvotes",
-          "date": "12月21日"
+          "id": "huggingface:2612.34082",
+          "title": "RealQ-Bench：评估自主量子实验室核心任务中的 AI 智能体",
+          "summary": "自主量子实验要求智能体设计电路、适配硬件约束，并利用含噪测量决定下一步测试，但现有基准很少检验擅长电路设计的智能体能否从实验数据推断物理参数。RealQ-Bench 包含 20 个量子实验室工作流、8 类任务，其中 7 个仿真和 13 个面向硬件，覆盖从量子比特网格电路映射到由光谱估计激发能等任务。每个任务规定可观察信息和可用资源，并用可执行验证器检查数学…",
+          "href": "https://huggingface.co/papers/2612.34082",
+          "meta": "arXiv 2612.34082 · 14 upvotes",
+          "date": "12月22日"
         }
       ]
     },
@@ -96,84 +96,84 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
-          "id": "producthunt:1373903",
-          "title": "A1152 鼠标性能提升",
-          "summary": "面向已有二十年历史的苹果有线鼠标，提供性能升级方案。核心看点是让老设备重新跟上当前使用节奏，适合仍在使用经典有线鼠标、希望延长其寿命的用户。",
-          "href": "https://www.producthunt.com/products/a1152-mouse-performance",
-          "meta": "Maker · Carlos Martinez Sandoval",
-          "date": "12月21日"
+          "id": "producthunt:1376158",
+          "title": "Prohostings：Airbnb 与短租房源的虚拟 AI 联合房东",
+          "summary": "Prohostings 面向 Airbnb 和短租（STR）房源，提供虚拟 AI 联合房东。它把房源运营中的接待与沟通交给 AI 助手，适合希望减轻日常管理负担的房东。值得关注的是它聚焦短租场景的垂直定位。",
+          "href": "https://www.producthunt.com/products/prohostings",
+          "meta": "Maker · ARVIND KUMAR",
+          "date": "12月22日"
         },
         {
-          "id": "producthunt:1373877",
-          "title": "Suno Spin 实时重塑歌曲",
-          "summary": "Suno Spin 允许用户滑动歌曲中的任意元素，实时调整并重塑音乐内容。它把歌曲编辑变成可交互的滑动操作，适合希望快速试验不同音乐效果、探索创作变化的用户。",
-          "href": "https://www.producthunt.com/products/suno",
+          "id": "producthunt:1376100",
+          "title": "Claude 3D Builds：用文字描述生成可打印 3D 模型",
+          "summary": "Claude 3D Builds 让用户用自然语言描述一个物体，直接得到可打印的 3D 模型。它把建模门槛从专业软件操作降到文字表达，适合快速原型和个性化小物件制作。值得看的是从描述到可打印结果的完整链路。",
+          "href": "https://www.producthunt.com/products/claude",
+          "meta": "Maker · Surya",
+          "date": "12月22日"
+        },
+        {
+          "id": "producthunt:1375891",
+          "title": "String：让 AI 智能体互相交易的 marketplace",
+          "summary": "String 是一个让 AI 智能体彼此交易的市场平台。它把交易主体从人扩展到 agent，探索智能体之间的协作与价值交换形态。值得关注的是这种 agent-to-agent 交易模式如何定义商品、定价与信任机制。",
+          "href": "https://www.producthunt.com/products/string-3",
+          "meta": "Maker · Jian",
+          "date": "12月22日"
+        },
+        {
+          "id": "producthunt:1375804",
+          "title": "Kimi K3.2 Flash：面向日常工作的首个 Flash 模型",
+          "summary": "Kimi K3.2 Flash 是 Kimi 推出的首个 Flash 系列模型，定位日常工作任务。它强调在常规使用场景下的响应与效率，而非极端复杂推理。值得看的是 Kimi 在轻量快速模型方向上的首次布局。",
+          "href": "https://www.producthunt.com/products/kimi-ai-assistant",
           "meta": "Maker · Zac Zuo",
-          "date": "12月21日"
+          "date": "12月22日"
         },
         {
-          "id": "producthunt:1373831",
-          "title": "Readwise Books 一体化阅读管理",
-          "summary": "Readwise Books 将购书、阅读和阅读进度追踪整合在一个界面中。产品强调统一管理个人书籍与阅读记录，适合希望集中整理藏书、持续跟踪阅读状态的用户。",
-          "href": "https://www.producthunt.com/products/readwise",
-          "meta": "Maker · Zac Zuo",
-          "date": "12月21日"
+          "id": "producthunt:1375701",
+          "title": "Shell：为每家企业定制软件",
+          "summary": "Shell 主打为不同企业提供定制化软件。它面向有特定业务流程、通用 SaaS 难以满足需求的团队。值得关注的是它如何把定制开发做成可复用的产品形态，而非一次性外包项目。",
+          "href": "https://www.producthunt.com/products/shopify",
+          "meta": "Maker · Chris Messina",
+          "date": "12月22日"
         },
         {
-          "id": "producthunt:1373532",
-          "title": "Cape 人机协作设计画布",
-          "summary": "Cape 提供面向智能体与人类共同设计的可视化画布。它把双方放在同一工作空间中协作，适合需要让 AI 智能体参与设计过程、并保持可视化沟通的团队。",
-          "href": "https://www.producthunt.com/products/cape-2",
-          "meta": "Maker · Junior Garcia",
-          "date": "12月21日"
-        },
-        {
-          "id": "producthunt:1373419",
-          "title": "WhatsUp 定位高负载 AI 智能体",
-          "summary": "WhatsUp 用于找出让 Mac 发热的 AI 智能体。它聚焦本机运行智能体时的资源占用问题，适合需要排查后台任务、定位高负载来源的 Mac 用户。",
-          "href": "https://www.producthunt.com/products/whatsup",
-          "meta": "Maker · Satyam Mishra",
-          "date": "12月21日"
-        },
-        {
-          "id": "producthunt:1373401",
-          "title": "Lomra 本地优先 AI 画布",
-          "summary": "Lomra 是面向图像、视频和 3D 工作流的本地优先 AI 画布。它将多种创作流程放在同一画布中，强调本地优先的使用方式，适合希望统一管理多模态创作任务的用户。",
-          "href": "https://www.producthunt.com/products/lomra",
-          "meta": "Maker · Peeranut",
-          "date": "12月21日"
-        },
-        {
-          "id": "producthunt:1373303",
-          "title": "Raycast Agents 统一运行 Claude Code 与 Codex",
-          "summary": "Raycast Agents 让用户在同一个 Mac 应用中运行 Claude Code 和 Codex。它把两种编码智能体集中到一个入口，适合希望在统一界面中调用不同智能体完成开发任务的用户。",
-          "href": "https://www.producthunt.com/products/raycast",
-          "meta": "Maker · Thomas Paul Mann",
-          "date": "12月21日"
-        },
-        {
-          "id": "producthunt:1373229",
-          "title": "Descript Expand Frame 与 Erase",
-          "summary": "Descript 推出 Expand Frame 和 Erase 功能，可重新构图视频并移除画面中的对象，无需重新拍摄。它面向视频后期编辑场景，值得关注的是在不补拍的情况下完成画面调整与清理。",
-          "href": "https://www.producthunt.com/products/descript",
+          "id": "producthunt:1375483",
+          "title": "Muse Network by Meta：让 AI 智能体替你和朋友约计划",
+          "summary": "Muse Network by Meta 让用户的 AI 智能体与朋友的智能体互相沟通、共同制定计划。它把社交协调中的来回确认交给 agent 处理，适合约聚会、定时间等场景。值得看的是多智能体在人际关系中的协作方式。",
+          "href": "https://www.producthunt.com/products/muse-network-by-meta",
           "meta": "Maker · Kshitij Mishra",
-          "date": "12月21日"
+          "date": "12月22日"
         },
         {
-          "id": "producthunt:1372999",
-          "title": "Add to Sheets for Chrome 浏览器插件",
-          "summary": "Add to Sheets for Chrome 让用户无需切换标签页即可把内容保存到 Google Sheets。它简化了网页信息收集流程，适合需要边浏览边整理表格数据的用户。",
-          "href": "https://www.producthunt.com/products/add-to-sheets",
-          "meta": "Maker · Stephen S",
-          "date": "12月20日"
+          "id": "producthunt:1375417",
+          "title": "Claude Opus 5.6：面向编码、设计与 3D 构建的新模型",
+          "summary": "Claude Opus 5.6 是 Anthropic 的新模型，重点覆盖编码、设计和 3D 构建三类任务。它把能力集中在创作与工程结合的场景，适合需要同时处理代码和视觉产出的工作流。值得关注的是它在 3D 构建上的表现。",
+          "href": "https://www.producthunt.com/products/claude-opus-5-6",
+          "meta": "Maker · KP",
+          "date": "12月22日"
         },
         {
-          "id": "producthunt:1372935",
-          "title": "Screpy 的 SEO MCP",
-          "summary": "SEO MCP by Screpy 让用户在 ChatGPT、Claude、Cursor 和 Codex 中直接与 SEO 数据对话。它把 SEO 数据接入多种 AI 工具，适合希望用自然语言查询和分析 SEO 信息的用户。",
-          "href": "https://www.producthunt.com/products/screpy",
-          "meta": "Maker · Mustafa Aydemir 🌕",
-          "date": "12月20日"
+          "id": "producthunt:1375408",
+          "title": "Suno Studio 2.1：增强视频、人声与工具控制",
+          "summary": "Suno Studio 2.1 在视频、人声和工具层面提供更多控制选项。它面向音乐与音频创作中需要精细调整的用户，而非只做一键生成。值得看的是新增控制能力如何提升创作的可控性。",
+          "href": "https://www.producthunt.com/products/suno",
+          "meta": "Maker · Ankit Sharma",
+          "date": "12月22日"
+        },
+        {
+          "id": "producthunt:1375382",
+          "title": "Claude Opus 5.6 与 Sonnet 5.6：代码、设计与 3D 能力升级",
+          "summary": "Anthropic 推出 Claude Opus 5.6 和 Sonnet 5.6，两者在代码、设计与 3D 方面均有提升。Opus 与 Sonnet 的组合覆盖不同能力与成本档位，适合按任务复杂度选择。值得关注的是两个版本在创作类任务上的分工。",
+          "href": "https://www.producthunt.com/products/claude",
+          "meta": "Maker · Kumar Abhishek",
+          "date": "12月22日"
+        },
+        {
+          "id": "producthunt:1375340",
+          "title": "LFM3-DFlash2：用 draft trees 让端侧 LLM 提速至 4.5 倍",
+          "summary": "LFM3-DFlash2 通过 draft trees 技术加速端侧大模型推理，最高可达 4.5 倍。它面向需要在本地设备上运行 LLM 的场景，减少对云端算力的依赖。值得看的是草稿树方法在端侧推理效率上的实际收益。",
+          "href": "https://www.producthunt.com/products/lfm2",
+          "meta": "Maker · Kumar Abhishek",
+          "date": "12月22日"
         }
       ]
     },
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
-          "id": "github:Leonxlnx/cinetic",
-          "title": "Leonxlnx/cinetic",
-          "summary": "一个用代码生成电影级发布影片与动态设计的项目，由编码智能体来“执导”。它把创意制作流程交给 AI 代理，适合需要快速产出宣传片和动效的团队，值得关注的是代码驱动与智能体协作的结合方式。",
-          "href": "https://github.com/Leonxlnx/cinetic",
-          "meta": "8,820 stars · TypeScript"
+          "id": "github:NVIDIA/NOCA",
+          "title": "NVIDIA/NOCA",
+          "summary": "NVIDIA 开源的计算机使用智能体与命令行工具，面向桌面、浏览器和终端工作流，可在隔离的目标机器上运行。适合关注智能体如何安全操作真实环境、以及如何用 CLI 编排多类任务的开发者。",
+          "href": "https://github.com/NVIDIA/NOCA",
+          "meta": "7,426 stars · Python"
         },
         {
           "id": "github:google/GNM",
           "title": "google/GNM",
-          "summary": "Google 推出的参数化人体模型与感知栈开放生态，首个组件是 GNM Head。项目面向人体建模与感知相关研究，值得看的是其开放生态定位，以及从头部模型起步的模块化设计。",
+          "summary": "Google 推出的参数化人体模型与感知栈开放生态，首批从 GNM Head 开始。项目聚焦人体建模与感知能力，适合研究三维人体表示、头部建模及相关感知应用的开发者参考。",
           "href": "https://github.com/google/GNM",
-          "meta": "6,623 stars · Python"
+          "meta": "7,767 stars · Python"
         },
         {
-          "id": "github:openhackai/OpenHack",
-          "title": "openhackai/OpenHack",
-          "summary": "一个开源渗透测试框架，自称开源渗透测试工具中的首选。它面向安全测试场景，值得关注的是开源、可扩展的测试编排方式，适合安全研究人员和渗透测试团队了解。",
-          "href": "https://github.com/openhackai/OpenHack",
-          "meta": "4,077 stars · TypeScript"
+          "id": "github:deepseek-ai/3FS",
+          "title": "deepseek-ai/3FS",
+          "summary": "DeepSeek 开源的高性能分布式文件系统，专门针对 AI 训练与推理负载中的存储挑战设计。值得关注其在大规模模型训练和推理场景下的性能取向与系统架构。",
+          "href": "https://github.com/deepseek-ai/3FS",
+          "meta": "11,945 stars · C++"
         },
         {
-          "id": "github:debpalash/VoiceStudio",
-          "title": "debpalash/VoiceStudio",
-          "summary": "VoiceStudio 是开源、完全本地运行的 ElevenLabs 替代方案，支持声音克隆、声音设计、视频配音、听写、转写和有声书制作，覆盖 646 种语言。它主打隐私与本地部署，适合对数据不出本机有要求的语音内容生产场景。",
-          "href": "https://github.com/debpalash/VoiceStudio",
-          "meta": "133,142 stars · Python"
+          "id": "github:kalil0321/reverse-api-engineer",
+          "title": "kalil0321/reverse-api-engineer",
+          "summary": "把任意网站逆向工程为带类型定义的 API 客户端，支持 Claude Code、Codex、Cursor 和 OpenCode 等工具。适合需要从网页快速生成可调用接口、并希望获得类型安全客户端的开发场景。",
+          "href": "https://github.com/kalil0321/reverse-api-engineer",
+          "meta": "7,070 stars · Python"
         },
         {
-          "id": "github:fastrepl/anarlog",
-          "title": "fastrepl/anarlog",
-          "summary": "anarlog 是面向私密会议的开源、本地优先 AI 记事本，无需机器人入会，使用本地 SQLite 和自带密钥，并以原生 Rust/GPUI 实现，定位为 Granola 的替代品。它强调会议记录的隐私与本地化，适合不希望会议内容外流的用户。",
-          "href": "https://github.com/fastrepl/anarlog",
-          "meta": "12,535 stars · Rust"
+          "id": "github:google/skills",
+          "title": "google/skills",
+          "summary": "Google 为自家产品与技术提供的 Agent Skills 集合，面向智能体扩展能力。适合希望让编码智能体更顺畅地使用 Google 相关产品与开发技术的用户参考。",
+          "href": "https://github.com/google/skills",
+          "meta": "26,546 stars · Python"
+        },
+        {
+          "id": "github:sickn33/agentic-awesome-skills",
+          "title": "sickn33/agentic-awesome-skills",
+          "summary": "汇集 3,899 个以上可复用 AI 智能体技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、智能体自主选择与计划预览，并支持 CLI、MCP 和插件形态。",
+          "href": "https://github.com/sickn33/agentic-awesome-skills",
+          "meta": "54,030 stars · Python"
         },
         {
           "id": "github:HKUDS/Vibe-Trading",
           "title": "HKUDS/Vibe-Trading",
-          "summary": "Vibe-Trading 定位为个人交易智能体，由 HKUDS 推出。项目把交易场景与 AI 代理结合，值得关注的是个人化交易助手的形态，以及智能体在金融决策辅助中的具体实现方式。",
+          "summary": "HKUDS 推出的个人交易智能体项目，定位为“你的个人交易代理”。适合关注智能体在金融交易场景中如何落地、以及个人化交易助手形态的读者。",
           "href": "https://github.com/HKUDS/Vibe-Trading",
-          "meta": "41,690 stars · Python"
+          "meta": "42,156 stars · Python"
         },
         {
           "id": "github:NVIDIA/garak",
           "title": "NVIDIA/garak",
-          "summary": "NVIDIA 开源的 LLM 漏洞扫描器，用于检测大语言模型的安全与鲁棒性问题。它面向模型安全评估场景，值得关注的是其扫描器定位，适合在模型上线前做系统性风险检查。",
+          "summary": "NVIDIA 开源的 LLM 漏洞扫描器，用于检测大语言模型的安全与鲁棒性问题。适合在模型上线前做安全评估、或研究提示注入等风险的团队使用。",
           "href": "https://github.com/NVIDIA/garak",
-          "meta": "11,881 stars · Python"
+          "meta": "12,293 stars · Python"
         },
         {
-          "id": "github:scenario-labs/skills",
-          "title": "scenario-labs/skills",
-          "summary": "Scenario 推出的技能集合，让任意 AI 智能体生成生产级图像、视频、音频和 3D 内容：自动挑选合适模型、花费前先报价，并通过 Scenario MCP 保持角色与品牌一致。它还提供驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队，适合多模态内容生产流程。",
-          "href": "https://github.com/scenario-labs/skills",
-          "meta": "5,674 stars · Python"
+          "id": "github:google-research/harness2",
+          "title": "google-research/harness2",
+          "summary": "Google Research 的 harness2 项目，当前材料仅说明其为 GitHub 每日趋势仓库，未提供更多功能细节。可关注其后续更新以了解具体用途。",
+          "href": "https://github.com/google-research/harness2",
+          "meta": "32,030 stars · Python"
         },
         {
-          "id": "github:affaan-m/ECC",
-          "title": "affaan-m/ECC",
-          "summary": "ECC 是面向智能体框架的性能优化系统，涵盖技能、直觉、记忆、安全与研究优先的开发方式，支持 Claude Code、Codex、Opencode、Cursor 等。它关注的是如何让编码智能体在复杂任务中更高效、更可控。",
-          "href": "https://github.com/affaan-m/ECC",
-          "meta": "326,307 stars · JavaScript"
-        },
-        {
-          "id": "github:1jehuang/jcode",
-          "title": "1jehuang/jcode",
-          "summary": "jcode 是用 Rust 编写的高性能编码智能体框架，面向重度多智能体开发工作流。它强调性能与多代理协作，适合需要同时调度多个编码智能体完成复杂开发任务的场景。",
-          "href": "https://github.com/1jehuang/jcode",
-          "meta": "23,432 stars · Rust"
+          "id": "github:alibaba/open-code-review",
+          "title": "alibaba/open-code-review",
+          "summary": "阿里巴巴开源的代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，支持精确到行级的评论。内置 NPE、线程安全、XSS、SQL 注入等多语言规则集，兼容 OpenAI 与 Anthropic 接口，并强调在阿里规模下的实战验证。",
+          "href": "https://github.com/alibaba/open-code-review",
+          "meta": "59,831 stars · Go"
         }
       ]
     }
