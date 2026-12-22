@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月21日 21:36",
+  "updatedAt": "2026年12月22日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,82 +9,82 @@
       "items": [
         {
           "id": "huggingface:2612.12272",
-          "title": "拆解“图像思考”的机制",
-          "summary": "“图像思考”通过框选区域、裁剪聚焦并在后续推理中引用该视图，已成为多模态智能的常见组件，但提升机制尚不清楚。本文在测试时、SFT 与 RL 阶段系统消融各组件，覆盖三个框架和十三个基准，并考察受控分辨率图像与 HART 的简化 RL 配方，结论收窄了该范式的适用范围。",
+          "title": "拆解“用图像思考”的机制",
+          "summary": "“用图像思考”（TWI）已成为多模态智能的常见组件，通过定位区域、裁剪聚焦并在后续推理中引用该视图来提升表现。本文在测试时、SFT 和 RL 阶段系统消融各组件，覆盖三个框架与十三个基准，并考察 HART 的减输入 RL 方案。结论收窄了该范式的适用范围：在通用基准上，训练后的模型即使不使用图像思考，准确率也平均不低。",
           "href": "https://huggingface.co/papers/2612.12272",
-          "meta": "arXiv 2612.12272 · 72 upvotes",
+          "meta": "arXiv 2612.12272 · 136 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.31363",
           "title": "Delta3R：面向流式三维重建的增量记忆",
-          "summary": "流式三维重建需在有限内存和逐帧计算下保留长短期几何证据，并抑制长序列误差累积。Delta3R 提出逐帧增量注意力，用内容自适应写入强度联合更新固定大小循环状态，兼顾帧内双向交互与跨帧因果性；配合分块更新实现，模块级峰值内存较逐 token 方案降低约 40%。",
+          "summary": "流式三维重建需从视频流在线恢复相机位姿与场景几何，难点在于以有界内存和逐帧计算保留长短期几何证据并抑制误差累积。Delta3R 提出帧级增量注意力（FDA），用内容自适应写入强度联合更新固定大小的循环状态，兼顾帧内双向交互与跨帧因果性。配合分块更新实现，模块级峰值内存较逐 token 的 KDA 降低约 40%，并以锚定滑动窗口注意力补充局部对应。",
           "href": "https://huggingface.co/papers/2612.31363",
-          "meta": "arXiv 2612.31363 · 63 upvotes",
-          "date": "12月21日"
-        },
-        {
-          "id": "huggingface:2612.19990",
-          "title": "视频生成模型真的能学会推理吗？",
-          "summary": "研究常认为预训练视频生成模型具备视觉推理潜力，但后训练究竟带来可泛化推理，还是只拟合熟悉任务模式仍存疑。作者构建 VideoGym，在七个泛化层级上逐帧验证，发现基座模型得分接近零，后训练模型仅在熟悉任务模式内提升，面对未见任务和组合规则时又跌回近零。",
-          "href": "https://huggingface.co/papers/2612.19990",
-          "meta": "arXiv 2612.19990 · 47 upvotes",
+          "meta": "arXiv 2612.31363 · 81 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.10994",
           "title": "递归任务演化：由学习者引导的终端智能体任务构建",
-          "summary": "环境扩展能增加终端智能体的可执行训练任务。递归任务演化利用模型在现有任务上的尝试，识别其遗漏的操作和需要更多练习的中间状态，再决定新任务的要求与起点；技能嫁接改造已有任务，状态嫁接从中间状态构造新任务，一轮产物可继续作为下一轮种子，并由环境构建器和验证器作者分别实现改动与编写测试。",
+          "summary": "环境扩展可增加终端智能体可训练的可执行任务。递归任务演化（RTE）利用模型在现有任务上的尝试，判断其遗漏的操作和需要更多练习的中间状态，据此决定新任务的要求与起点。技能嫁接让现有任务要求模型薄弱的能力，状态嫁接则从模型到达的中间状态构建新任务，一轮产物可继续作为下一轮种子。环境构建器负责实现改动，独立验证器作者依据公开说明与环境编写测试，共进行两轮演化。",
           "href": "https://huggingface.co/papers/2612.10994",
-          "meta": "arXiv 2612.10994 · 41 upvotes",
+          "meta": "arXiv 2612.10994 · 68 upvotes",
+          "date": "12月21日"
+        },
+        {
+          "id": "huggingface:2612.19990",
+          "title": "视频生成模型真能学会推理吗？",
+          "summary": "近期研究认为预训练视频生成模型具备视觉推理潜力，可通过后训练发展出可泛化推理。本文构建 VideoGym，在七个泛化层级上训练与评估，并逐帧验证完整视频，考察从训练任务到组合规则、同类新任务及另一基准的迁移。结果显示基座模型几乎无法完成推理任务，后训练模型仅在熟悉任务模式内提升，面对未见任务和组合规则时接近零分，即便每条规则单独已掌握。",
+          "href": "https://huggingface.co/papers/2612.19990",
+          "meta": "arXiv 2612.19990 · 53 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.28863",
           "title": "TwinEnv-Bench：用反事实评估检验软件智能体的环境适应",
-          "summary": "现有软件与终端智能体多在宽松默认的“温室”容器中后训练和评测，难以判断其能否适应异构主机。TwinEnv-Bench 将 93 个脚本、系统与数据工程任务配对到基线和单变量偏移的 Linux 沙箱，在相同提示、工作区和隔离验证器下对比显式报错与静默但可发现的部署偏移；九个前沿模型的基线能力从 99.0% 跌至端到端 48.3%。",
+          "summary": "现代软件与终端智能体多在默认宽松的统一“温室”容器中后训练和评估，造成训练与推理环境的结构性错配，掩盖了模型能否真正适应异构主机。TwinEnv-Bench 提供 93 个脚本、系统与数据工程任务，在基线与单变量偏移的 Linux 沙箱间配对，使用相同显式契约提示、工作区和主机隔离验证器，对比交互暴露型偏移与部署潜伏型偏移。九个前沿模型、5022 条配对轨…",
           "href": "https://huggingface.co/papers/2612.28863",
-          "meta": "arXiv 2612.28863 · 33 upvotes",
-          "date": "12月21日"
-        },
-        {
-          "id": "huggingface:2612.31262",
-          "title": "PrimePCB：自主智能体能否完成电路板物理设计闭环？",
-          "summary": "自主智能体已能处理代码和符号推理，但物理硬件综合仍是空白。PrimePCB 基于真实开源硬件，要求智能体从零完成未布线、打乱布局的电路板放置与布线，并同时满足可制造、SPICE 动态电气、三维外壳适配和布局工艺四项验收；评测 16 个前沿系统，考察空间布局如何影响引脚逃逸、信号回流与三维封装。",
-          "href": "https://huggingface.co/papers/2612.31262",
-          "meta": "arXiv 2612.31262 · 29 upvotes",
+          "meta": "arXiv 2612.28863 · 45 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.29491",
           "title": "Web2LongTraj：从自然网页语料扩展长程智能体轨迹",
-          "summary": "长程智能体轨迹获取成本高，现有流程多依赖人工搭建的可执行环境。Web2LongTraj 从自然网页语料中挖掘真实多步问题解决记录，编译为有来源约束的智能体轨迹，并审查观测是否符合机器输出形式；筛选 3.17 亿条网页记录后得到 115 万条经审计轨迹，再用两种算子沿任务内依赖距离和多任务组合扩展长程监督。",
+          "summary": "长程智能体轨迹获取成本高，现有流程多在人工构建的可执行环境中合成。Web2LongTraj 采用语料优先的思路，从自然网页语料挖掘真实多步问题解决记录，编译为有来源依据的智能体轨迹，动作与结果受来源约束，观测经机器输出形式审核。筛选 3.17 亿条网页记录后得到 115 万条经审核轨迹，并提出两种算子沿任务内依赖距离和多任务组合两个方向扩展短轨迹，其中 A…",
           "href": "https://huggingface.co/papers/2612.29491",
-          "meta": "arXiv 2612.29491 · 26 upvotes",
+          "meta": "arXiv 2612.29491 · 35 upvotes",
+          "date": "12月21日"
+        },
+        {
+          "id": "huggingface:2612.31262",
+          "title": "PrimePCB：自主智能体能完成电路板物理设计闭环吗？",
+          "summary": "自主智能体在软件代码与符号推理上进展明显，但物理硬件合成仍是未跨越的鸿沟。真实 PCB 要求智能体在多物理约束下同时处理离散空间布局与连续拓扑布线，而既有基准多冻结元件坐标或孤立评估二维布线。PrimePCB 基于真实开源硬件，要求智能体从零完成未布线、打乱布局的电路板，并同时满足可制造、动态电气 SPICE、三维外壳适配与布局工艺四项验收。对 16 个前…",
+          "href": "https://huggingface.co/papers/2612.31262",
+          "meta": "arXiv 2612.31262 · 31 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.30758",
           "title": "WorldMirror 3：几何感知稀疏注意力的可扩展前馈三维重建",
-          "summary": "VGGT 等前馈重建模型在小中型场景表现良好，但全局注意力随视图数二次增长，导致大规模场景精度与效率下降。WorldMirror 3 按几何信息在网络各层的形成方式分配注意力：浅层用轻量寄存器注意力交换粗上下文，中层保留全局注意力建立跨视图对应，深层引入几何感知稀疏注意力，将 patch token 提升到共享三维空间并关注局部邻居。",
+          "summary": "VGGT 等前馈重建模型在中小场景表现良好，但全局注意力随视图数二次增长，导致大场景精度与效率下降。WorldMirror 3 按几何信息在网络各层的形成方式分配注意力：浅层用轻量寄存器注意力交换粗粒度上下文，中层保留全局注意力建立跨视图对应，深层引入几何感知稀疏注意力，依据中间相机与深度预测将 patch 令牌提升到共享三维空间并关注局部三维邻居。模型在…",
           "href": "https://huggingface.co/papers/2612.30758",
-          "meta": "arXiv 2612.30758 · 20 upvotes",
+          "meta": "arXiv 2612.30758 · 21 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.28879",
-          "title": "Native-RUA：让机器人超越动作策略",
-          "summary": "机器人操作既需精确运动，也需在场景变化或动作失败时修正计划。Native-RUA 是开放权重的视觉语言模型，经后训练后可根据 RGB 视图和机器人状态编写可执行 Python 子目标；模型在二维定位目标，再由标定相机几何提升为三维锚点用于物体相对运动，受保护执行在子目标完成或运动异常时返回新观测与结构化回执。",
+          "title": "Native-RUA：让机器人超越动作策略的使用能力",
+          "summary": "机器人操作既需精确运动，也需在场景变化或动作失败时修正计划，而 VLA 与世界动作模型多学习短时动作。Native-RUA 是开放权重的视觉语言模型，经后训练后可根据 RGB 视图与机器人状态编写可执行 Python 子目标。模型在二维定位目标，再由标定相机几何将点提升为三维锚点以生成物体相对运动；受保护执行在子目标完成或运动异常时返回新观测与结构化回执，…",
           "href": "https://huggingface.co/papers/2612.28879",
-          "meta": "arXiv 2612.28879 · 20 upvotes",
+          "meta": "arXiv 2612.28879 · 21 upvotes",
           "date": "12月21日"
         },
         {
           "id": "huggingface:2612.30448",
-          "title": "PITA：原始像素空间的统一多模态流建模",
-          "summary": "现有统一连续多模态流模型仍依赖冻结潜空间和外部视觉编解码器，带来空间结构与语义之间的单编码器权衡、部署开销和有损固定分辨率表示。PITA 直接在原始像素上运行统一连续多模态流，推理时无需外部视觉编码器或解码器；训练中通过双向双教师对齐将几何与语义先验内化到 Transformer 中间层，并配合稳定单次像素文本流建模与置信度门控并行文本解码。",
+          "title": "PITA：原始像素空间中的统一多模态流建模",
+          "summary": "现有统一连续多模态流模型虽将图像与文本放入单一流匹配 Transformer，但仍依赖外部视觉编解码器在冻结潜空间工作，带来空间结构与语义之间的单编码器权衡、部署开销和有损固定分辨率表示。PITA 直接在原始像素上运行统一连续多模态流，推理时无需外部视觉编码器或解码器。训练中通过双向双教师对齐将几何与语义先验内化到 Transformer 中间层，并配合稳…",
           "href": "https://huggingface.co/papers/2612.30448",
-          "meta": "arXiv 2612.30448 · 18 upvotes",
+          "meta": "arXiv 2612.30448 · 20 upvotes",
           "date": "12月21日"
         }
       ]
@@ -98,71 +98,71 @@
         {
           "id": "producthunt:1373903",
           "title": "A1152 鼠标性能提升",
-          "summary": "面向使用多年的有线 Apple Mouse，提供性能升级方案，让老设备重新跟上现代使用节奏。适合仍在使用经典有线鼠标、希望延长设备寿命的用户关注。",
+          "summary": "面向已有二十年历史的苹果有线鼠标，提供性能升级方案。核心看点是让老设备重新跟上当前使用节奏，适合仍在使用经典有线鼠标、希望延长其寿命的用户。",
           "href": "https://www.producthunt.com/products/a1152-mouse-performance",
           "meta": "Maker · Carlos Martinez Sandoval",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373877",
-          "title": "Suno Spin",
-          "summary": "一款可对歌曲任意元素进行实时调整的工具，用户通过滑动操作即可重塑歌曲片段。适合音乐创作者和爱好者探索交互式创作与即时变奏。",
+          "title": "Suno Spin 实时重塑歌曲",
+          "summary": "Suno Spin 允许用户滑动歌曲中的任意元素，实时调整并重塑音乐内容。它把歌曲编辑变成可交互的滑动操作，适合希望快速试验不同音乐效果、探索创作变化的用户。",
           "href": "https://www.producthunt.com/products/suno",
           "meta": "Maker · Zac Zuo",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373831",
-          "title": "Readwise Books",
-          "summary": "将购书、阅读与阅读进度追踪整合在一个界面中，主打统一且美观的书籍管理体验。适合希望集中管理藏书和阅读记录的用户。",
+          "title": "Readwise Books 一体化阅读管理",
+          "summary": "Readwise Books 将购书、阅读和阅读进度追踪整合在一个界面中。产品强调统一管理个人书籍与阅读记录，适合希望集中整理藏书、持续跟踪阅读状态的用户。",
           "href": "https://www.producthunt.com/products/readwise",
           "meta": "Maker · Zac Zuo",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373532",
-          "title": "Cape",
-          "summary": "面向智能体与人类协作的可视化画布，让双方在同一空间内共同完成设计。适合需要把 AI 智能体纳入设计流程的团队探索协作方式。",
+          "title": "Cape 人机协作设计画布",
+          "summary": "Cape 提供面向智能体与人类共同设计的可视化画布。它把双方放在同一工作空间中协作，适合需要让 AI 智能体参与设计过程、并保持可视化沟通的团队。",
           "href": "https://www.producthunt.com/products/cape-2",
           "meta": "Maker · Junior Garcia",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373419",
-          "title": "WhatsUp",
-          "summary": "帮助用户找出导致 Mac 发热的 AI 智能体，定位后台占用资源的来源。适合同时运行多个智能体、需要排查设备性能问题的 Mac 用户。",
+          "title": "WhatsUp 定位高负载 AI 智能体",
+          "summary": "WhatsUp 用于找出让 Mac 发热的 AI 智能体。它聚焦本机运行智能体时的资源占用问题，适合需要排查后台任务、定位高负载来源的 Mac 用户。",
           "href": "https://www.producthunt.com/products/whatsup",
           "meta": "Maker · Satyam Mishra",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373401",
-          "title": "Lomra",
-          "summary": "本地优先的 AI 画布，覆盖图像、视频和 3D 工作流。适合重视本地处理、希望在同一画布中串联多种创作流程的用户。",
+          "title": "Lomra 本地优先 AI 画布",
+          "summary": "Lomra 是面向图像、视频和 3D 工作流的本地优先 AI 画布。它将多种创作流程放在同一画布中，强调本地优先的使用方式，适合希望统一管理多模态创作任务的用户。",
           "href": "https://www.producthunt.com/products/lomra",
           "meta": "Maker · Peeranut",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373303",
-          "title": "Raycast Agents",
-          "summary": "在同一个 Mac 应用中运行 Claude Code 和 Codex，把多种编码智能体集中到统一入口。适合需要频繁切换编码智能体的开发者。",
+          "title": "Raycast Agents 统一运行 Claude Code 与 Codex",
+          "summary": "Raycast Agents 让用户在同一个 Mac 应用中运行 Claude Code 和 Codex。它把两种编码智能体集中到一个入口，适合希望在统一界面中调用不同智能体完成开发任务的用户。",
           "href": "https://www.producthunt.com/products/raycast",
           "meta": "Maker · Thomas Paul Mann",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1373229",
-          "title": "Descript Expand Frame & Erase",
-          "summary": "提供视频重新构图和物体移除功能，无需重新拍摄即可调整画面。适合需要快速修改视频构图、清理画面中多余对象的创作者。",
+          "title": "Descript Expand Frame 与 Erase",
+          "summary": "Descript 推出 Expand Frame 和 Erase 功能，可重新构图视频并移除画面中的对象，无需重新拍摄。它面向视频后期编辑场景，值得关注的是在不补拍的情况下完成画面调整与清理。",
           "href": "https://www.producthunt.com/products/descript",
           "meta": "Maker · Kshitij Mishra",
           "date": "12月21日"
         },
         {
           "id": "producthunt:1372999",
-          "title": "Add to Sheets for Chrome",
-          "summary": "Chrome 扩展，可在不切换标签页的情况下把内容保存到 Google Sheets。适合需要边浏览边收集和整理表格数据的用户。",
+          "title": "Add to Sheets for Chrome 浏览器插件",
+          "summary": "Add to Sheets for Chrome 让用户无需切换标签页即可把内容保存到 Google Sheets。它简化了网页信息收集流程，适合需要边浏览边整理表格数据的用户。",
           "href": "https://www.producthunt.com/products/add-to-sheets",
           "meta": "Maker · Stephen S",
           "date": "12月20日"
@@ -170,7 +170,7 @@
         {
           "id": "producthunt:1372935",
           "title": "Screpy 的 SEO MCP",
-          "summary": "让用户在 ChatGPT、Claude、Cursor 和 Codex 中直接与 SEO 数据对话。适合希望借助对话式工具查询和分析 SEO 数据的从业者。",
+          "summary": "SEO MCP by Screpy 让用户在 ChatGPT、Claude、Cursor 和 Codex 中直接与 SEO 数据对话。它把 SEO 数据接入多种 AI 工具，适合希望用自然语言查询和分析 SEO 信息的用户。",
           "href": "https://www.producthunt.com/products/screpy",
           "meta": "Maker · Mustafa Aydemir 🌕",
           "date": "12月20日"
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
-          "id": "github:sickn33/agentic-awesome-skills",
-          "title": "sickn33/agentic-awesome-skills",
-          "summary": "汇集 3882+ 个可复用的 AI agent 技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、由 agent 自主选择技能以及计划预览，并支持 CLI、MCP 和插件接入。",
-          "href": "https://github.com/sickn33/agentic-awesome-skills",
-          "meta": "53,252 stars · Python"
-        },
-        {
           "id": "github:Leonxlnx/cinetic",
           "title": "Leonxlnx/cinetic",
-          "summary": "用代码生成电影感发布影片与动态设计，由你的编码 agent 担任导演。适合把创意脚本直接转化为可交付的视觉内容。",
+          "summary": "一个用代码生成电影级发布影片与动态设计的项目，由编码智能体来“执导”。它把创意制作流程交给 AI 代理，适合需要快速产出宣传片和动效的团队，值得关注的是代码驱动与智能体协作的结合方式。",
           "href": "https://github.com/Leonxlnx/cinetic",
-          "meta": "8,057 stars · TypeScript"
+          "meta": "8,820 stars · TypeScript"
         },
         {
           "id": "github:google/GNM",
           "title": "google/GNM",
-          "summary": "一个开放生态，包含参数化人体模型与感知技术栈，首批推出 GNM Head。值得关注的是它把人体建模与感知能力放在同一开放框架下。",
+          "summary": "Google 推出的参数化人体模型与感知栈开放生态，首个组件是 GNM Head。项目面向人体建模与感知相关研究，值得看的是其开放生态定位，以及从头部模型起步的模块化设计。",
           "href": "https://github.com/google/GNM",
-          "meta": "5,684 stars · Python"
+          "meta": "6,623 stars · Python"
         },
         {
           "id": "github:openhackai/OpenHack",
           "title": "openhackai/OpenHack",
-          "summary": "开源渗透测试 harness，面向安全测试场景。项目定位为开源渗透测试工具框架，适合关注自动化安全测试的开发者了解。",
+          "summary": "一个开源渗透测试框架，自称开源渗透测试工具中的首选。它面向安全测试场景，值得关注的是开源、可扩展的测试编排方式，适合安全研究人员和渗透测试团队了解。",
           "href": "https://github.com/openhackai/OpenHack",
-          "meta": "3,614 stars · TypeScript"
+          "meta": "4,077 stars · TypeScript"
         },
         {
           "id": "github:debpalash/VoiceStudio",
           "title": "debpalash/VoiceStudio",
-          "summary": "完全本地运行的开源 ElevenLabs 替代方案，支持声音克隆、声音设计、视频配音、听写、转写和有声书制作，覆盖 646 种语言。核心卖点是本地化与多语言语音能力。",
+          "summary": "VoiceStudio 是开源、完全本地运行的 ElevenLabs 替代方案，支持声音克隆、声音设计、视频配音、听写、转写和有声书制作，覆盖 646 种语言。它主打隐私与本地部署，适合对数据不出本机有要求的语音内容生产场景。",
           "href": "https://github.com/debpalash/VoiceStudio",
-          "meta": "132,488 stars · Python"
+          "meta": "133,142 stars · Python"
         },
         {
           "id": "github:fastrepl/anarlog",
           "title": "fastrepl/anarlog",
-          "summary": "面向私密会议的开源本地优先 AI 记事本，无需机器人加入会议，使用本地 SQLite 和 BYOK，并以原生 Rust/GPUI 实现，定位为 Granola 的替代方案。",
+          "summary": "anarlog 是面向私密会议的开源、本地优先 AI 记事本，无需机器人入会，使用本地 SQLite 和自带密钥，并以原生 Rust/GPUI 实现，定位为 Granola 的替代品。它强调会议记录的隐私与本地化，适合不希望会议内容外流的用户。",
           "href": "https://github.com/fastrepl/anarlog",
-          "meta": "12,199 stars · Rust"
+          "meta": "12,535 stars · Rust"
         },
         {
           "id": "github:HKUDS/Vibe-Trading",
           "title": "HKUDS/Vibe-Trading",
-          "summary": "个人交易 agent 项目，定位为你的私人交易助手。适合关注 AI agent 在金融交易场景落地方式的读者。",
+          "summary": "Vibe-Trading 定位为个人交易智能体，由 HKUDS 推出。项目把交易场景与 AI 代理结合，值得关注的是个人化交易助手的形态，以及智能体在金融决策辅助中的具体实现方式。",
           "href": "https://github.com/HKUDS/Vibe-Trading",
-          "meta": "41,342 stars · Python"
+          "meta": "41,690 stars · Python"
         },
         {
           "id": "github:NVIDIA/garak",
           "title": "NVIDIA/garak",
-          "summary": "LLM 漏洞扫描器，用于检测大语言模型的安全风险。适合在模型上线前做安全评估与红队测试的团队参考。",
+          "summary": "NVIDIA 开源的 LLM 漏洞扫描器，用于检测大语言模型的安全与鲁棒性问题。它面向模型安全评估场景，值得关注的是其扫描器定位，适合在模型上线前做系统性风险检查。",
           "href": "https://github.com/NVIDIA/garak",
-          "meta": "11,299 stars · Python"
+          "meta": "11,881 stars · Python"
         },
         {
           "id": "github:scenario-labs/skills",
           "title": "scenario-labs/skills",
-          "summary": "让任意 AI agent 产出可用于生产的图像、视频、音频和 3D 内容：技能会挑选合适模型、在花费前先报价，并通过 Scenario MCP 保持角色与品牌一致性，还提供驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队。",
+          "summary": "Scenario 推出的技能集合，让任意 AI 智能体生成生产级图像、视频、音频和 3D 内容：自动挑选合适模型、花费前先报价，并通过 Scenario MCP 保持角色与品牌一致。它还提供驱动 Blender、Maya、ZBrush、Unreal 和 Unity 的专家团队，适合多模态内容生产流程。",
           "href": "https://github.com/scenario-labs/skills",
-          "meta": "5,420 stars · Python"
+          "meta": "5,674 stars · Python"
         },
         {
           "id": "github:affaan-m/ECC",
           "title": "affaan-m/ECC",
-          "summary": "agent harness 性能优化系统，涵盖技能、直觉、记忆、安全与研究优先的开发方式，面向 Claude Code、Codex、Opencode、Cursor 等工具。",
+          "summary": "ECC 是面向智能体框架的性能优化系统，涵盖技能、直觉、记忆、安全与研究优先的开发方式，支持 Claude Code、Codex、Opencode、Cursor 等。它关注的是如何让编码智能体在复杂任务中更高效、更可控。",
           "href": "https://github.com/affaan-m/ECC",
-          "meta": "326,045 stars · JavaScript"
+          "meta": "326,307 stars · JavaScript"
+        },
+        {
+          "id": "github:1jehuang/jcode",
+          "title": "1jehuang/jcode",
+          "summary": "jcode 是用 Rust 编写的高性能编码智能体框架，面向重度多智能体开发工作流。它强调性能与多代理协作，适合需要同时调度多个编码智能体完成复杂开发任务的场景。",
+          "href": "https://github.com/1jehuang/jcode",
+          "meta": "23,432 stars · Rust"
         }
       ]
     }
