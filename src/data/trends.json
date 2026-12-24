@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月23日 21:36",
+  "updatedAt": "2026年12月24日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,82 +9,82 @@
       "items": [
         {
           "id": "huggingface:2612.36899",
-          "title": "WorkX：隐私优先且高性价比的 AI 助手",
-          "summary": "WorkX 是一款桌面智能体，融合本地与云端推理，每轮根据推理复杂度和预期工具使用选择模型。它在共享执行历史上维护各模型专属工作上下文，支持不同 token 预算下的增量更新，并提供统一的工具调用与生成产物视图，让用户实时引导任务。",
+          "title": "WorkX：隐私优先、成本高效的桌面 AI 助手",
+          "summary": "WorkX 是一个融合本地与云端推理的桌面智能体，每轮根据推理复杂度和工具调用需求选择模型，并在共享执行历史上维护各模型专属上下文，支持增量更新。桌面端统一展示工具调用与生成产物，用户可实时干预任务，兼顾隐私与推理成本。",
           "href": "https://huggingface.co/papers/2612.36899",
-          "meta": "arXiv 2612.36899 · 90 upvotes",
+          "meta": "arXiv 2612.36899 · 94 upvotes",
           "date": "12月23日"
         },
         {
           "id": "huggingface:2612.35593",
-          "title": "MiniSkydive：探索面向实时电脑使用与交互的开源全双工智能体",
-          "summary": "MiniSkydive 是一个免训练的全双工智能体，面向实时电脑使用与交互。它解耦连续视听感知与动作执行，使用户说话时即可主动行动并即时响应打断；同时在共享上下文上统一快速执行与慢速推理，兼顾低延迟 GUI 控制与按需规划。",
+          "title": "MiniSkydive：面向实时电脑操作与交互的开源全双工智能体",
+          "summary": "MiniSkydive 是无需训练的全双工电脑操作智能体，将连续音视频感知与动作执行解耦，可在用户说话时主动操作并即时响应打断。它还在共享上下文中统一快速执行与慢速推理，兼顾低延迟界面控制与按需规划。",
           "href": "https://huggingface.co/papers/2612.35593",
-          "meta": "arXiv 2612.35593 · 79 upvotes",
-          "date": "12月23日"
-        },
-        {
-          "id": "huggingface:2612.35514",
-          "title": "SIMON：面向人形机器人的智能体式自改进运动合成",
-          "summary": "SIMON 利用编码智能体的推理、工具使用与持续学习能力，以可编辑代码生成 50 Hz 全身运动程序，并通过物理验证器执行、诊断失败和蒸馏技能。它从语言规范出发、无需运动先验或行走策略，在模拟场景中取得 98.4% 的单次解决率。",
-          "href": "https://huggingface.co/papers/2612.35514",
-          "meta": "arXiv 2612.35514 · 74 upvotes",
-          "date": "12月23日"
-        },
-        {
-          "id": "huggingface:2612.30173",
-          "title": "AstraBrain-Agent：面向并发人机交互与站立角色的实时智能体机器人",
-          "summary": "AstraBrain-Agent 面向开放空间中需持续与行人互动的站立角色机器人，如迎宾、引导等。它采用故障隔离的双速率运行时框架和五条显式不变量，在机器人思考期间环境仍持续变化、用户可打断或修改请求的情况下，保持跨多次交互的自主运行。",
-          "href": "https://huggingface.co/papers/2612.30173",
-          "meta": "arXiv 2612.30173 · 52 upvotes",
+          "meta": "arXiv 2612.35593 · 84 upvotes",
           "date": "12月23日"
         },
         {
           "id": "huggingface:2612.37744",
-          "title": "Nested-MoE：从一个预训练 MoE 学习跨内存预算的模型家族",
-          "summary": "Nested-MoE 是一个轻量两阶段框架，可将单个预训练 MoE 适配为跨内存预算的严格嵌套完整专家子模型家族。它通过重校准的专家排序移除完整专家以保持推理闭合，并用验证器保护的联合蒸馏训练子模型对，避免为不同预算重复训练检查点。",
+          "title": "Nested-MoE：从一个预训练 MoE 学习适配多种内存预算的模型家族",
+          "summary": "Nested-MoE 用两阶段轻量框架，把单个预训练 MoE 适配成严格嵌套的完整专家子模型家族，以应对不同内存预算。它通过重校准的专家排序保留推理闭环，并用验证器保护的联合蒸馏训练子模型对，避免为每个档位单独存储检查点。",
           "href": "https://huggingface.co/papers/2612.37744",
-          "meta": "arXiv 2612.37744 · 34 upvotes",
+          "meta": "arXiv 2612.37744 · 38 upvotes",
           "date": "12月23日"
         },
         {
           "id": "huggingface:2612.36998",
-          "title": "循环计算可改善 LLM 自我评估",
-          "summary": "该研究系统考察循环 LLM 的自我评估，比较增加循环深度与显式推理努力的效果。在六个知识密集与推理密集基准上发现，循环 LLM 仍过度自信，但更多循环计算能提升准确率并主要降低错误回答的置信度。",
+          "title": "循环计算可改善大语言模型的自我评估",
+          "summary": "研究系统考察循环大语言模型的自我评估，比较增加循环深度与显式推理努力的影响。在六个知识密集与推理密集基准上，循环模型仍普遍过度自信，但更多循环计算能提升准确率，并主要降低错误回答的置信度。",
           "href": "https://huggingface.co/papers/2612.36998",
-          "meta": "arXiv 2612.36998 · 33 upvotes",
+          "meta": "arXiv 2612.36998 · 36 upvotes",
           "date": "12月23日"
         },
         {
           "id": "huggingface:2612.35410",
-          "title": "BeyondDRC：以人类专家为参照压力测试模拟 IC 布局中的 LLM 智能体",
-          "summary": "BeyondDRC 是开放基准，包含 30 个 SkyWater SKY130A 模拟电路，并以 248 小时全定制人类专家参考布局为锚点。它用五项确定性一阶物理压力测试构建 Stress-Win% 指标，评估通过基础验证的布局在可靠性相关效应下是否仍会失效或严重退化。",
+          "title": "BeyondDRC：在模拟 IC 版图中用人类专家压力测试 LLM 智能体",
+          "summary": "BeyondDRC 是开放基准，包含 30 个 SkyWater SKY130A 模拟电路，并以 248 小时全定制人类专家版图为参照。它用五项确定性一阶物理压力测试和严格帕累托胜率评估已通过验证的版图，揭示“验证通过”仍可能在可靠性效应下失效或退化。",
           "href": "https://huggingface.co/papers/2612.35410",
-          "meta": "arXiv 2612.35410 · 32 upvotes",
+          "meta": "arXiv 2612.35410 · 35 upvotes",
+          "date": "12月23日"
+        },
+        {
+          "id": "huggingface:2612.37602",
+          "title": "AlienLab：通过视觉化实验发现反事实科学定律",
+          "summary": "AlienLab 是评估 AI 智能体能否通过自主实验发现新科学定律的基准，包含 116 个光线追踪 3D 实验室、共 348 个实例，覆盖物理、化学、生物和地球科学。每个实例用未知的“外星定律”替换真实定律，要求智能体操作仪器、观察图像，并用留出测试和自身实验共同支撑假设。",
+          "href": "https://huggingface.co/papers/2612.37602",
+          "meta": "arXiv 2612.37602 · 29 upvotes",
           "date": "12月23日"
         },
         {
           "id": "huggingface:2612.36271",
           "title": "RwR：无需重建损失的高分辨率特征重建",
-          "summary": "RwR 关注通用特征上采样中核的监督方式。作者发现由高分辨率与低分辨率特征亲和度直接构建的 oracle 核，即使不训练也优于近期学习式上采样器，并据此提出不依赖输出级重建损失的方案，以减少 RGB 外观或空间邻近等捷径。",
+          "summary": "通用特征上采样器依赖预测核聚合低分辨率特征，但现有方法只通过输出级重建间接监督核，容易走 RGB 外观或空间邻近的捷径。作者发现由高低分辨率特征亲和度直接构造的 oracle 核已优于近期学习式上采样器，并据此提出无需重建损失的 RwR。",
           "href": "https://huggingface.co/papers/2612.36271",
           "meta": "arXiv 2612.36271 · 25 upvotes",
           "date": "12月23日"
         },
         {
           "id": "huggingface:2612.31345",
-          "title": "AuroRUA：用反思微调将 VLM 训练为开源机器人使用智能体",
-          "summary": "AuroRUA 是一个开源机器人使用智能体，配有互补工具集和反思引导的自训练方法 ReF²T。该方法让智能体从自身错误恢复轨迹中学习，并从失败根源所在轮次恢复探索，同时利用反思指导探索方式，而非从任务开始无引导地自我探索。",
+          "title": "AuroRUA：用反思式微调把 VLM 训练成开源机器人操作智能体",
+          "summary": "AuroRUA 面向开源机器人操作智能体，设计了提供替代感知与执行方案的工具集，并提出反思式微调方法。该方法让智能体从自身错误恢复轨迹中学习，既从失败根源所在轮次继续探索，也利用反思指导探索方式，而非从任务开头盲目自探索。",
           "href": "https://huggingface.co/papers/2612.31345",
           "meta": "arXiv 2612.31345 · 22 upvotes",
           "date": "12月23日"
         },
         {
-          "id": "huggingface:2612.37602",
-          "title": "AlienLab：通过视觉化实验发现反事实科学定律",
-          "summary": "AlienLab 是评估 AI 智能体能否通过自主实验发现新科学定律的基准，包含 116 个光线追踪 3D 实验室、共 348 个实例。每个实例用智能体未知但评估者已知的异星定律替换一至三条真实定律，并要求智能体的假设能预测留出测试且由其自身实验支持，才算定律被落地。",
-          "href": "https://huggingface.co/papers/2612.37602",
-          "meta": "arXiv 2612.37602 · 21 upvotes",
+          "id": "huggingface:2612.37737",
+          "title": "VOVR：有效的纯视觉视频修复",
+          "summary": "现有生成式视频超分与修复多改造自文本到图像或文本到视频扩散模型，常面临时序一致性或细节合成问题，生成细节也难被输入忠实约束。VOVR 探索仅用视觉数据训练生成式视频修复模型，先训练双向视频自编码器捕捉时序上下文，再构建原生纯视觉修复方案。",
+          "href": "https://huggingface.co/papers/2612.37737",
+          "meta": "arXiv 2612.37737 · 19 upvotes",
+          "date": "12月23日"
+        },
+        {
+          "id": "huggingface:2612.36757",
+          "title": "基于视频生成先验的 3D 场景到场景转换",
+          "summary": "S2S3D 用图像编辑器修改稀疏锚点视图，再借助共享视频生成先验做多视角传播，把多视角传播转化为几何条件视频补全。去色高斯场景作为持续更新的空间记忆，累积跨片段生成的外观并渲染新视图，最终联合拟合几何与外观，形成可渲染场景。",
+          "href": "https://huggingface.co/papers/2612.36757",
+          "meta": "arXiv 2612.36757 · 19 upvotes",
           "date": "12月23日"
         }
       ]
@@ -98,15 +98,15 @@
         {
           "id": "producthunt:1378161",
           "title": "Lelu：为 Claude Code、Codex 和 AI Agent 提供护栏",
-          "summary": "Lelu 面向 Claude Code、Codex 等 AI 编程代理，提供运行时的安全护栏。它关注代理执行任务时的边界控制，适合希望降低自动化编码风险的开发者。",
+          "summary": "Lelu 面向 Claude Code、Codex 等 AI Agent 提供护栏机制，帮助约束智能体的行为边界。适合在让 Agent 自主执行任务时，降低越界操作带来的风险，值得关注其具体防护方式。",
           "href": "https://www.producthunt.com/products/lelu-ai",
           "meta": "Maker · Abenezer",
           "date": "12月23日"
         },
         {
           "id": "producthunt:1377893",
-          "title": "Osaurus：iPhone 与 iPad 上的 AI Agent 伴侣应用",
-          "summary": "Osaurus 是 Mac 或 PC 上 AI Agent 的移动端伴侣应用，支持在 iPhone 和 iPad 上使用。它把桌面端代理的能力延伸到移动设备，方便随时查看和交互。",
+          "title": "Osaurus：iPhone 与 iPad 上的本地 Agent 通话入口",
+          "summary": "Osaurus 让 iPhone 和 iPad 用户呼叫运行在本地的 Agent，并支持 Agent 主动回拨。产品形态围绕本地 Agent 的远程交互展开，适合希望在移动端随时与本地智能体保持联系的场景。",
           "href": "https://www.producthunt.com/products/osaurus",
           "meta": "Maker · Chris Messina",
           "date": "12月23日"
@@ -114,31 +114,31 @@
         {
           "id": "producthunt:1377833",
           "title": "Snugward：在 Mac 上查找泄露的 API 密钥并清理垃圾",
-          "summary": "Snugward 是一款 Mac 工具，用于扫描泄露的 API 密钥并清理无用文件。它把密钥安全检查和磁盘清理放在一起，适合需要排查凭证泄露的开发者。",
+          "summary": "Snugward 是一款 Mac 工具，用于发现本机泄露的 API 密钥，同时清理无用文件。它把密钥泄露排查和日常清理放在一起，适合开发者做本地安全自查与磁盘整理。",
           "href": "https://www.producthunt.com/products/snugward",
           "meta": "Maker · Rushabh Yeole",
           "date": "12月23日"
         },
         {
           "id": "producthunt:1377569",
-          "title": "Bob：AI Agent 可驱动的开源 3D 引擎",
-          "summary": "Bob 是一个开源 3D 引擎，设计目标是让 AI Agent 能够直接驱动。它把 3D 场景构建与代理操作结合起来，适合探索自动化内容生成和交互式 3D 工作流。",
+          "title": "Bob：可由 AI Agent 驱动的开源 3D 引擎",
+          "summary": "Bob 是一个开源 3D 引擎，设计上允许 AI Agent 直接驱动。它把智能体能力引入三维内容与场景构建，适合探索 Agent 参与 3D 创作和自动化流程的开发者。",
           "href": "https://www.producthunt.com/products/bob-6",
           "meta": "Maker · Nico Lumma",
           "date": "12月23日"
         },
         {
           "id": "producthunt:1377568",
-          "title": "Devin：iPhone 与 iPad 上的编码代理客户端",
-          "summary": "Devin 推出 iPhone 和 iPad 版本，支持在手机上启动、引导并合并编码代理的工作。它让开发者离开电脑时也能跟进代理任务，适合移动场景下的代码协作。",
-          "href": "https://www.producthunt.com/products/devin-bots",
+          "title": "Devin：在 iPhone 与 iPad 上管理编码 Agent",
+          "summary": "Devin 推出 iPhone 和 iPad 版本，用户可以在手机上启动、引导并合并编码 Agent 的工作。它把编码智能体的任务管理搬到移动端，适合需要随时跟进和推进开发任务的场景。",
+          "href": "https://www.producthunt.com/products/devin-by-cognition",
           "meta": "Maker · Nico Lumma",
           "date": "12月23日"
         },
         {
           "id": "producthunt:1377353",
           "title": "Things MCP：让 AI 助手整理 Things 待办事项",
-          "summary": "Things MCP 把 AI 助手接入 Things 待办应用，让助手可以整理和管理任务。它面向已经在使用 Things 的用户，尝试用自然语言简化待办事项的组织。",
+          "summary": "Things MCP 让 AI 助手能够直接整理 Things 中的待办事项。它把智能助手与任务管理工具连接起来，适合希望用自然语言维护待办清单的用户。",
           "href": "https://www.producthunt.com/products/things",
           "meta": "Maker · Chris Messina",
           "date": "12月23日"
@@ -146,23 +146,23 @@
         {
           "id": "producthunt:1377271",
           "title": "SpareScope：把闲置手机变成浏览器里的 PCB 显微镜",
-          "summary": "SpareScope 能把一部闲置手机变成 PCB 显微镜，并在浏览器中使用。它面向电子维修和硬件检查场景，用现有设备替代专用显微设备。",
+          "summary": "SpareScope 可以把一部闲置手机变成 PCB 显微镜，并在浏览器中使用。它面向电路板观察与检查场景，亮点在于复用旧手机作为成像设备，降低搭建显微镜的门槛。",
           "href": "https://www.producthunt.com/products/sparescope",
           "meta": "Maker · Jishnu Mahanta",
           "date": "12月23日"
         },
         {
           "id": "producthunt:1377233",
-          "title": "Ideogram 4.6 Layerize：把平面图拆成可编辑图层",
-          "summary": "Ideogram 4.6 Layerize 可将任意平面图像转换为可编辑图层，文字也包括在内。它适合需要二次编辑设计稿的场景，减少从成图重建分层素材的工作。",
+          "title": "Ideogram 4.6 Layerize：把平面图片拆成可编辑图层",
+          "summary": "Ideogram 4.6 Layerize 能将任意平面图片转换为可编辑图层，文字也包括在内。它面向需要二次编辑图像素材的场景，值得关注的是对文字图层的处理能力。",
           "href": "https://www.producthunt.com/products/ideogram",
           "meta": "Maker · Rohan Chaubey",
           "date": "12月23日"
         },
         {
           "id": "producthunt:1376837",
-          "title": "Speechless：只用 Mac 摄像头实现静默听写",
-          "summary": "Speechless 利用 Mac 摄像头实现静默听写，无需出声即可输入文字。它面向安静环境下的输入需求，值得关注的是仅依赖摄像头这一硬件条件。",
+          "title": "Speechless：Mac 上的静默听写",
+          "summary": "Speechless 是一款面向 Mac 的静默听写工具。它主打在不发出声音的情况下完成语音输入，适合安静环境或不便出声时使用，值得关注其听写体验。",
           "href": "https://www.producthunt.com/products/speechless-2",
           "meta": "Maker · Andy Tyler",
           "date": "12月22日"
@@ -170,7 +170,7 @@
         {
           "id": "producthunt:1376805",
           "title": "Cherrypick：把视觉参考转成 AI 可用的设计指令",
-          "summary": "Cherrypick 能把视觉参考转化为 AI 可直接使用的设计指令。它面向设计与 AI 协作场景，帮助把参考图里的风格和意图整理成可执行的提示。",
+          "summary": "Cherrypick 能把视觉参考转化为 AI 可直接使用的设计指令。它面向设计协作与生成式工作流，帮助把参考图背后的设计意图整理成可执行的描述。",
           "href": "https://www.producthunt.com/products/cherrypick-2",
           "meta": "Maker · Tolgahan Bora",
           "date": "12月22日"
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
-          "id": "github:NVIDIA/NOCA",
-          "title": "NVIDIA/NOCA",
-          "summary": "NVIDIA 开源的计算机使用智能体与命令行工具，可在隔离的目标机器上操作桌面、浏览器和终端。适合需要自动化多环境工作流的场景，值得关注其隔离执行方式。",
-          "href": "https://github.com/NVIDIA/NOCA",
-          "meta": "10,257 stars · Python"
+          "id": "github:mlflow/mlflow",
+          "title": "mlflow/mlflow",
+          "summary": "面向智能体、大模型和机器学习模型的开源 AI 工程平台。团队可用它调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理模型与数据访问权限，适合需要统一实验追踪与上线治理的场景。",
+          "href": "https://github.com/mlflow/mlflow",
+          "meta": "29,432 stars · Python"
         },
         {
-          "id": "github:google/GNM",
-          "title": "google/GNM",
-          "summary": "Google 推出的参数化人体模型与感知栈开放生态，首个组件是 GNM Head。项目面向人体建模与感知相关研究，值得关注其后续扩展方向。",
-          "href": "https://github.com/google/GNM",
-          "meta": "8,732 stars · Python"
+          "id": "github:pydantic/pydantic",
+          "title": "pydantic/pydantic",
+          "summary": "基于 Python 类型提示的数据校验库，把类型注解直接用于运行时校验与数据解析。它适合接口参数、配置文件和结构化数据的校验场景，是 Python 生态中常见的基础组件。",
+          "href": "https://github.com/pydantic/pydantic",
+          "meta": "30,125 stars · Python"
         },
         {
-          "id": "github:deepseek-ai/3FS",
-          "title": "deepseek-ai/3FS",
-          "summary": "DeepSeek 开源的高性能分布式文件系统，针对 AI 训练与推理负载的挑战设计。适合关注大规模模型训练存储瓶颈的团队，值得看其面向 AI 场景的架构取舍。",
-          "href": "https://github.com/deepseek-ai/3FS",
-          "meta": "12,406 stars · C++"
+          "id": "github:apache/kafka",
+          "title": "apache/kafka",
+          "summary": "Apache Kafka 是分布式事件流平台，用于高吞吐的消息传递与流式数据处理。它适合构建事件驱动架构、日志管道和实时数据链路，是流处理生态中的核心基础设施。",
+          "href": "https://github.com/apache/kafka",
+          "meta": "34,441 stars · Java"
         },
         {
-          "id": "github:google/skills",
-          "title": "google/skills",
-          "summary": "Google 为自家产品与技术提供的 Agent Skills 集合。项目聚焦智能体技能的组织与复用，适合正在构建基于 Google 技术栈的智能体应用的开发者参考。",
-          "href": "https://github.com/google/skills",
-          "meta": "26,986 stars · Python"
+          "id": "github:solidjs/solid",
+          "title": "solidjs/solid",
+          "summary": "用于构建用户界面的声明式 JavaScript 库，强调高效与灵活。它提供细粒度响应式更新思路，适合关注运行时性能和组件化开发的前端项目。",
+          "href": "https://github.com/solidjs/solid",
+          "meta": "37,181 stars · TypeScript"
         },
         {
-          "id": "github:sickn33/agentic-awesome-skills",
-          "title": "sickn33/agentic-awesome-skills",
-          "summary": "汇集 3913 个以上可复用 AI 智能体技能，覆盖 Claude Code、Codex、Cursor 和 Gemini CLI。AAS Core 提供本地目录发现、智能体自主选择与计划预览，并支持 CLI、MCP 和插件形态。",
-          "href": "https://github.com/sickn33/agentic-awesome-skills",
-          "meta": "54,550 stars · Python"
+          "id": "github:sveltejs/svelte",
+          "title": "sveltejs/svelte",
+          "summary": "面向 Web 开发的框架，主打让前端开发更简单直接。它把组件逻辑与界面写法结合，适合希望减少样板代码、快速构建交互页面的项目。",
+          "href": "https://github.com/sveltejs/svelte",
+          "meta": "90,223 stars · JavaScript"
         },
         {
-          "id": "github:HKUDS/Vibe-Trading",
-          "title": "HKUDS/Vibe-Trading",
-          "summary": "HKUDS 推出的个人交易智能体项目，定位为用户的个人交易助手。适合关注智能体在金融交易场景落地的读者，可留意其交互方式与能力边界。",
-          "href": "https://github.com/HKUDS/Vibe-Trading",
-          "meta": "42,859 stars · Python"
+          "id": "github:golang/go",
+          "title": "golang/go",
+          "summary": "Go 编程语言的主仓库，涵盖语言实现与标准工具链。它以简洁语法和并发支持著称，适合服务端、网络工具和基础设施类软件开发。",
+          "href": "https://github.com/golang/go",
+          "meta": "138,390 stars · Go"
         },
         {
-          "id": "github:NVIDIA/garak",
-          "title": "NVIDIA/garak",
-          "summary": "NVIDIA 开源的 LLM 漏洞扫描器，用于检测大语言模型的安全弱点。适合在模型上线前做安全评估的团队，值得关注其扫描覆盖面与集成方式。",
-          "href": "https://github.com/NVIDIA/garak",
-          "meta": "12,763 stars · Python"
+          "id": "github:dmlc/xgboost",
+          "title": "dmlc/xgboost",
+          "summary": "可扩展、可移植的分布式梯度提升库，支持 GBDT、GBRT 和 GBM。提供 Python、R、Java、Scala、C 等多语言接口，可在单机以及 Hadoop、Spark、Dask、Flink 等环境运行，适合结构化数据的建模与预测。",
+          "href": "https://github.com/dmlc/xgboost",
+          "meta": "29,156 stars · C++"
         },
         {
-          "id": "github:google-research/harness2",
-          "title": "google-research/harness2",
-          "summary": "Google Research 的 harness2 项目，当前在 GitHub 日榜受到关注。输入材料未提供更多功能说明，可将其作为研究类仓库持续观察。",
-          "href": "https://github.com/google-research/harness2",
-          "meta": "32,819 stars · Python"
+          "id": "github:vllm-project/vllm",
+          "title": "vllm-project/vllm",
+          "summary": "面向大语言模型的高吞吐、内存高效推理与服务引擎。它聚焦模型部署时的吞吐和显存利用，适合需要自建 LLM 推理服务的工程场景。",
+          "href": "https://github.com/vllm-project/vllm",
+          "meta": "99,412 stars · Python"
         },
         {
-          "id": "github:alibaba/open-code-review",
-          "title": "alibaba/open-code-review",
-          "summary": "阿里巴巴开源的代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，支持精确到行的评论。内置多语言规则集，覆盖空指针、线程安全、XSS 和 SQL 注入等问题，并兼容 OpenAI 与 Anthropic 接口。",
-          "href": "https://github.com/alibaba/open-code-review",
-          "meta": "60,221 stars · Go"
+          "id": "github:n8n-io/n8n",
+          "title": "n8n-io/n8n",
+          "summary": "具备原生 AI 能力的 fair-code 工作流自动化平台，把可视化搭建与自定义代码结合起来。支持自托管或云端使用，并提供 400 多个集成，适合串联多系统流程与自动化任务。",
+          "href": "https://github.com/n8n-io/n8n",
+          "meta": "215,126 stars · TypeScript"
         },
         {
-          "id": "github:openhackai/OpenHack",
-          "title": "openhackai/OpenHack",
-          "summary": "OpenHack 是开源的渗透测试框架，项目自称开源渗透测试 harness 中的领先者。适合安全研究与自动化测试场景，值得关注其框架组织方式与可扩展性。",
-          "href": "https://github.com/openhackai/OpenHack",
-          "meta": "5,453 stars · TypeScript"
+          "id": "github:electron/electron",
+          "title": "electron/electron",
+          "summary": "用 JavaScript、HTML 和 CSS 构建跨平台桌面应用的框架。它让 Web 技术栈直接用于桌面端开发，适合需要复用前端能力并覆盖多操作系统的应用。",
+          "href": "https://github.com/electron/electron",
+          "meta": "124,505 stars · C++"
         }
       ]
     }
