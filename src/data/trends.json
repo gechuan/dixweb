@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月24日 21:36",
+  "updatedAt": "2026年12月25日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,83 +8,83 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
+          "id": "huggingface:2612.39766",
+          "title": "WebsiteBench：AI 智能体能否通过浏览器探索重建网站？",
+          "summary": "WebsiteBench 收录 70 个由专家构建并审核的全栈网站，要求智能体在 16 小时内仅通过浏览器探索参考站点，并离线复刻其外观与行为，且无法获取源码。评测使用 46,916 个隐藏测试，覆盖页面响应、视觉保真、多步交互和重启后的状态持久化。八个前沿模型的总体通过率为 7.3% 至 26.1%，最佳模型在单页响应测试中通过 71.2%，但交互工作流…",
+          "href": "https://huggingface.co/papers/2612.39766",
+          "meta": "arXiv 2612.39766 · 196 upvotes",
+          "date": "12月24日"
+        },
+        {
           "id": "huggingface:2612.37536",
-          "title": "学习记住什么：面向长期 AI 智能体的专用记忆写入模型",
-          "summary": "长期记忆系统依赖记忆写入器从交互历史中提取并组织关键信息，但仅靠提示词引导的通用大模型难以兼顾信息完整性、结构一致性与输出成本。MemoraX W1 基于 Qwen3.5-9B 构建，采用统一五字段协议生成结构化、可追溯记忆，并配套端到端评测框架与私有基准，通过两阶段训练提升写入质量。",
+          "title": "学习该记住什么：面向长期 AI 智能体的专用记忆写入模型",
+          "summary": "长期记忆系统依赖记忆写入器从交互历史中提取并组织重要信息，但仅靠提示词驱动的通用大模型难以同时兼顾信息完整性、结构一致性和输出成本。MemoraX W1 基于 Qwen3.5-9B 构建，采用统一的五字段协议生成结构化、可追溯的记忆，并配套端到端评测框架和私有基准。训练流程先用内容驱动的多路数据管线做监督微调，再分两阶段强化学习，奖励同时考虑下游回答质量与…",
           "href": "https://huggingface.co/papers/2612.37536",
-          "meta": "arXiv 2612.37536 · 131 upvotes",
+          "meta": "arXiv 2612.37536 · 182 upvotes",
           "date": "12月24日"
         },
         {
           "id": "huggingface:2612.37079",
-          "title": "并行化流模型实现单次前向动作生成",
-          "summary": "基于流的机器人策略动作质量高，但迭代去噪拖慢闭环响应；已有加速方法往往牺牲通用性或质量。OneFlow 改为在单次前向中并行去噪多个时间步，把顺序去噪过程分摊到重规划步骤，维护不同噪声水平的滚动动作块流水线，适用于任意预训练流式机器人策略。",
+          "title": "并行化流模型，实现单次前向的动作生成",
+          "summary": "基于流的机器人策略能生成高质量动作，但迭代去噪拖慢了闭环响应；现有加速方法多通过减少计算来提速，往往牺牲通用性或质量。OneFlow 改为在单次前向中并行去噪多个时间步，并把顺序去噪过程分摊到多次重规划步骤上，从而并行计算连续动作块。该框架维护处于不同噪声水平的滚动动作块流水线，适用于任意预训练的流式机器人策略，目标是兼顾生成质量与响应速度。",
           "href": "https://huggingface.co/papers/2612.37079",
-          "meta": "arXiv 2612.37079 · 82 upvotes",
-          "date": "12月24日"
-        },
-        {
-          "id": "huggingface:2612.39766",
-          "title": "WebsiteBench：AI 智能体能否通过浏览器探索重建网站？",
-          "summary": "WebsiteBench 包含 70 个由专家构建并审核的全栈网站，智能体需在 16 小时内仅通过浏览器探索参考网站，并构建外观与行为一致的离线复刻，且无法获取源码。评测使用 46,916 个隐藏测试覆盖页面响应、视觉保真、多步交互与重启后状态保持；八个前沿模型整体通过率为 7.3% 至 26.1%，交互流程仍是明显短板。",
-          "href": "https://huggingface.co/papers/2612.39766",
-          "meta": "arXiv 2612.39766 · 78 upvotes",
+          "meta": "arXiv 2612.37079 · 92 upvotes",
           "date": "12月24日"
         },
         {
           "id": "huggingface:2612.32044",
-          "title": "集中梯度加剧遗忘：面向持续多模态学习的主导方向投影",
-          "summary": "多模态大模型在顺序任务训练中易发生灾难性遗忘。研究分析 LoRA 参数的 Fisher 信息后发现，遗忘不仅源于任务共享高敏感参数，更源于更新集中到少数共享参数上，造成不成比例的干扰。DiGPro 维护近期梯度方向缓冲区并提取主导子空间，用于约束更新以缓解遗忘。",
+          "title": "梯度集中会放大遗忘：面向持续多模态学习的主导方向投影",
+          "summary": "多模态大模型在顺序任务上训练时容易出现灾难性遗忘，本文研究基于 LoRA 的多模态持续指令微调。通过分析 LoRA 参数的对角 Fisher 信息，作者发现遗忘不仅源于任务共享高敏感参数，更源于更新集中在这些共享参数上，导致对先前任务依赖参数的干扰被放大。据此提出 DiGPro，维护近期梯度方向的短缓冲区并提取主导子空间，用于约束后续更新，以缓解持续学习中…",
           "href": "https://huggingface.co/papers/2612.32044",
-          "meta": "arXiv 2612.32044 · 60 upvotes",
+          "meta": "arXiv 2612.32044 · 62 upvotes",
           "date": "12月24日"
         },
         {
           "id": "huggingface:2612.39625",
-          "title": "Agent-Venus：提升高效智能体的能力与安全边界",
-          "summary": "Agent-Venus 是一组内在安全的混合专家智能体，包含 125BA6B 与 35BA3B 两个规模，覆盖多种智能体领域及执行与内容安全。能力构建采用三引擎递归自我改进循环，让可验证环境、执行框架与过程审计监督共同演化；安全方面在同一可执行环境中对意图、证据与权限做反事实控制，训练智能体执行风险与权限约束。",
+          "title": "Agent-Venus：在高效智能体中推进能力与安全边界",
+          "summary": "面向真实环境中的长程任务，紧凑规模智能体很难同时提升能力与安全性：能力更强不代表执行更安全，而安全对齐又常带来过度拒绝和能力回退。Agent-Venus 是一组内在安全的混合专家智能体，覆盖多种智能体领域及执行与内容安全。能力构建采用三引擎递归自我改进循环，让可验证环境、执行框架和过程审计监督共同演化；安全训练则在统一分类体系下对意图、证据和权限做反事实控…",
           "href": "https://huggingface.co/papers/2612.39625",
-          "meta": "arXiv 2612.39625 · 51 upvotes",
+          "meta": "arXiv 2612.39625 · 54 upvotes",
           "date": "12月24日"
         },
         {
           "id": "huggingface:2612.34004",
-          "title": "EmbodiGrade：从实验室技能到真实世界工作的具身泛化基准",
-          "summary": "EmbodiGrade 将具身泛化拆解为 10 个受控维度，并设置少样本、零样本与上下文学习三条评测轨道。基准包含 568 个实验室任务和 50 个真实世界工作任务，其中 95 个任务提供示范，覆盖 45 种动作与 416 个物体，旨在检验模型从实验室技能向真实工作场景迁移的能力。",
+          "title": "EmbodiGrade：从实验室技能到真实工作场景的具身泛化基准",
+          "summary": "现有具身泛化基准依赖大量任务特定微调，可能掩盖甚至损害泛化能力。EmbodiGrade 将具身泛化拆解为 10 个受控维度，并设置少样本、零样本和上下文学习三条评测轨道。基准包含 568 个实验室任务和 50 个真实工作场景任务，其中 95 个任务提供示范，覆盖 45 种动作和 416 个物体，任务源自真实人类活动，用于检验智能体从实验室迁移到真实工作的能…",
           "href": "https://huggingface.co/papers/2612.34004",
-          "meta": "arXiv 2612.34004 · 32 upvotes",
+          "meta": "arXiv 2612.34004 · 36 upvotes",
           "date": "12月24日"
         },
         {
           "id": "huggingface:2612.37032",
           "title": "Touch-AoE：第一视角手部操作的触觉与几何联合建模",
-          "summary": "Touch-AoE 利用实测几何与触觉统一监督手部接近、接触开始及接触中的触觉变化。它定义 Ego Hand Interface 表示手部姿态、表面交互场、接触与相对触觉响应，并提出 FeelFormer 从连续四帧 RGB 与相机内参联合预测双手相关场。模型使用手部姿态、物体运动捕捉与触觉手套数据训练，在 14 个数据集上评估。",
+          "summary": "人类第一视角视频包含大规模灵巧操作数据，机器人从中学习时需要手物接近、接触发生以及接触期间触觉变化等监督信号。Touch-AoE 用实测几何与触觉统一这些监督，定义 Ego Hand Interface 表示手部姿态、表面交互场、接触和相对触觉响应，并共享同一手部网格。FeelFormer 从连续四帧 RGB 和相机内参联合预测双手的这些场，训练数据同步包…",
           "href": "https://huggingface.co/papers/2612.37032",
-          "meta": "arXiv 2612.37032 · 31 upvotes",
+          "meta": "arXiv 2612.37032 · 32 upvotes",
+          "date": "12月24日"
+        },
+        {
+          "id": "huggingface:2612.34691",
+          "title": "LiveGeneBench：评估自主 AI 智能体开展前瞻性人类遗传发现与机制转化",
+          "summary": "将人类遗传关联转化为因果疾病基因、功能变异和机制解释，是基因组医学与药物靶点发现的核心。LiveGeneBench 是可持续扩展的基准和标准化研究环境，把 2022 至 2026 年新发表的湿实验与临床发现转化为前瞻性智能体任务。智能体在锁定为 2022 年之前的多组学沙箱中工作，可使用盲化 GWAS 摘要统计、生物信息学工具链和受日期门控的网页搜索，重点…",
+          "href": "https://huggingface.co/papers/2612.34691",
+          "meta": "arXiv 2612.34691 · 31 upvotes",
           "date": "12月24日"
         },
         {
           "id": "huggingface:2612.38306",
           "title": "WorldRUA：内置世界模型的零样本机器人使用智能体",
-          "summary": "WorldRUA 让现成语言模型智能体通过软件操作机器人，无需机器人数据或训练。针对机器人环境缺少仓库记忆、测试验证与撤销机制的问题，它主张智能体在行动中自建世界模型，先在模型中演练程序，只执行被判定为安全的步骤。模型按“计划充分性”决定建模范围，形成全局粗略、接触处精细的注视式模型。",
+          "summary": "机器人使用智能体让现成语言模型智能体通过软件操作机器人，无需机器人数据或训练，但机器人环境没有代码仓库式的记忆，也没有测试和撤销机制，试错成本高且每个任务都要重新学习。WorldRUA 主张智能体在行动中自行生长世界模型，每个程序先在该模型中预演，只把预演确认安全的步骤放到机器人上执行。模型按“计划充分性”只建模决定下一步所需的部分，形成全局粗略、接触处精…",
           "href": "https://huggingface.co/papers/2612.38306",
           "meta": "arXiv 2612.38306 · 30 upvotes",
           "date": "12月24日"
         },
         {
-          "id": "huggingface:2612.34691",
-          "title": "LiveGeneBench：评估自主 AI 智能体的人类遗传学前瞻发现与机制转化",
-          "summary": "LiveGeneBench 是可持续扩展的基准与标准化研究环境，把 2022 至 2026 年新发表的湿实验和临床发现转化为前瞻性智能体任务。任务在锁定 2022 年前的多组学沙箱中完成，配套盲化 GWAS 汇总统计、生物信息工具链与受日期限制的网页搜索，通过变异排序和轨迹级机制验证考察工具支撑的推理而非文本记忆。",
-          "href": "https://huggingface.co/papers/2612.34691",
-          "meta": "arXiv 2612.34691 · 29 upvotes",
-          "date": "12月24日"
-        },
-        {
           "id": "huggingface:2612.36232",
           "title": "Confucius4-T3PO：基于帕累托策略优化的同声传译",
-          "summary": "同声传译需在每一步不可撤销的读写决策中平衡翻译质量与延迟。Confucius4-T3PO 采用两阶段流水线：先以句子级迭代束搜索分割构建与目标模型对齐的流式监督数据，再用前沿感知轨迹 GRPO 在采样轨迹中加入共享前缀的提前或延后承诺方案，以优化相互冲突的目标。",
+          "summary": "同声机器翻译需要在每一步做出不可撤销的读写决策，以平衡翻译质量与延迟。Confucius4-T3PO 是文本到文本的同声翻译模型，采用两阶段训练：先用句子级迭代束搜索分割，以目标模型自身作为翻译器构造分段对齐数据，为流式冷启动提供模型对齐监督；再用前沿感知轨迹 GRPO，在采样轨迹中加入共享前缀的替代方案，探索更早或更晚的承诺时机，以优化相互冲突的目标。",
           "href": "https://huggingface.co/papers/2612.36232",
-          "meta": "arXiv 2612.36232 · 23 upvotes",
+          "meta": "arXiv 2612.36232 · 26 upvotes",
           "date": "12月24日"
         }
       ]
@@ -97,8 +97,8 @@
       "items": [
         {
           "id": "producthunt:1379889",
-          "title": "Skylight：跨平台开源灵动岛",
-          "summary": "Skylight 是一款面向 Windows、Mac 和 Linux 的开源灵动岛工具，把类似手机灵动岛的交互形态带到桌面系统。它值得关注的地方在于跨平台覆盖和开源属性，适合想统一桌面通知与快捷交互体验的用户。",
+          "title": "Skylight：跨平台开源动态岛",
+          "summary": "Skylight 是一款面向 Windows、Mac 和 Linux 的开源动态岛工具，把类似手机灵动岛的交互带到桌面系统。它强调跨平台可用，适合想在桌面端获得统一快捷信息与操作入口的用户关注。",
           "href": "https://www.producthunt.com/products/skylight-5",
           "meta": "Maker · Prom Sereyreaksa",
           "date": "12月24日"
@@ -106,7 +106,7 @@
         {
           "id": "producthunt:1379819",
           "title": "PlainReq：Git 原生的本地 API 客户端",
-          "summary": "PlainReq 是一款本地运行、Git 原生的 .http API 客户端，支持 VS Code 与 Cursor。它把接口请求文件纳入版本管理，适合希望用代码仓库协作维护 API 调试内容的开发者。",
+          "summary": "PlainReq 是面向 VS Code 与 Cursor 的本地 API 客户端，采用 Git 原生的 .http 文件来管理请求。它把接口调试放进编辑器工作流，适合希望请求配置随代码一起版本管理的开发者。",
           "href": "https://www.producthunt.com/products/plainreq",
           "meta": "Maker · Suhwan Kim",
           "date": "12月24日"
@@ -114,7 +114,7 @@
         {
           "id": "producthunt:1379516",
           "title": "Fastdive：能看屏幕并代你操作的 Mac 助手",
-          "summary": "Fastdive 让用户直接与 Mac 对话，它能识别屏幕内容并代为完成操作。产品形态偏向语音或对话驱动的桌面自动化，值得关注的是它把屏幕理解与实际执行结合起来。",
+          "summary": "Fastdive 主打通过对话操作 Mac：它能查看你的屏幕，并据此执行任务。产品形态偏向语音或对话式桌面助手，值得关注的是屏幕理解与自动操作结合后的实际可用性。",
           "href": "https://www.producthunt.com/products/fastdive",
           "meta": "Maker · Anish Kr Singh",
           "date": "12月24日"
@@ -122,23 +122,23 @@
         {
           "id": "producthunt:1379497",
           "title": "Clips Collect：与吉他视频同步的和弦图",
-          "summary": "Clips Collect 提供可与吉他视频同步的和弦图，帮助用户在观看演奏视频时对照和弦变化。它面向吉他学习与练习场景，核心看点是把视频内容与和弦信息联动呈现。",
+          "summary": "Clips Collect 提供与吉他视频同步的和弦图，把演奏画面和和弦信息对应起来。它面向吉他学习与练习场景，适合需要边看视频边跟和弦的演奏者。",
           "href": "https://www.producthunt.com/products/clips-collect",
           "meta": "Maker · Cenk Gören",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379389",
-          "title": "n8n Werk：统一运行编码代理与机器人的开源工作区",
-          "summary": "n8n Werk 是一个开源工作区，可在同一环境中运行编码代理和机器人。它适合需要把自动化流程与编码代理集中管理的团队，值得关注的是开源形态和统一工作区的组织方式。",
+          "title": "n8n Werk：统一运行编码代理与机器人",
+          "summary": "n8n Werk 是一个开源工作空间，用于在同一环境中运行编码代理和机器人。它把代理与自动化机器人集中管理，适合想统一编排多种自动化任务的团队或个人。",
           "href": "https://www.producthunt.com/products/n8n-io",
           "meta": "Maker · Nico Lumma",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379387",
-          "title": "Railway Express：为每个编码代理复制云栈",
-          "summary": "Railway Express 为每个编码代理提供一份独立的云栈副本。它针对多代理并行开发时的环境隔离问题，适合希望让代理在各自环境中安全试验和部署的团队。",
+          "title": "Railway Express：为每个编码代理提供云栈副本",
+          "summary": "Railway Express 的核心是为每个编码代理提供一份独立的云栈副本。这样多个代理可以各自在隔离环境中工作，适合需要并行开发、测试和部署的代理式工作流。",
           "href": "https://www.producthunt.com/products/railway-2",
           "meta": "Maker · Nico Lumma",
           "date": "12月24日"
@@ -146,15 +146,15 @@
         {
           "id": "producthunt:1379382",
           "title": "Stream My Drone：手机直连 DJI 无人机直播",
-          "summary": "Stream My Drone 支持从手机直接直播 DJI 无人机画面，无需借助电脑。它简化了无人机直播的设备链路，适合希望轻量开播、减少携带设备的场景。",
+          "summary": "Stream My Drone 支持直接从手机直播 DJI 无人机画面，无需借助电脑。它简化了无人机直播的设备链路，适合希望轻装外出、快速开播的使用场景。",
           "href": "https://www.producthunt.com/products/dji-live-bridge",
           "meta": "Maker · Taner Özel",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379380",
-          "title": "The Weather Channel 航班延误原因查询",
-          "summary": "The Weather Channel 推出的航班功能不只告知延误，还解释延误原因。它面向出行旅客，核心价值是把航班状态与天气等因素关联起来，帮助用户理解延误背后的原因。",
+          "title": "The Weather Channel 航班：解释延误原因",
+          "summary": "The Weather Channel 的航班功能不只告诉你航班是否延误，还会解释延误原因。它把天气与航班状态信息结合，适合想提前判断行程影响、理解延误背景的旅客。",
           "href": "https://www.producthunt.com/products/flights-by-the-weather-channel",
           "meta": "Maker · Nicholas Brazil",
           "date": "12月24日"
@@ -162,15 +162,15 @@
         {
           "id": "producthunt:1379336",
           "title": "Roblox Build：在手机上描述并生成游戏",
-          "summary": "Roblox Build 让用户在手机上用自然语言描述游戏，由 Roblox 直接构建。它把游戏创作入口搬到移动端，值得关注的是描述式生成对低门槛创作流程的简化。",
+          "summary": "Roblox Build 让用户直接在手机上描述想要的游戏，由 Roblox 完成构建。它把游戏创作入口压缩到自然语言描述，值得关注的是移动端低门槛生成游戏的实际体验。",
           "href": "https://www.producthunt.com/products/roblox",
           "meta": "Maker · Chris Messina",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379328",
-          "title": "21st：让编码代理学习你的设计品味",
-          "summary": "21st 旨在让编码代理理解并遵循用户的设计品味。它面向需要代理产出符合个人或团队审美结果的开发场景，核心看点是把设计偏好传递给编码代理。",
+          "title": "21st：让编码代理学会你的设计品味",
+          "summary": "21st 的目标是让编码代理理解并遵循你的设计品味。它面向需要代理参与界面开发的场景，值得看的是如何把设计偏好传递给代理并影响生成结果。",
           "href": "https://www.producthunt.com/products/21st-dev-the-npm-for-design-engineers",
           "meta": "Maker · Serafim",
           "date": "12月24日"
@@ -186,72 +186,72 @@
         {
           "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
           "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "summary": "一个为 AI 提供设计智能的技能项目，目标是帮助跨多个平台构建专业的 UI/UX。适合希望让 AI 参与界面设计与体验优化的开发者，值得关注其如何把设计能力封装成可复用的技能。",
+          "summary": "一个面向 AI 的 UI/UX 设计技能，旨在为多平台界面开发提供设计智能。适合希望让 AI 辅助产出更专业界面方案与交互设计的开发者。",
           "href": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "meta": "169,275 stars · Python"
+          "meta": "170,013 stars · Python"
         },
         {
           "id": "github:google-gemini/demolab",
           "title": "google-gemini/demolab",
-          "summary": "该项目汇集了用于构建和复现 Gemini 模型演示的技能、提示词与脚本。适合想了解 Gemini 演示如何搭建、并尝试复现相关效果的开发者，值得关注其提示词与脚本的组织方式。",
+          "summary": "汇集用于构建和复现 Gemini 模型演示的技能、提示词与脚本。适合想研究 Gemini 演示如何搭建、或基于现有材料复现实验的开发者。",
           "href": "https://github.com/google-gemini/demolab",
-          "meta": "9,008 stars · JavaScript"
+          "meta": "9,381 stars · JavaScript"
         },
         {
           "id": "github:google/skills",
           "title": "google/skills",
-          "summary": "面向 Google 产品与技术的 Agent Skills 集合。适合希望让智能体调用 Google 相关能力的开发者，值得关注这些技能如何被组织并接入代理工作流。",
+          "summary": "面向 Google 产品与技术的 Agent Skills 集合。为智能体接入 Google 生态提供可复用的技能素材，适合关注 Agent 工具链与 Google 技术集成的开发者。",
           "href": "https://github.com/google/skills",
-          "meta": "27,247 stars · Python"
+          "meta": "27,442 stars · Python"
         },
         {
           "id": "github:NVIDIA/NOCA",
           "title": "NVIDIA/NOCA",
-          "summary": "NVIDIA 开源计算机代理 NOCA，提供计算机使用代理与命令行工具，可在隔离的目标机器上处理桌面、浏览器和终端工作流。适合关注桌面自动化与代理执行环境的开发者，值得看其隔离目标机上的多场景操作方式。",
+          "summary": "NVIDIA 开源计算机操作智能体 NOCA，提供 CLI，可在隔离的目标机器上执行桌面、浏览器和终端工作流。适合研究或搭建跨环境自动化操作智能体的场景。",
           "href": "https://github.com/NVIDIA/NOCA",
-          "meta": "11,789 stars · Python"
+          "meta": "12,296 stars · Python"
         },
         {
           "id": "github:earendil-works/pi",
           "title": "earendil-works/pi",
-          "summary": "一个 AI 代理工具包，整合统一 LLM API、代理循环、TUI 和编码代理命令行。适合想自建或研究编码代理的开发者，值得关注其把模型调用、循环控制与终端交互放在同一套工具中的设计。",
+          "summary": "一套 AI 智能体工具包，包含统一 LLM API、智能体循环、TUI 以及编码智能体 CLI。适合希望自建或定制编码智能体与终端交互体验的开发者。",
           "href": "https://github.com/earendil-works/pi",
-          "meta": "129,205 stars · TypeScript"
+          "meta": "129,392 stars · TypeScript"
         },
         {
           "id": "github:stablyai/orca",
           "title": "stablyai/orca",
-          "summary": "Orca 支持用自有订阅运行一组机器人，例如 Claude Code、Grok、Agy、Codex，并提供桌面端、移动端和远程运行时。适合需要批量管理多个代理的场景，值得关注其跨端与远程运行的组织方式。",
+          "summary": "Orca 支持用自有订阅运行一组机器人，例如 Claude Code、Grok、Agy、Codex，并提供桌面端、移动端和远程运行时。适合需要统一管理多个智能体实例的使用场景。",
           "href": "https://github.com/stablyai/orca",
-          "meta": "209,887 stars · TypeScript"
+          "meta": "210,759 stars · TypeScript"
         },
         {
           "id": "github:kalil0321/reverse-api-engineer",
           "title": "kalil0321/reverse-api-engineer",
-          "summary": "该项目可把任意网站逆向为带类型的 API 客户端，并可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。适合需要从网页提取接口并生成类型化客户端的开发者，值得关注其与多种编码工具的集成。",
+          "summary": "将任意网站逆向为带类型的 API 客户端，可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。适合需要从网页接口快速生成类型化调用代码的开发者。",
           "href": "https://github.com/kalil0321/reverse-api-engineer",
-          "meta": "9,380 stars · Python"
+          "meta": "9,987 stars · Python"
         },
         {
           "id": "github:f/prompts.chat",
           "title": "f/prompts.chat",
-          "summary": "前身为 Awesome ChatGPT Prompts 的开源提示词社区，支持分享、发现和收藏提示词，也可自托管以保障组织隐私。适合想沉淀团队提示词资产的用户，值得关注其社区发现与私有部署两种使用方式。",
+          "summary": "前身为 Awesome ChatGPT Prompts 的开源提示词社区，支持分享、发现和收藏提示词。可自托管，便于组织在完全私密的环境中使用。",
           "href": "https://github.com/f/prompts.chat",
-          "meta": "180,806 stars · MDX"
+          "meta": "181,109 stars · MDX"
         },
         {
           "id": "github:hacksider/Deep-Live-Cam",
           "title": "hacksider/Deep-Live-Cam",
-          "summary": "该项目支持实时换脸，并能仅凭单张图片一键生成视频深度伪造内容。适合关注实时人脸替换与视频生成效果的开发者，值得看其单图输入下的实时处理与一键视频生成能力。",
+          "summary": "仅需一张图片即可实现实时换脸和一键视频深度伪造。适合研究实时人脸替换与视频生成效果，但涉及深度伪造，使用时需注意合规与伦理边界。",
           "href": "https://github.com/hacksider/Deep-Live-Cam",
-          "meta": "101,626 stars · Python"
+          "meta": "101,893 stars · Python"
         },
         {
           "id": "github:alibaba/open-code-review",
           "title": "alibaba/open-code-review",
-          "summary": "阿里巴巴开源代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，支持精确到行的评论，并内置多语言规则集，覆盖 NPE、线程安全、XSS 和 SQL 注入等问题。兼容 OpenAI 与 Anthropic，适合关注大规模代码审查自动化的团队。",
+          "summary": "阿里巴巴大规模验证过的代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，支持精确到行的评论和多语言规则集，覆盖 NPE、线程安全、XSS、SQL 注入等问题，并兼容 OpenAI 与 Anthropic。",
           "href": "https://github.com/alibaba/open-code-review",
-          "meta": "60,656 stars · Go"
+          "meta": "60,841 stars · Go"
         }
       ]
     }
