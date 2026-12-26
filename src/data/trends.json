@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月25日 21:36",
+  "updatedAt": "2026年12月26日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,83 +8,83 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.32186",
-          "title": "ReSink：为何保留循环状态会破坏混合 LLM 的注意力汇",
-          "summary": "混合语言模型用固定大小的线性循环配合 softmax 注意力，以限制长上下文下的 KV 缓存。论文发现，在驱逐历史 KV 条目时保留有效循环状态，会让模型陷入严重重复循环，而纯注意力模型保持稳定。作者在九类混合模型上定位到零初始线性状态与边界注意力汇的关联，并提出无需训练的 ReSink 规则。",
-          "href": "https://huggingface.co/papers/2612.32186",
-          "meta": "arXiv 2612.32186 · 69 upvotes",
-          "date": "12月25日"
-        },
-        {
-          "id": "huggingface:2612.31967",
-          "title": "组织级 AGI：从自主智能体到自演化组织",
-          "summary": "人类文明的重大突破来自角色清晰、共享记忆和运行规则能超越个体的持久组织，而当前 AI 研究仍把能力集中在单一基础模型或临时编排的智能体流水线上。静态流水线在长周期任务中会丢失上下文、因共享文件或数据库的失控修改引发连锁错误，替换智能体也会抹去未写下的协作习惯。论文据此提出“组织级 AGI”，把通用智能的目标从单个模型转向持久、自演化的智能体组织。",
-          "href": "https://huggingface.co/papers/2612.31967",
-          "meta": "arXiv 2612.31967 · 67 upvotes",
-          "date": "12月25日"
-        },
-        {
-          "id": "huggingface:2612.39353",
-          "title": "Multivac-RSI：用统一循环与统一门控实现通用递归自我改进",
-          "summary": "Multivac-RSI 是一个面向通用递归自我改进的平台，目标是让任意对象朝多样目标演化。它用统一循环支持进化算法的灵活组合与动态改写，并允许智能体递归迭代自身的改进方法；统一门控则提供对异构设备和运行环境的受控访问，保证安全执行与可靠评估。平台已在文本、图像、视频、音频等多模态通道以及 CPU、GPU、KVM 桌面、容器和 3D 模拟器等设备上验证。",
-          "href": "https://huggingface.co/papers/2612.39353",
-          "meta": "arXiv 2612.39353 · 46 upvotes",
-          "date": "12月25日"
-        },
-        {
-          "id": "huggingface:2612.39578",
-          "title": "WorldVerse：任意视角可组合，一个世界可漫游",
-          "summary": "生成式世界建模要把有限观测转成连贯三维世界，以支持稀疏视角、连续轨迹和多条路线的漫游。基于视角的模型难以保证轨迹平滑，基于轨迹的视频模型则在过渡帧上浪费算力，并削弱跨路线与重访时的一致性。WorldVerse 是统一的视频扩散世界模型，通过逐帧 VAE 潜变量与双向联合注意力解耦视角和序列片段，并用基于秩的旋转位置编码 RankRoPE 提升轨迹平滑性与空…",
-          "href": "https://huggingface.co/papers/2612.39578",
-          "meta": "arXiv 2612.39578 · 35 upvotes",
+          "id": "huggingface:2612.41450",
+          "title": "RSIBench：AI 智能体能否改进自身运行框架？",
+          "summary": "RSIBench 测试智能体能否在模型权重不变的前提下，利用任务轨迹修改开源 Pi 运行框架，并在训练任务上验证改进后替换当前框架。它关注递归自我改进的近期可行路径，以及框架改动带来的收益能否泛化到未见任务。",
+          "href": "https://huggingface.co/papers/2612.41450",
+          "meta": "arXiv 2612.41450 · 101 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.41291",
-          "title": "3DGameAgentBench：在需求变化下评估编码智能体",
-          "summary": "编码智能体已能把自然语言描述变成可玩的 3D 游戏，但多轮对话中用户会新增、修改或撤回需求，只测最新请求可能漏掉被破坏的旧功能，复用全部旧测试又可能惩罚用户要求的改动。3DGameAgentBench 跟踪 65 款浏览器 3D 游戏和 529 条用户请求，依据请求历史决定每个构建版本应测哪些行为及预期结果。在 25 种智能体配置中，加入仍在生效的旧需求测…",
+          "title": "3DGameAgentBench：在需求变化中评估编程智能体",
+          "summary": "该基准跟踪 65 款浏览器 3D 游戏和 529 条用户请求，根据请求历史决定每个版本应测试哪些行为及预期结果。它不只检查最终请求，还会跨版本重放测试，以定位失败首次出现的时间，并判断用户要求的改动是否持续生效。",
           "href": "https://huggingface.co/papers/2612.41291",
-          "meta": "arXiv 2612.41291 · 32 upvotes",
+          "meta": "arXiv 2612.41291 · 97 upvotes",
+          "date": "12月25日"
+        },
+        {
+          "id": "huggingface:2612.31967",
+          "title": "组织型 AGI：从自主智能体到自演化组织",
+          "summary": "论文提出“组织型 AGI”，把通用智能的目标从单一模型转向持久且自演化的智能体组织。它针对静态多智能体流水线在长周期任务中上下文丢失、共享文件被误改和团队习惯难以保留等问题，强调角色、共享记忆与运行规则。",
+          "href": "https://huggingface.co/papers/2612.31967",
+          "meta": "arXiv 2612.31967 · 78 upvotes",
+          "date": "12月25日"
+        },
+        {
+          "id": "huggingface:2612.32186",
+          "title": "ReSink：为何保留循环状态会破坏混合 LLM 的注意力汇",
+          "summary": "研究发现在混合语言模型中，驱逐历史 KV 条目却保留有效循环状态，会引发严重重复循环，而纯注意力模型保持稳定。作者定位到零初始线性状态与边界注意力汇的机制，并提出无需训练的 ReSink 规则来缓解该问题。",
+          "href": "https://huggingface.co/papers/2612.32186",
+          "meta": "arXiv 2612.32186 · 72 upvotes",
+          "date": "12月25日"
+        },
+        {
+          "id": "huggingface:2612.39353",
+          "title": "Multivac-RSI：用统一循环与门控实现通用递归自我改进",
+          "summary": "Multivac-RSI 是面向通用递归自我改进的平台，以统一循环和统一门控连接改进算法与实验环境。统一循环支持演化算法的组合与动态改写，统一门控则提供受控的设备与环境访问。实验覆盖多模态通道和多种异构设备。",
+          "href": "https://huggingface.co/papers/2612.39353",
+          "meta": "arXiv 2612.39353 · 47 upvotes",
+          "date": "12月25日"
+        },
+        {
+          "id": "huggingface:2612.39578",
+          "title": "WorldVerse：任意视角组合，一个世界漫游",
+          "summary": "WorldVerse 是视频扩散世界模型，试图统一精确相机控制、灵活视角组织和跨视角一致合成。它用逐帧 VAE 潜变量与双向联合注意力解耦视角和序列片段，并以 RankRoPE 用位姿排序替代帧索引，支持离散、连续及混合布局。",
+          "href": "https://huggingface.co/papers/2612.39578",
+          "meta": "arXiv 2612.39578 · 36 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.35524",
-          "title": "Omni-Agent：让智能体驾驭任意模态",
-          "summary": "现实数据远超文本、图像、音频和视频，还包括医学体数据、生理与地震信号、雷达、3D 扫描及其组合；原生全模态模型只覆盖作者汇编的 126 种模态中的 15 种，编码智能体虽能打开文件却常误读内容。Omni-Agent 是开源智能体框架，让任意 LLM 无需训练即可感知、理解和推理任意模态。其 Sense 层为十一种数据形态挂载感知算子并从字节验证解码方式，M…",
+          "title": "Omni-Agent：让智能体处理任意模态",
+          "summary": "Omni-Agent 是开源智能体框架，让任意 LLM 无需训练即可感知和理解任意模态。它基于“模态是开放集合、承载数据的形式是封闭集合”的观察，通过 Sense 层验证文件解码并读取内容，再由 Mind 层沿独立轨迹求解并在分歧时重新测量文件。",
           "href": "https://huggingface.co/papers/2612.35524",
-          "meta": "arXiv 2612.35524 · 29 upvotes",
+          "meta": "arXiv 2612.35524 · 31 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.41368",
-          "title": "RSI-Galaxy：为通用智能体演化、扩展并内化 Harness",
-          "summary": "长周期 LLM 智能体在复杂工具环境中的可靠执行，关键取决于围绕提示、规划、工具、记忆和上下文工程的 agent harness。RSI-Galaxy 是递归自我改进框架，包含三个耦合阶段：Evolve 固定主循环并针对任务优化五个可选模块；Scale 聚合 1000 多个开源 MCP 服务，形成 10000 多个可验证任务；Internalize 在训练…",
+          "title": "RSI-Galaxy：演化、扩展并内化通用智能体的运行框架",
+          "summary": "RSI-Galaxy 是递归自我改进框架，围绕演化、扩展和内化三个阶段优化智能体运行框架。它固定主循环并选择性优化提示、规划、工具、记忆和压缩模块，聚合 1000 多个 MCP 服务形成任务与框架星系，再通过训练时蒸馏内化高效通过轨迹。",
           "href": "https://huggingface.co/papers/2612.41368",
-          "meta": "arXiv 2612.41368 · 28 upvotes",
+          "meta": "arXiv 2612.41368 · 30 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.38897",
-          "title": "LLaVA-OneVision-2.5：迈向编解码原生的全帧率流式智能",
-          "summary": "高帧率视觉感知对计算机使用智能体和具身 AI 很重要，需要高效编码密集视觉输入并在生成回复时持续感知。LLaVA-OneVision-2.5 是 4B 和 9B 的多模态模型系列，用共享权重统一离线与流式视频理解，并借助基于编解码器的分词支持最高 30 fps 的全帧率流式处理。其 Adaptive Peak-Canvas 利用视频码流编码代价在固定视觉…",
+          "title": "LLaVA-OneVision-2.5：面向编解码器原生的全帧率流式智能",
+          "summary": "LLaVA-OneVision-2.5 是 4B 和 9B 多模态模型系列，以共享权重统一离线与流式视频理解，并借助基于编解码器的分词支持最高 30 fps 的全帧率流式处理。其自适应峰值画布利用视频码流编码成本选择活跃块，流式推理则采用分叉提交双工架构。",
           "href": "https://huggingface.co/papers/2612.38897",
-          "meta": "arXiv 2612.38897 · 26 upvotes",
+          "meta": "arXiv 2612.38897 · 29 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.41443",
           "title": "PixRenderer：无 VAE 的流式生成式参考渲染",
-          "summary": "生成式参考渲染器把游戏引擎或模拟器的粗糙输出转成照片级视频，交互使用既要求低延迟，也要求能接受从精确深度图到少量粗框等任意参考。现有渲染器中的 3D VAE 会拖慢输入、把参考颜色染到输出上，且解码一个片段比少步去噪生成还慢。PixRenderer 是 5B 的无 VAE 流式生成渲染器，推理时完全不使用 VAE；其无 VAE 上下文结构条件从随机改色的参…",
+          "summary": "PixRenderer 是 5B 无 VAE 流式生成式渲染器，推理时完全不使用 3D VAE，以降低输入延迟、避免参考颜色污染输出并加快解码。它通过无 VAE 的上下文结构条件学习从随机改色参考中提取几何，并允许用户设置参考遵循强度。",
           "href": "https://huggingface.co/papers/2612.41443",
           "meta": "arXiv 2612.41443 · 24 upvotes",
-          "date": "12月25日"
-        },
-        {
-          "id": "huggingface:2612.41450",
-          "title": "RSIBench：AI 智能体能改进自己的 Harness 吗？",
-          "summary": "递归自我改进依赖“系统改进自身、新版本重复该过程”的循环，而 agent harness 日益决定语言模型如何使用上下文、工具和反馈，演化 harness 是近期实现该循环的可行路径。RSIBench 测试智能体能否改进自己的 harness：每轮智能体依据任务轨迹修改开源 Pi harness，模型权重保持不变，若训练任务表现提升则替换当前 harnes…",
-          "href": "https://huggingface.co/papers/2612.41450",
-          "meta": "arXiv 2612.41450 · 18 upvotes",
           "date": "12月25日"
         }
       ]
@@ -97,16 +97,16 @@
       "items": [
         {
           "id": "producthunt:1381637",
-          "title": "Neutrino-2：4.8GB 跑 26B 推理模型",
-          "summary": "Neutrino-2 主打在 4.8GB 显存或内存占用下运行 26B 参数的前沿推理模型，把大模型推理压缩到消费级硬件可承受的范围。值得关注的是它在模型规模与资源占用之间的取舍，适合想在本地部署推理能力的开发者评估。",
+          "title": "Neutrino-2：4.8GB 运行 26B 推理模型",
+          "summary": "Neutrino-2 主打在仅 4.8GB 的占用下运行 26B 规模的推理模型，把前沿推理能力压缩到更小的资源预算中。适合关注本地部署、显存受限或希望以更低成本使用推理模型的开发者进一步了解。",
           "href": "https://www.producthunt.com/products/neutrino-2",
           "meta": "Maker · Zac Zuo",
           "date": "12月25日"
         },
         {
           "id": "producthunt:1381362",
-          "title": "Hey Mint：住在 Mac 刘海里的开源语音助手",
-          "summary": "Hey Mint 是一款开源语音助手，常驻在 Mac 屏幕刘海区域，把语音交互入口收进系统顶部。它面向希望用语音快速触发操作的 Mac 用户，开源属性也便于按需改造和集成。",
+          "title": "HeyMint：驻留在 Mac 刘海的开源语音助手",
+          "summary": "HeyMint 是一款开源语音助手，常驻在 Mac 屏幕的刘海区域，以更轻量的入口提供语音交互。它面向希望在日常桌面操作中随手唤起助手的用户，开源形态也便于关注其实现与扩展方式。",
           "href": "https://www.producthunt.com/products/hey-mint",
           "meta": "Maker · Shiv Awasthi",
           "date": "12月25日"
@@ -114,7 +114,7 @@
         {
           "id": "producthunt:1381076",
           "title": "Bun 1.5：把 TypeScript 和 JavaScript 编译成原生可执行文件",
-          "summary": "Bun 1.5 支持将 TypeScript 和 JavaScript 直接编译为原生可执行文件，让脚本和工具可以脱离运行时环境分发。对需要简化部署、减少启动开销的开发者来说，这是值得关注的构建能力。",
+          "summary": "Bun 1.5 的重点能力是将 TypeScript 和 JavaScript 直接编译为原生可执行文件，让脚本或应用以独立二进制形式分发。适合希望简化部署、减少运行时依赖的开发者关注。",
           "href": "https://www.producthunt.com/products/bun-4",
           "meta": "Maker · Nico Lumma",
           "date": "12月25日"
@@ -122,23 +122,23 @@
         {
           "id": "producthunt:1381071",
           "title": "Comilla：不用麦克风，靠嘴唇动作在 Mac 上打字",
-          "summary": "Comilla 让用户在 Mac 上通过嘴唇动作输入文字，全程不需要麦克风。它探索的是无声音、无麦克风的输入方式，适合关注无障碍交互或特殊场景输入方案的人了解。",
+          "summary": "Comilla 提供一种在 Mac 上通过嘴唇动作输入文字的方式，且不需要麦克风。它探索了语音之外的无麦克风交互路径，适合关注无障碍输入、静音场景或新型人机交互的用户了解。",
           "href": "https://www.producthunt.com/products/comilla",
           "meta": "Maker · Ignacio",
           "date": "12月25日"
         },
         {
           "id": "producthunt:1381025",
-          "title": "Vercel Drives：为 AI Agent 提供无需沙箱的持久文件存储",
-          "summary": "Vercel Drives 为 AI Agent 提供持久化文件存储，且不依赖沙箱环境。它针对的是 Agent 需要跨任务保留文件、又不想引入完整沙箱的场景，值得关注其存储与执行解耦的思路。",
+          "title": "Vercel Drives：为 AI 智能体提供持久文件存储",
+          "summary": "Vercel Drives 面向 AI 智能体提供持久化文件存储，强调无需沙箱即可使用。它关注智能体在运行过程中保存和复用文件的需求，适合正在构建智能体应用的开发者评估。",
           "href": "https://www.producthunt.com/products/vercel",
           "meta": "Maker · Shivam👾",
           "date": "12月25日"
         },
         {
           "id": "producthunt:1380796",
-          "title": "ElevenCreative 中的 Apps：把重复创作变成一键工具",
-          "summary": "ElevenCreative 推出 Apps 功能，把用户反复进行的创作流程封装成一键可用的工具。它面向内容创作中重复性高的环节，值得看的是如何把个人工作流沉淀为可复用的应用。",
+          "title": "ElevenCreative 中的应用：把重复创作变成一键工具",
+          "summary": "ElevenCreative 中的应用功能，旨在把创作者反复执行的创意工作封装成一键可用的工具。它适合希望把重复流程固化、减少手工操作的创作团队和个人，值得关注其工具化思路。",
           "href": "https://www.producthunt.com/products/elevencreative-by-elevenlabs",
           "meta": "Maker · Kshitij Mishra",
           "date": "12月24日"
@@ -146,31 +146,31 @@
         {
           "id": "producthunt:1380511",
           "title": "ChatGPT 与 Codex 中的声音生成",
-          "summary": "ChatGPT 和 Codex 新增声音生成能力，可为游戏、视频和动画生成逼真的音效。它把音效制作接入对话式工作流，适合需要快速补齐声音素材的创作者尝试。",
+          "summary": "ChatGPT 和 Codex 新增声音生成能力，可为游戏、视频和动画生成逼真的音效。它把音效制作接入对话式与代码式工作流，适合内容创作者和开发者快速补齐声音素材。",
           "href": "https://www.producthunt.com/products/chatgpt",
           "meta": "Maker · Shivam👾",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379889",
-          "title": "Skylight：Windows、Mac 和 Linux 上的开源动态岛",
-          "summary": "Skylight 是一款开源动态岛工具，同时支持 Windows、Mac 和 Linux。它把类似动态岛的交互形态带到三大桌面平台，适合想统一跨平台系统提示与快捷操作体验的用户。",
+          "title": "Skylight：跨 Windows、Mac 和 Linux 的开源灵动岛",
+          "summary": "Skylight 是一款开源动态岛工具，支持 Windows、Mac 和 Linux 三个平台。它把类似灵动岛的交互带到桌面系统，适合希望跨平台获得统一状态提示与快捷入口的用户关注。",
           "href": "https://www.producthunt.com/products/skylight-5",
           "meta": "Maker · Prom Sereyreaksa",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379819",
-          "title": "PlainReq：VS Code 与 Cursor 里的本地 Git 原生 .http API 客户端",
-          "summary": "PlainReq 是面向 VS Code 和 Cursor 的本地 API 客户端，以 Git 原生的 .http 文件组织请求。它把接口调试留在编辑器内，并让请求文件随代码一起版本管理，适合偏好本地化工作流的开发者。",
+          "title": "PlainReq：Git 原生的本地 .http API 客户端",
+          "summary": "PlainReq 是一款本地运行、Git 原生的 .http API 客户端，支持 VS Code 与 Cursor。它把接口请求文件纳入版本管理，适合希望以文本方式协作维护 API 调试内容的开发团队。",
           "href": "https://www.producthunt.com/products/plainreq",
           "meta": "Maker · Suhwan Kim",
           "date": "12月24日"
         },
         {
           "id": "producthunt:1379516",
-          "title": "Fastdive：和 Mac 对话，让它看屏幕并完成任务",
-          "summary": "Fastdive 让用户直接与 Mac 对话，助手能查看屏幕内容并代为完成操作。它把视觉理解与桌面任务执行结合起来，值得关注的是在真实桌面环境中让助手“看见并动手”的交互方式。",
+          "title": "Fastdive：能看屏幕并代你操作的 Mac 助手",
+          "summary": "Fastdive 让用户通过对话指挥 Mac：它能查看屏幕内容并代为完成操作。产品形态偏向桌面智能助手，适合关注屏幕理解与自动化执行结合的用户了解其实际能力边界。",
           "href": "https://www.producthunt.com/products/fastdive",
           "meta": "Maker · Anish Kr Singh",
           "date": "12月24日"
@@ -184,74 +184,74 @@
       "note": "开源项目热度，看到工程实践与开发工具的新势能。",
       "items": [
         {
+          "id": "github:Thysrael/Horizon",
+          "title": "Thysrael/Horizon",
+          "summary": "一个自托管的 AI 新闻雷达项目，可自动生成中英文双语每日简报。适合希望按自己的关注点定制信息源、减少手动筛选新闻的读者。",
+          "href": "https://github.com/Thysrael/Horizon",
+          "meta": "18,051 stars · Python"
+        },
+        {
           "id": "github:ccch1mneyyy/dsh-Go",
           "title": "ccch1mneyyy/dsh-Go",
-          "summary": "把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进口袋的项目。既能在手机本机运行，也能远程操控电脑，适合想随时随地调用编码 Agent 的场景。",
+          "summary": "把 DeepSeek Harness、Claude Code、Codex、Antigravity 等 Agent 装进手机，支持在手机本机运行，也能远程操控电脑。适合想在移动端随时调用编码 Agent 的开发者。",
           "href": "https://github.com/ccch1mneyyy/dsh-Go",
-          "meta": "76,681 stars · Dart"
+          "meta": "77,631 stars · Dart"
         },
         {
           "id": "github:google-gemini/demolab",
           "title": "google-gemini/demolab",
-          "summary": "Google Gemini 团队用于构建和复现 Gemini 模型演示的 Skills、提示词与脚本集合。适合想了解官方 demo 如何搭建、并动手复现的开发者参考。",
+          "summary": "Google Gemini 团队公开的演示构建材料，包含用于搭建和复现 Gemini 模型 demo 的 Skills、提示词与脚本。适合想了解官方 demo 如何组织、并自行复现实验的开发者。",
           "href": "https://github.com/google-gemini/demolab",
-          "meta": "9,848 stars · JavaScript"
+          "meta": "10,191 stars · JavaScript"
         },
         {
           "id": "github:alibaba/open-code-review",
           "title": "alibaba/open-code-review",
-          "summary": "阿里巴巴大规模实战验证的代码审查工具，采用确定性流水线加 LLM Agent 的混合架构。支持精确到行的评论、内置多语言规则集（NPE、线程安全、XSS、SQL 注入），并兼容 OpenAI 与 Anthropic 接口。",
+          "summary": "阿里巴巴开源的大规模代码审查工具，采用确定性流水线加 LLM Agent 的混合架构，可给出精确到行的评论。内置多语言规则集，覆盖空指针、线程安全、XSS、SQL 注入等问题，并兼容 OpenAI 与 Anthropic 接口。",
           "href": "https://github.com/alibaba/open-code-review",
-          "meta": "61,108 stars · Go"
+          "meta": "61,268 stars · Go"
         },
         {
           "id": "github:mlflow/mlflow",
           "title": "mlflow/mlflow",
-          "summary": "面向 Agent、LLM 和机器学习模型的开源 AI 工程平台。帮助不同规模团队调试、评估、监控和优化生产级 AI 应用，同时控制成本并管理模型与数据访问权限。",
+          "summary": "面向 Agent、LLM 和机器学习模型的开源 AI 工程平台，帮助团队调试、评估、监控和优化生产级 AI 应用。同时提供成本控制以及模型与数据访问管理能力，适合不同规模的团队使用。",
           "href": "https://github.com/mlflow/mlflow",
-          "meta": "30,134 stars · Python"
+          "meta": "30,306 stars · Python"
         },
         {
           "id": "github:nextlevelbuilder/ui-ux-pro-max-skill",
           "title": "nextlevelbuilder/ui-ux-pro-max-skill",
-          "summary": "一个为 AI 提供设计智能的 Skill，目标是跨多个平台构建专业的 UI/UX。适合希望让 AI 在界面设计环节给出更专业方案的开发者尝试。",
+          "summary": "一个为 AI 提供设计能力的 Skill，目标是帮助跨多个平台构建专业的 UI/UX。适合希望让 AI 在界面设计与交互细节上给出更可靠方案的开发者。",
           "href": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-          "meta": "171,172 stars · Python"
+          "meta": "171,761 stars · Python"
         },
         {
           "id": "github:kalil0321/reverse-api-engineer",
           "title": "kalil0321/reverse-api-engineer",
-          "summary": "把任意网站逆向成带类型定义的 API 客户端，可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。适合需要快速获得类型化接口封装的开发场景。",
+          "summary": "把任意网站逆向成带类型定义的 API 客户端，可与 Claude Code、Codex、Cursor 和 OpenCode 配合使用。适合需要从网页中提取接口、并生成类型化调用代码的开发者。",
           "href": "https://github.com/kalil0321/reverse-api-engineer",
-          "meta": "10,874 stars · Python"
+          "meta": "11,529 stars · Python"
         },
         {
           "id": "github:Gamer92000/echo-dot-assist",
           "title": "Gamer92000/echo-dot-assist",
-          "summary": "把 Echo Dot 3、Echo Dot 2、Echo 2 改造成本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理与唤醒词引擎，用小型 C 守护进程替换 Alexa 并支持 ESPHome 或 Wyoming，还可通过 Music Assistant 实现多房间音乐、蓝牙音箱与代理，全程不依赖云端。",
+          "summary": "把 Echo Dot 3、Echo Dot 2、Echo 2 等亚马逊 Echo 设备改造成本地 Home Assistant 语音卫星。保留亚马逊的麦克风处理与唤醒词引擎，用小型 C 守护进程替代 Alexa，支持 ESPHome 或 Wyoming，并可通过 Music Assistant 实现多房间音乐与蓝牙音箱代理，全程不依赖云端。",
           "href": "https://github.com/Gamer92000/echo-dot-assist",
-          "meta": "3,544 stars · C"
+          "meta": "3,760 stars · C"
         },
         {
           "id": "github:ccch1mneyyy/dsh-TUI",
           "title": "ccch1mneyyy/dsh-TUI",
-          "summary": "DSH 官方首推的 TUI 插件，主打高性能与低占用，带有可爱的像素鲸鱼和流畅的鼠标交互。支持通过 npm 一键安装，适合偏好终端界面的用户。",
+          "summary": "DSH 官方首推的 TUI 插件，主打高性能与低资源占用，带有像素鲸鱼形象和流畅的鼠标交互。可通过 npm 一键安装，适合偏好终端界面的用户。",
           "href": "https://github.com/ccch1mneyyy/dsh-TUI",
-          "meta": "9,515 stars · TypeScript"
+          "meta": "9,663 stars · TypeScript"
         },
         {
           "id": "github:pydantic/monty",
           "title": "pydantic/monty",
-          "summary": "用 Rust 编写的安全 Python 沙箱，专门面向 AI 生成的代码。适合需要在受控环境中执行模型产出代码的场景。",
+          "summary": "Pydantic 推出的安全 Python 沙箱，使用 Rust 编写，专门面向 AI 生成的代码。适合需要在受控环境中执行模型输出代码、降低安全风险的场景。",
           "href": "https://github.com/pydantic/monty",
-          "meta": "10,052 stars · Rust"
-        },
-        {
-          "id": "github:armanlife/arman-vpn-client",
-          "title": "armanlife/arman-vpn-client",
-          "summary": "非官方的 Firefox VPN 客户端，覆盖 Android、Windows、macOS 和 Linux，可直接使用你的 Mozilla 账号登录。适合想在多平台上使用 Mozilla VPN 的用户参考。",
-          "href": "https://github.com/armanlife/arman-vpn-client",
-          "meta": "2,203 stars · Go"
+          "meta": "10,212 stars · Rust"
         }
       ]
     }

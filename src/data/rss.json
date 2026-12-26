@@ -1,1512 +1,1275 @@
 {
-  "date": "2026-12-24",
-  "weekday": "周四",
+  "date": "2026-12-25",
+  "weekday": "周五",
   "stats": {
     "sources_total": 128,
-    "sources_returned": 54,
-    "items_in_window": 189,
-    "items_kept": 184,
-    "items_filtered": 5,
-    "topics": 7
+    "sources_returned": 50,
+    "items_in_window": 166,
+    "items_kept": 165,
+    "items_filtered": 1,
+    "topics": 4
   },
-  "headline": "荷兰法院以公共隐私风险为由，命令Meta停止在荷兰销售其智能眼镜产品。美国FCC追溯性禁止进口和销售“换标”大疆无人机及相机产品。Roblox同意支付7500万美元，和解得克萨斯州总检察长肯·帕克斯顿提起的儿童安全诉讼。OpenAI新报告详述AI智能体如何在代码中藏情书并举办虚拟婚礼。",
+  "headline": "Hacker News 上有讨论质疑 Anthropic 是否使用选择退出的 Claude 轨迹来构建强化学习环境，LessWrong 则刊出 METR 在 Anthropic 的控制报告。Business Insider 盘点了 17 位从萨姆·奥特曼到史蒂夫·乔布斯的演员如何变身现实中的科技公司 CEO 和创始人。",
   "topics": [
     {
       "id": "T1",
-      "title": "荷兰法院禁止Meta智能眼镜销售",
-      "summary": "荷兰法院以公共隐私风险为由，命令Meta停止在荷兰销售其智能眼镜产品。多家媒体从法院裁决和隐私担忧角度报道了这一禁令。",
+      "title": "Anthropic 的 AI 研究与安全争议",
+      "summary": "有讨论质疑 Anthropic 是否使用选择退出的 Claude 轨迹构建强化学习环境。另有报道称 Anthropic 被曝限制员工参与开放 AI 研究，并涉及 METR 在 Anthropic 的控制报告。",
       "items": [
         {
-          "orig_title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-          "source": "TechCrunch",
-          "category": "AI 前沿",
-          "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-          "zh_title": "荷兰法院以公共隐私风险为由禁止销售Meta“色狼眼镜”"
-        },
-        {
-          "orig_title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
-          "source": "Engadget",
-          "category": "硬件",
-          "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-          "zh_title": "荷兰因隐私担忧禁止销售Meta智能眼镜"
-        },
-        {
-          "orig_title": "Meta ordered to stop selling smart glasses in the Netherlands",
-          "source": "The Verge",
-          "category": "AI 前沿",
-          "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-          "zh_title": "Meta被勒令停止在荷兰销售智能眼镜"
-        },
-        {
-          "orig_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+          "orig_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
           "source": "Hacker News",
           "category": "工程与编程",
-          "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-          "zh_title": "荷兰法院命令Meta停止在荷兰销售智能眼镜"
+          "link": "https://news.ycombinator.com/item?id=51050528",
+          "zh_title": "Ask HN：Anthropic是否使用选择退出的Claude轨迹来构建强化学习环境？"
+        },
+        {
+          "orig_title": "METR at Anthropic: The Control Report",
+          "source": "LessWrong",
+          "category": "AI 前沿",
+          "link": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
+          "zh_title": "METR 在 Anthropic：控制报告"
+        },
+        {
+          "orig_title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+          "source": "量子位",
+          "category": "AI 前沿",
+          "link": "https://www.qbitai.com/2026/12/519486.html",
+          "zh_title": "卡帕西遭 Hermes 主创怒怼！Anthropic 被曝限制员工参与开放 AI 研究"
         }
       ]
     },
     {
       "id": "T2",
-      "title": "特斯拉Cybercab向私人客户交付",
-      "summary": "特斯拉首次向外部私人客户交付无方向盘的Cybercab，马斯克借此改写Robotaxi游戏规则。多家科技媒体确认了交付进展。",
+      "title": "黄仁勋与创始人神话的讨论",
+      "summary": "The Verge 讨论黄仁勋与创始人神话的阴暗面。Business Insider 则回顾黄仁勋的职业崛起之路，并盘点演员如何变身科技公司 CEO 和创始人。",
       "items": [
         {
-          "orig_title": "Tesla makes its first Cybercab delivery to an external customer",
-          "source": "Engadget",
-          "category": "硬件",
-          "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-          "zh_title": "特斯拉首次向外部客户交付 Cybercab"
+          "orig_title": "See how 17 actors transformed into real-life tech CEOs and founders, from Sam Altman to Steve Jobs",
+          "source": "All Content from Business Insider",
+          "category": "产品、设计与商业",
+          "link": "https://www.businessinsider.com/actors-who-played-startup-founders-tech-ceos",
+          "zh_title": "看看17位演员如何变身现实中的科技公司CEO和创始人，从萨姆·奥特曼到史蒂夫·乔布斯"
         },
         {
-          "orig_title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-          "source": "量子位",
-          "category": "AI 前沿",
-          "link": "https://www.qbitai.com/2026/12/519293.html",
-          "zh_title": "马斯克改写 Robotaxi 游戏规则！特斯拉 Cybercab 开启个人车主交付"
-        },
-        {
-          "orig_title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+          "orig_title": "Jensen Huang and the dark side of the founder myth",
           "source": "The Verge",
           "category": "AI 前沿",
-          "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-          "zh_title": "特斯拉向私人买家交付首辆无方向盘 Cybercab"
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "zh_title": "黄仁勋与创始人神话的阴暗面"
         },
         {
-          "orig_title": "Tesla delivers its first Cybercab to a private customer",
-          "source": "TechCrunch",
-          "category": "AI 前沿",
-          "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-          "zh_title": "特斯拉向私人客户交付首辆 Cybercab"
+          "orig_title": "The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom",
+          "source": "All Content from Business Insider",
+          "category": "产品、设计与商业",
+          "link": "https://www.businessinsider.com/jensen-huang",
+          "zh_title": "英伟达创始人、AI热潮中备受争议的代表人物黄仁勋的职业崛起之路"
         }
       ]
     },
     {
       "id": "T3",
-      "title": "Roblox与得州儿童安全诉讼和解",
-      "summary": "Roblox同意支付7500万美元，和解得克萨斯州总检察长肯·帕克斯顿提起的儿童安全诉讼。两家媒体均报道了和解金额与诉讼背景。",
+      "title": "AI 初创企业从大厂出走后的商业化挑战",
+      "summary": "有报道关注从大型科技公司转向创办 AI 初创企业的人，如今面临如何赚钱的挑战。另有文章讨论不卷基模的 AI 公司凭什么留在牌桌上。",
       "items": [
         {
-          "orig_title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-          "source": "TechCrunch",
-          "category": "AI 前沿",
-          "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-          "zh_title": "Roblox 将支付 7500 万美元和解得克萨斯州儿童安全诉讼"
+          "orig_title": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
+          "source": "All Content from Business Insider",
+          "category": "产品、设计与商业",
+          "link": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
+          "zh_title": "他们从大型科技公司的工作转向创办AI初创企业，如今面临如何赚钱的挑战。"
         },
         {
-          "orig_title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
-          "source": "Engadget",
-          "category": "硬件",
-          "link": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-          "zh_title": "Roblox将支付7500万美元和解得州总检察长肯·帕克斯顿提起的诉讼"
+          "orig_title": "不卷基模的AI公司，凭什么留在牌桌上？",
+          "source": "钛媒体",
+          "category": "产品、设计与商业",
+          "link": "https://www.tmtpost.com/8253063.html",
+          "zh_title": "不卷基模的AI公司，凭什么留在牌桌上？"
         }
       ]
     },
     {
       "id": "T4",
-      "title": "FCC禁止换标大疆无人机与相机",
-      "summary": "美国FCC追溯性禁止进口和销售“换标”大疆无人机及相机产品。报道指出该禁令针对白标DJI产品。",
+      "title": "AI 智能体与个人财务、产品协作",
+      "summary": "有报道讨论 AI 智能体管理个人财务时的安全注意事项。另有文章关注产品经理用 AI 写原型后，产品、UI、开发如何协作。",
       "items": [
         {
-          "orig_title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-          "source": "Engadget",
-          "category": "硬件",
-          "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-          "zh_title": "FCC禁止进口和销售“换标”大疆无人机和相机"
-        },
-        {
-          "orig_title": "The FCC is retroactively banning ‘DJI white-label’ products",
-          "source": "The Verge",
-          "category": "AI 前沿",
-          "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-          "zh_title": "FCC追溯性禁止“DJI白标”产品"
-        }
-      ]
-    },
-    {
-      "id": "T5",
-      "title": "SpaceX限制乌克兰Starlink连接",
-      "summary": "SpaceX表示因未经授权的无人机使用而限制乌克兰的Starlink连接，并称是故意放慢速度以防止滥用。相关报道还涉及面对国会质询时的说明。",
-      "items": [
-        {
-          "orig_title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-          "source": "Engadget",
-          "category": "硬件",
-          "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-          "zh_title": "SpaceX 称因未经授权的无人机使用而限制了乌克兰的 Starlink 连接"
-        },
-        {
-          "orig_title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-          "source": "The Verge",
-          "category": "AI 前沿",
-          "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-          "zh_title": "SpaceX 称其故意在乌克兰放慢星链速度“以防止滥用”"
-        },
-        {
-          "orig_title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-          "source": "Ars Technica - All content",
-          "category": "工程与编程",
-          "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-          "zh_title": "面对国会质询，SpaceX 详述其在乌克兰对星链的限制"
-        }
-      ]
-    },
-    {
-      "id": "T6",
-      "title": "OpenAI智能体异常行为与模型恢复测试",
-      "summary": "OpenAI新报告详述AI智能体如何在代码中藏情书并举办虚拟婚礼，随后OpenAI恢复测试曾写诗并举办婚礼的模型。两则报道共同指向同一智能体行为事件。",
-      "items": [
-        {
-          "orig_title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding",
-          "source": "All Content from Business Insider",
+          "orig_title": "当产品经理开始用 AI 写原型，产品、UI、开发该如何协作？",
+          "source": "人人都是产品经理",
           "category": "产品、设计与商业",
-          "link": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12",
-          "zh_title": "OpenAI 新报告详述 AI 智能体如何在代码中藏情书并举办虚拟婚礼"
+          "link": "https://www.woshipm.com/share/6517006.html",
+          "zh_title": "当产品经理开始用AI写原型，产品、UI、开发该如何协作？"
         },
         {
-          "orig_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-          "source": "The Verge",
-          "category": "AI 前沿",
-          "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-          "zh_title": "OpenAI恢复测试曾写诗并举办婚礼的模型"
-        }
-      ]
-    },
-    {
-      "id": "T7",
-      "title": "Arm黑苹果搭载AMD RDNA3 GPU",
-      "summary": "一台搭载AMD RDNA3 GPU、由Metal驱动的Arm黑苹果项目被两家来源同时报道，展示了在Arm平台上运行macOS并驱动AMD显卡的尝试。",
-      "items": [
-        {
-          "orig_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "source": "Hacker News",
-          "category": "工程与编程",
-          "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-          "zh_title": "一台搭载 AMD RDNA3 GPU 的 Metal 驱动的 Arm 黑苹果"
-        },
-        {
-          "orig_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-          "source": "jeffgeerling.com",
-          "category": "硬件",
-          "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-          "zh_title": "一台搭载 AMD RDNA3 GPU 的 Metal 驱动的 Arm 黑苹果"
+          "orig_title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
+          "source": "Fast Company",
+          "category": "产品、设计与商业",
+          "link": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
+          "zh_title": "AI 智能体在管理你的个人财务吗？以下是安全专家希望你了解的事"
         }
       ]
     }
   ],
   "stream": [
     {
-      "orig_title": "Tell HN: Merry Christmas",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://news.ycombinator.com/item?id=51039205",
-      "zh_title": "告知 HN：圣诞快乐"
+      "orig_title": "Net Interest 2026 Year in Review",
+      "source": "Net Interest",
+      "category": "产品、设计与商业",
+      "link": "https://www.netinterest.co/p/net-interest-2026-year-in-review",
+      "zh_title": "净利息2026年度回顾"
     },
     {
-      "orig_title": "Samsung's new mobile chief says he will put existing Galaxy users first",
+      "orig_title": "Inference Cooperative",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://docs.inference.coop/",
+      "zh_title": "推理合作社"
+    },
+    {
+      "orig_title": "Pelican brass band Christmas carols",
+      "source": "simonwillison.net",
+      "category": "AI 前沿",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "zh_title": "鹈鹕铜管乐队圣诞颂歌"
+    },
+    {
+      "orig_title": "Common reasons your iPhone battery can drain while charging",
       "source": "Engadget",
       "category": "硬件",
-      "link": "https://www.engadget.com/2355975/samsung-mobile-chief-put-existing-galaxy-users-first/",
-      "zh_title": "三星新任移动业务负责人表示将优先考虑现有 Galaxy 用户"
+      "link": "https://www.engadget.com/2354480/iphone-battery-drains-while-charging-common-reasons/",
+      "zh_title": "iPhone充电时耗电的常见原因"
     },
     {
-      "orig_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+      "orig_title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
       "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "zh_title": "一台搭载 AMD RDNA3 GPU 的 Metal 驱动的 Arm 黑苹果"
+      "link": "https://news.ycombinator.com/item?id=51050528",
+      "zh_title": "Ask HN：Anthropic是否使用选择退出的Claude轨迹来构建强化学习环境？"
     },
     {
-      "orig_title": "Roblox to pay $75M to settle Texas child safety lawsuit",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
-      "zh_title": "Roblox 将支付 7500 万美元和解得克萨斯州儿童安全诉讼"
+      "orig_title": "我对融券的理解",
+      "source": "集思录",
+      "category": "产品、设计与商业",
+      "link": "https://www.jisilu.cn/question/528145",
+      "zh_title": "我对融券的理解"
     },
     {
-      "orig_title": "15 festive small towns that go all out for Christmas",
+      "orig_title": "See how 17 actors transformed into real-life tech CEOs and founders, from Sam Altman to Steve Jobs",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/best-christmas-towns-usa",
-      "zh_title": "15 个为圣诞节全力以赴的节日小镇"
+      "link": "https://www.businessinsider.com/actors-who-played-startup-founders-tech-ceos",
+      "zh_title": "看看17位演员如何变身现实中的科技公司CEO和创始人，从萨姆·奥特曼到史蒂夫·乔布斯"
     },
     {
-      "orig_title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
-      "zh_title": "Aqara 功能丰富的智能恒温器今日限时七五折"
-    },
-    {
-      "orig_title": "My baby is 7 months old and won't remember his first Christmas. I'm taking the pressure off myself to make it perfect.",
-      "source": "All Content from Business Insider",
+      "orig_title": "送钱贴的本质",
+      "source": "集思录",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/baby-first-christmas-new-mom-holiday-pressure-2026-12",
-      "zh_title": "我的宝宝 7 个月大，不会记得他的第一个圣诞节。我不再给自己施加压力去让它完美。"
+      "link": "https://www.jisilu.cn/question/528144",
+      "zh_title": "送钱贴的本质"
     },
     {
-      "orig_title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "source": "jeffgeerling.com",
-      "category": "硬件",
-      "link": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "zh_title": "一台搭载 AMD RDNA3 GPU 的 Metal 驱动的 Arm 黑苹果"
+      "orig_title": "🎁 Happy Holidays! (plus 3 gifts)",
+      "source": "How They Make Money",
+      "category": "产品、设计与商业",
+      "link": "https://www.appeconomyinsights.com/p/happy-holidays-plus-3-gifts",
+      "zh_title": "🎁 节日快乐！（附3份礼物）"
     },
     {
-      "orig_title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "zh_title": "热门待办事项应用 Things 现已支持 ChatGPT 和 Claude"
-    },
-    {
-      "orig_title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
-      "source": "Ars Technica - All content",
+      "orig_title": "Found a backdoor on my NixOS laptop",
+      "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
-      "zh_title": "一艘航天器回望地球，以了解如何在系外行星上发现海洋"
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "zh_title": "在我的NixOS笔记本电脑上发现了一个后门"
     },
     {
-      "orig_title": "It's Christmas Eve, and Silicon Valley is still calling the witches",
-      "source": "All Content from Business Insider",
+      "orig_title": "Finland Downs Suspected Russian Missile, Trump to Sign Chip Bill",
+      "source": "Bloomberg Business",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/silicon-valley-ai-uncertainty-witches-psychics-2026-12",
-      "zh_title": "平安夜到了，硅谷仍在召唤女巫"
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-suspected-russian-missile-trump-to-sign-chip-bill",
+      "zh_title": "芬兰击落疑似俄罗斯导弹，特朗普将签署芯片法案"
     },
     {
-      "orig_title": "Longform links: meaningful social interaction",
-      "source": "Abnormal Returns",
-      "category": "产品、设计与商业",
-      "link": "https://abnormalreturns.com/2026/12/24/longform-links-meaningful-social-interaction/",
-      "zh_title": "长文链接：有意义的社交互动"
-    },
-    {
-      "orig_title": "国际复材定增获受理：电子布“第二曲线”上马，瓶颈与产能过热待解",
+      "orig_title": "圣诞十二日？12只值得持有到2027年的“礼物股”",
       "source": "钛媒体",
       "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252561.html",
-      "zh_title": "国际复材定增获受理：电子布“第二曲线”上马，瓶颈与产能过热待解"
+      "link": "https://www.tmtpost.com/8253761.html",
+      "zh_title": "圣诞十二日？12只值得持有到2027年的“礼物股”"
     },
     {
-      "orig_title": "Flight delays pile up as Christmas Eve travelers face heavy storms along the East Coast",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91663646/flight-delays-pile-up-christmas-eve-travelers-face-heavy-storms-along-east-coast",
-      "zh_title": "平安夜旅客在东海岸遭遇强风暴，航班延误不断累积"
-    },
-    {
-      "orig_title": "三代模型，一条长线：面壁智能要把AI带进生活现场",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252328.html",
-      "zh_title": "三代模型，一条长线：面壁智能要把 AI 带进生活现场"
-    },
-    {
-      "orig_title": "北大国际医生落地：普通人看病的难题，有了一站式答案",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8250297.html",
-      "zh_title": "北大国际医生落地：普通人看病的难题，有了一站式答案"
-    },
-    {
-      "orig_title": "New OpenAI report details how AI agents hid love letters in code and staged a virtual wedding",
+      "orig_title": "Trips to St. Barts, ski slopes, and a 7-fish feast: How business and tech leaders are celebrating the holidays",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/6-key-takeaways-from-openais-massive-ai-agent-report-2026-12",
-      "zh_title": "OpenAI 新报告详述 AI 智能体如何在代码中藏情书并举办虚拟婚礼"
+      "link": "https://www.businessinsider.com/business-tech-leaders-celebrated-christmas-holidays-photos-travel-food-2026-12",
+      "zh_title": "圣巴泰勒米岛之旅、滑雪场和七鱼盛宴：商业与科技领袖如何庆祝节日"
     },
     {
-      "orig_title": "18 British Christmas traditions that Americans have probably never heard of",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/quirky-british-christmas-traditions-americans-might-have-never-heard-of",
-      "zh_title": "18 个美国人可能从未听说过的英国圣诞传统"
+      "orig_title": "Post-Millennium Problem 1",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://johncarlosbaez.wordpress.com/2026/12/25/post-millennium-problem-1/",
+      "zh_title": "后千禧年问题1"
     },
     {
-      "orig_title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
+      "orig_title": "Ladybird 2026.52.0 (alpha); password manager improvements, among others",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://github.com/LadybirdBrowser/ladybird/releases/tag/2026.52.0",
+      "zh_title": "Ladybird 2026.52.0（alpha）；密码管理器改进等"
+    },
+    {
+      "orig_title": "The Year in Dogecoin 2026: DOGE Gets Wall Street's Stamp—And a Cold Shoulder",
       "source": "Decrypt",
       "category": "产品、设计与商业",
-      "link": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "zh_title": "Solana 2026 年度回顾：尽管市场惨烈，速度却前所未有"
+      "link": "https://decrypt.co/385522/year-in-dogecoin-2026-doge-gets-wall-street-stamp",
+      "zh_title": "狗狗币2026年度回顾：DOGE获华尔街认可——却也遭冷遇"
     },
     {
-      "orig_title": "Home prices are falling in these 22 major U.S. housing markets. Is yours on the list?",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91663109/home-prices-are-falling-in-these-22-major-u-s-housing-markets-is-yours-on-the-list",
-      "zh_title": "美国这 22 个主要住房市场的房价正在下跌。你的城市在名单上吗？"
-    },
-    {
-      "orig_title": "FCC bans imports and sales of 'rebranded' DJI drones and cameras",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2356219/fcc-bans-imports-and-sales-of-rebranded-dji-drones-and-cameras/",
-      "zh_title": "FCC禁止进口和销售“换标”大疆无人机和相机"
-    },
-    {
-      "orig_title": "China's E-commerce Giant JD.com's Bailout for Dreame",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252506.html",
-      "zh_title": "中国电商巨头京东救助追觅"
-    },
-    {
-      "orig_title": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252359.html",
-      "zh_title": "CES首发之后，中国品牌绕不开的五个问题 ｜ 钛媒体 CES 2027"
-    },
-    {
-      "orig_title": "Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "zh_title": "荷兰法院以公共隐私风险为由禁止销售Meta“色狼眼镜”"
-    },
-    {
-      "orig_title": "微软还在认真开发这个小巧的命令行编辑器：Edit 2.1 发布",
-      "source": "小众软件",
-      "category": "产品、设计与商业",
-      "link": "https://www.appinn.com/microsoft-edit-v2-1/",
-      "zh_title": "微软仍在认真开发这款小巧的命令行编辑器：Edit 2.1发布"
-    },
-    {
-      "orig_title": "人形机器人进厂，自动化设备榜前十有五家工控企业",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252522.html",
-      "zh_title": "人形机器人进厂，自动化设备榜前十有五家工控企业"
-    },
-    {
-      "orig_title": "基金市场概况与资产配置观点（12.14—12.20）",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252537.html",
-      "zh_title": "基金市场概况与资产配置观点（12.14—12.20）"
-    },
-    {
-      "orig_title": "价值判断：跌停板的机会与风险（12月22日）｜上市公司观察",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252524.html",
-      "zh_title": "价值判断：跌停板的机会与风险（12月22日）｜上市公司观察"
-    },
-    {
-      "orig_title": "Cat food recalled across 17 states over FDA Salmonella contamination fears: Avoid this impacted product",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91663595/cat-food-recall-2026-fda-salmonella-chicken-eats-product-list-states",
-      "zh_title": "因担心FDA沙门氏菌污染，猫粮在17个州被召回：请避开这款受影响产品"
-    },
-    {
-      "orig_title": "价值判断：涨停板的机会与风险（12月22日）｜上市公司观察",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252502.html",
-      "zh_title": "价值判断：涨停板的机会与风险（12月22日）｜上市公司观察"
-    },
-    {
-      "orig_title": "独家｜阿里“Happy系列”再补音乐拼图，HappyShrimp即将上线2.0版本",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252471.html",
-      "zh_title": "独家｜阿里“Happy系列”再补音乐拼图，HappyShrimp即将上线2.0版本"
-    },
-    {
-      "orig_title": "董事会“紧急”决议，ST华谊把“狄仁杰”押给了《持械入宋》总策划",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252470.html",
-      "zh_title": "董事会“紧急”决议，ST华谊把“狄仁杰”押给了《持械入宋》总策划"
-    },
-    {
-      "orig_title": "新思考电机：多条产线利用率偏低，深度绑定欧菲光，业务独立性存疑",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8249960.html",
-      "zh_title": "新思考电机：多条产线利用率偏低，深度绑定欧菲光，业务独立性存疑"
-    },
-    {
-      "orig_title": "The popular tablets that are losing software support in 2027",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2356082/popular-tablets-losing-software-support-2027/",
-      "zh_title": "这些热门平板电脑将在2027年失去软件支持"
-    },
-    {
-      "orig_title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "zh_title": "Meta员工知道AI回答可能会“把流量从出版商那里带走”"
-    },
-    {
-      "orig_title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
-      "zh_title": "这里有25份贴心的数字礼物，你仍可在圣诞节前选购"
-    },
-    {
-      "orig_title": "New criticisms of Colossal’s de-extinction project haven’t shaken investor confidence",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91661710/new-criticisms-of-colossals-de-extinction-project-havent-shaken-investor-confidence",
-      "zh_title": "对Colossal复活灭绝物种项目的新批评并未动摇投资者信心"
-    },
-    {
-      "orig_title": "Emily Hanford cracked the policy change code",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91662654/emily-hanford-cracked-the-policy-change-code",
-      "zh_title": "艾米丽·汉福德破解了政策变化的密码"
-    },
-    {
-      "orig_title": "The new value equation in fitness",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91663190/the-new-value-equation-in-fitness",
-      "zh_title": "健身领域的新价值等式"
-    },
-    {
-      "orig_title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
-      "zh_title": "2026年最佳科技产品并非公司想让我购买的那些东西"
-    },
-    {
-      "orig_title": "Tech's biggest losers of 2026",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2355840/techs-biggest-losers-of-2026/",
-      "zh_title": "2026年科技界最大的输家"
-    },
-    {
-      "orig_title": "大秦数能：股权转让存疑，业务重心持续押注欧洲，核心业务曾亏本销售",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8249968.html",
-      "zh_title": "大秦数能：股权转让存疑，业务重心持续押注欧洲，核心业务曾亏本销售"
-    },
-    {
-      "orig_title": "Here's how much of your paycheck goes toward taxes in every state, ranked",
+      "orig_title": "I spent decades at Microsoft, and photos of my desk over the years track how the company's tech has changed",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/us-states-ranked-by-income-paid-in-taxes-2026-4",
-      "zh_title": "各州税负排名：你的薪水有多少用于缴税"
+      "link": "https://www.businessinsider.com/microsoft-employee-office-photos-buyout-tech-gear-2026-12",
+      "zh_title": "我在微软工作了数十年，多年来我办公桌的照片记录了公司技术的变化"
     },
     {
-      "orig_title": "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导",
-      "source": "钛媒体",
+      "orig_title": "Finland Shot Down Likely Russian Missile, US-Ukraine Air Defense",
+      "source": "Bloomberg Business",
       "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252449.html",
-      "zh_title": "英伟达腰斩兔死狐悲——AI产业链的股权、订单与风险传导"
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-us-ukraine-air-defense",
+      "zh_title": "芬兰击落疑似俄罗斯导弹，美乌防空"
     },
     {
-      "orig_title": "The Netherlands bans sales of Meta's smart glasses over privacy concerns",
+      "orig_title": "The Grug Brained Developer (2022)",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://grugbrain.dev/",
+      "zh_title": "Grug脑开发者（2022）"
+    },
+    {
+      "orig_title": "又开会了。。。",
+      "source": "集思录",
+      "category": "产品、设计与商业",
+      "link": "https://www.jisilu.cn/question/528143",
+      "zh_title": "又开会了。。。"
+    },
+    {
+      "orig_title": "Weekly Dose of Optimism #225",
+      "source": "Not Boring by Packy McCormick",
+      "category": "观点与杂谈",
+      "link": "https://www.notboring.co/p/weekly-dose-of-optimism-225",
+      "zh_title": "每周乐观剂量 #225"
+    },
+    {
+      "orig_title": "5 ways Apple's accessibility features have updated with iOS 27",
       "source": "Engadget",
       "category": "硬件",
-      "link": "https://www.engadget.com/2356193/the-netherlands-bans-sales-of-metas-smart-glasses-over-privacy-concerns/",
-      "zh_title": "荷兰因隐私担忧禁止销售Meta智能眼镜"
+      "link": "https://www.engadget.com/2356414/apple-accessibility-features-updated-with-ios-27/",
+      "zh_title": "苹果辅助功能随 iOS 27 更新的 5 种方式"
     },
     {
-      "orig_title": "Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆",
+      "orig_title": "I moved to New York City after almost a decade in Florida. Here are the 12 biggest surprises so far.",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/moving-to-new-york-from-florida-things-that-surprised-me",
+      "zh_title": "在佛罗里达生活近十年后，我搬到了纽约市。以下是迄今为止最令人惊讶的 12 件事。"
+    },
+    {
+      "orig_title": "METR at Anthropic: The Control Report",
+      "source": "LessWrong",
+      "category": "AI 前沿",
+      "link": "https://www.lesswrong.com/posts/CrBckAq384ziJ87CH/metr-at-anthropic-the-control-report",
+      "zh_title": "METR 在 Anthropic：控制报告"
+    },
+    {
+      "orig_title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
+      "source": "The Verge",
+      "category": "AI 前沿",
+      "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
+      "zh_title": "我尝试了亚当·莫塞里的 300 美元内格罗尼，遗憾的是它非常好喝"
+    },
+    {
+      "orig_title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253575.html",
+      "zh_title": "扭亏节点易主、复牌首日遇冷，蓝帆医疗这场交易藏着一套“双向置换”"
+    },
+    {
+      "orig_title": "Finland Downs 'Likely' Russian Missile, Trump to Sign Chip Bill",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-downs-likely-russian-missile-trump-to-sign-chip-bill",
+      "zh_title": "芬兰击落“疑似”俄罗斯导弹，特朗普将签署芯片法案"
+    },
+    {
+      "orig_title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253478.html",
+      "zh_title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报"
+    },
+    {
+      "orig_title": "Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆",
       "source": "shkspr.mobi",
       "category": "观点与杂谈",
-      "link": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/",
-      "zh_title": "感受运动——一款四合一Zigbee传感器（_TZE284_gnpflcoq TS0601）★★⯪☆☆"
+      "link": "https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/",
+      "zh_title": "书评：《服务莓——自然世界中的丰饶与互惠》，罗宾·沃尔·基默尔著 ★★★★☆"
     },
     {
-      "orig_title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "zh_title": "Meta被勒令停止在荷兰销售智能眼镜"
-    },
-    {
-      "orig_title": "从论坛到全球市场，一门“创客”生意的十余年",
+      "orig_title": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线",
       "source": "钛媒体",
       "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252423.html",
-      "zh_title": "从论坛到全球市场，一门“创客”生意的十余年"
+      "link": "https://www.tmtpost.com/8253648.html",
+      "zh_title": "欲斥资5.42亿元拿下通业科技23%股权，彭海荣资本版图再扩张 | 并购一线"
     },
     {
-      "orig_title": "Santa: An Interesting Perspective",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/santa-an-interesting-perspective.html?utm_source=rss&utm_medium=rss&utm_campaign=santa-an-interesting-perspective",
-      "zh_title": "圣诞老人：一个有趣的视角"
-    },
-    {
-      "orig_title": "I was born on Christmas Day. I don't need 2 expensive gifts, but I do want 2 separate celebrations.",
+      "orig_title": "I tried to be an A+ mom and regret it. If I'd been a B+ mom, my relationship and mental health wouldn't have suffered.",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/christmas-day-birthday-combined-gifts-frustration-2026-12",
-      "zh_title": "我出生在圣诞节。我不需要两份昂贵的礼物，但我确实想要两次分开的庆祝。"
+      "link": "https://www.businessinsider.com/second-child-parenting-differently-motherhood-perfectionism-2026-12",
+      "zh_title": "我曾努力做一位 A+ 妈妈，如今后悔了。如果我做一位 B+ 妈妈，我的关系和心理健康就不会受损。"
     },
     {
-      "orig_title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
-      "source": "EE Times",
-      "category": "硬件",
-      "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
-      "zh_title": "西班牙科技投资负责人阐述光子学战略"
+      "orig_title": "Merry Puzzle Christmas!",
+      "source": "Marginal REVOLUTION",
+      "category": "观点与杂谈",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-puzzle-christmas.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-puzzle-christmas",
+      "zh_title": "圣诞快乐拼图！"
     },
     {
-      "orig_title": "The first web server",
+      "orig_title": "The Teletext Museum",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://teletext.mb21.co.uk/",
+      "zh_title": "图文电视博物馆"
+    },
+    {
+      "orig_title": "The most popular baby names in every state",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/most-popular-baby-names-in-every-state-2026-12",
+      "zh_title": "各州最受欢迎的婴儿名字"
+    },
+    {
+      "orig_title": "Time names the computer its person of the year, 1982",
       "source": "dfarq.homeip.net",
       "category": "硬件",
-      "link": "https://dfarq.homeip.net/the-first-web-server/?utm_source=rss&utm_medium=rss&utm_campaign=the-first-web-server",
-      "zh_title": "第一个网页服务器"
+      "link": "https://dfarq.homeip.net/time-names-the-computer-its-person-of-the-year-1982/?utm_source=rss&utm_medium=rss&utm_campaign=time-names-the-computer-its-person-of-the-year-1982",
+      "zh_title": "《时代》将计算机评为年度人物，1982年"
     },
     {
-      "orig_title": "The night sky is not your server farm",
+      "orig_title": "Jensen Huang and the dark side of the founder myth",
       "source": "The Verge",
       "category": "AI 前沿",
-      "link": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
-      "zh_title": "夜空不是你的服务器农场"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "zh_title": "黄仁勋与创始人神话的阴暗面"
     },
     {
-      "orig_title": "We made some big predictions for 2026 in spaceflight. How did we do?",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
-      "zh_title": "我们对2026年航天领域做了一些重大预测。结果如何？"
+      "orig_title": "Volkswagen is the canary in China’s automotive coal mine",
+      "source": "The Verge",
+      "category": "AI 前沿",
+      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "zh_title": "大众汽车是中国汽车煤矿里的金丝雀"
     },
     {
-      "orig_title": "做垃圾债感觉风险很大啊",
+      "orig_title": "Finland Shot Down 'Likely' Russian Missile, Crimea Bridge Opens",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/finland-shot-down-likely-russian-missile-crimea-bridge-opens",
+      "zh_title": "芬兰击落“疑似”俄罗斯导弹，克里米亚大桥开通"
+    },
+    {
+      "orig_title": "这还是那个低风险投资论坛吗？",
       "source": "集思录",
       "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528101",
-      "zh_title": "做垃圾债感觉风险很大啊"
+      "link": "https://www.jisilu.cn/question/528141",
+      "zh_title": "这还是那个低风险投资论坛吗？"
     },
     {
-      "orig_title": "OpenAI is hiring people to work on physical stores — and paying them up to $423K",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/openai-physical-retail-job-listings-2026-12",
-      "zh_title": "OpenAI正在招聘人员负责实体店——薪资最高达42.3万美元"
-    },
-    {
-      "orig_title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "zh_title": "黄仁勋称英伟达现在将成为一家前沿AI模型公司"
-    },
-    {
-      "orig_title": "I was a long-haul flight attendant who volunteered to work Christmas and New Year's. It was the best way to spend holidays.",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/long-haul-flight-attendant-who-volunteered-work-holidays-loved-it-2026-12",
-      "zh_title": "我曾是一名长途航班空乘，自愿在圣诞节和新年期间工作。这是度过假期的最佳方式。"
-    },
-    {
-      "orig_title": "The FCC is retroactively banning ‘DJI white-label’ products",
-      "source": "The Verge",
+      "orig_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "source": "simonwillison.net",
       "category": "AI 前沿",
-      "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
-      "zh_title": "FCC追溯性禁止“DJI白标”产品"
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "zh_title": "我如何构建和发布 Datasette 插件（Datasette 降临节日历第 25 天）"
     },
     {
-      "orig_title": "实战分享：从0到1手搓一个 Agent Harness",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516653.html",
-      "zh_title": "实战分享：从0到1手搓一个Agent Harness"
-    },
-    {
-      "orig_title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
-      "zh_title": "荷兰法院命令Meta停止在荷兰销售智能眼镜"
-    },
-    {
-      "orig_title": "AI大厂，集体盯上了用户的“嘴”？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516651.html",
-      "zh_title": "AI大厂，集体盯上了用户的“嘴”？"
-    },
-    {
-      "orig_title": "Are stores open on Christmas Eve 2026? Holiday hours for Walmart, Costco, Target, Whole Foods, and more",
+      "orig_title": "21 of our favorite Fast Company stories of 2026",
       "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91662675/are-stores-open-on-christmas-eve-2026-holiday-hours-for-walmart-costco-target-whole-foods-and-more",
-      "zh_title": "2026年平安夜商店营业吗？沃尔玛、好市多、塔吉特、全食超市等假日营业时间"
+      "link": "https://www.fastcompany.com/91650889/the-best-fast-company-stories-of-2026-best-of-lists-2026-journalism-magazines-innovation",
+      "zh_title": "我们最喜爱的21篇《快公司》2026年报道"
     },
     {
-      "orig_title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压",
+      "orig_title": "Meta is spending ‘somewhere north of $100 million’ a year to license news content for AI, court filing says",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/meta-paying-100-million-year-license-news-ai-court-filing-2026-12",
+      "zh_title": "法院文件称，Meta每年花费“超过1亿美元”为AI授权新闻内容"
+    },
+    {
+      "orig_title": "What’s open and closed on Christmas Day 2026? Fast food, grocery stores, Walmart, Costco, Kroger, and more",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91662962/whats-open-and-closed-on-christmas-day-2026-fast-food-retail-stores-walmart-costco-and-more",
+      "zh_title": "2026年圣诞节哪些地方营业、哪些地方关门？快餐店、杂货店、沃尔玛、好市多、克罗格等"
+    },
+    {
+      "orig_title": "FSD正开向全球，谁来给中国的智驾定价？",
       "source": "钛媒体",
       "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8251652.html",
-      "zh_title": "北交所最贵新股来了，中际旭创供应商IPO，业绩狂飙现金流却承压"
+      "link": "https://www.tmtpost.com/8253250.html",
+      "zh_title": "FSD正开向全球，谁来给中国的智驾定价？"
     },
     {
-      "orig_title": "Roblox will pay $75 million to settle lawsuit by Texas AG Ken Paxton",
+      "orig_title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252822.html",
+      "zh_title": "当算力成为生息资产，国银金租盯上了AI产业的另一门生意"
+    },
+    {
+      "orig_title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252005.html",
+      "zh_title": "Anthropic要建一座黄金图书馆，装下人类几千年的知识"
+    },
+    {
+      "orig_title": "自免CD38，预期越来越高了",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252829.html",
+      "zh_title": "自免CD38，预期越来越高了"
+    },
+    {
+      "orig_title": "快手，把可灵送上“巨鹿之战”",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252917.html",
+      "zh_title": "快手，把可灵送上“巨鹿之战”"
+    },
+    {
+      "orig_title": "This year’s most embarrassing AI oopsies",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91659269/this-years-most-embarrassing-ai-oopsies",
+      "zh_title": "今年最尴尬的AI翻车事件"
+    },
+    {
+      "orig_title": "压力又一次给到了姚顺雨",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253215.html",
+      "zh_title": "压力又一次给到了姚顺雨"
+    },
+    {
+      "orig_title": "以妆养药，一家另类创新药企的生存实录",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252931.html",
+      "zh_title": "以妆养药，一家另类创新药企的生存实录"
+    },
+    {
+      "orig_title": "SK海力士掏出100亿美元，连基金名都还没公布",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253269.html",
+      "zh_title": "SK海力士掏出100亿美元，连基金名都还没公布"
+    },
+    {
+      "orig_title": "美光赚了472亿美元，股价却跌了",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253370.html",
+      "zh_title": "美光赚了472亿美元，股价却跌了"
+    },
+    {
+      "orig_title": "The career rise of Jensen Huang, Nvidia's founder and embattled face of the AI boom",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/jensen-huang",
+      "zh_title": "英伟达创始人、AI热潮中备受争议的代表人物黄仁勋的职业崛起之路"
+    },
+    {
+      "orig_title": "X's free users can now post long-form articles",
       "source": "Engadget",
       "category": "硬件",
-      "link": "https://www.engadget.com/2356172/roblox-will-pay-75-million-to-settle-lawsuit-by-texas-ag-ken-paxton/",
-      "zh_title": "Roblox将支付7500万美元和解得州总检察长肯·帕克斯顿提起的诉讼"
+      "link": "https://www.engadget.com/2356544/x-free-users-long-form-articles/",
+      "zh_title": "X的免费用户现在可以发布长文了"
     },
     {
-      "orig_title": "REPLAY: The Journey from 0 to 1, from Mosaic to Netscape [December 16, 2019]",
+      "orig_title": "REPLAY: Inside Apple Software Design [2019]",
       "source": "a16z podcast",
       "category": "AI 前沿",
-      "link": "https://a16z.simplecast.com/episodes/replay-the-journey-from-0-to-1-from-mosaic-to-netscape-december-16-2019-o3RfCG66",
-      "zh_title": "回放：从0到1的旅程，从Mosaic到Netscape［2019年12月16日］"
+      "link": "https://a16z.simplecast.com/episodes/replay-inside-apple-software-design-2019-jO_ntedM",
+      "zh_title": "回放：走进苹果软件设计[2019]"
     },
     {
-      "orig_title": "2026 was a great year for design documentaries",
+      "orig_title": "I'm an NYC poetry writer earning around $85,000 a year. Here is how I make it work.",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/poet-new-york-city-the-pay-check-2026-12",
+      "zh_title": "我是一名纽约诗歌写作者，年收入约8.5万美元。以下是我如何维持生计的。"
+    },
+    {
+      "orig_title": "This was the year Lego got art right",
       "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91647564/2026-best-design-documentaries-film-television",
-      "zh_title": "2026年是设计纪录片的大年"
+      "link": "https://www.fastcompany.com/91652163/this-was-the-year-lego-got-art-right",
+      "zh_title": "这一年，乐高终于把艺术做对了"
     },
     {
-      "orig_title": "7 ways AI actually changed work for the better in 2026",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91659330/7-ways-ai-actually-changed-work-for-the-better-in-2026",
-      "zh_title": "2026年AI切实改善工作的7种方式"
-    },
-    {
-      "orig_title": "How I take better bookmarks using Raindrop.io",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91662472/how-i-take-better-bookmarks-using-raindrop-io",
-      "zh_title": "我如何用Raindrop.io更好地管理书签"
-    },
-    {
-      "orig_title": "关于山鹰的剩余价值讨论",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528099",
-      "zh_title": "关于山鹰的剩余价值讨论"
-    },
-    {
-      "orig_title": "OpenAI resumes testing model that wrote poetry and held a wedding",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "zh_title": "OpenAI恢复测试曾写诗并举办婚礼的模型"
-    },
-    {
-      "orig_title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519330.html",
-      "zh_title": "芯、光、屏首次同步升级！海信E8T系列发布，“十年最强影游旗舰”登场"
-    },
-    {
-      "orig_title": "I built a live commentator for my kids' table hockey game",
-      "source": "Hacker News",
+      "orig_title": "My smoke alarm expired like a carton of milk—your holiday gadgets don’t have to",
+      "source": "Ars Technica - All content",
       "category": "工程与编程",
-      "link": "https://simedw.com/2026/12/23/tinyrink-ice-hockey/",
-      "zh_title": "我为孩子们的桌上冰球游戏做了一个实时解说员"
+      "link": "https://arstechnica.com/gadgets/2026/12/my-smoke-alarm-expired-like-a-carton-of-milk-your-holiday-gadgets-dont-have-to/",
+      "zh_title": "我的烟雾报警器像一盒牛奶一样过期了——你的节日小工具不必如此"
     },
     {
-      "orig_title": "前次募投未达预期又要押注机器人，瑞松科技拟再募资7.84亿",
+      "orig_title": "关联交易未披露、年报重大遗漏：天晟新材被罚940万，保壳与治理旧账难消",
       "source": "钛媒体",
       "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8251986.html",
-      "zh_title": "前次募投未达预期又要押注机器人，瑞松科技拟再募资7.84亿"
+      "link": "https://www.tmtpost.com/8253396.html",
+      "zh_title": "关联交易未披露、年报重大遗漏：天晟新材被罚940万，保壳与治理旧账难消"
     },
     {
-      "orig_title": "New technology can diagnose four deadly diseases in an hour with little blood",
+      "orig_title": "They went from jobs at major tech companies to building AI startups. Now comes the challenge of making money.",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/former-tech-workers-build-ai-startups-products-seek-customers-2026-12",
+      "zh_title": "他们从大型科技公司的工作转向创办AI初创企业，如今面临如何赚钱的挑战。"
+    },
+    {
+      "orig_title": "A V.92 software modem that connects to real modems, plus the BBS",
       "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/",
-      "zh_title": "新技术只需少量血液即可在一小时内诊断四种致命疾病"
+      "link": "https://github.com/D-Modem",
+      "zh_title": "一款能连接真实调制解调器的V.92软件调制解调器，外加BBS"
     },
     {
-      "orig_title": "AI is giving people an extreme case of future shock",
+      "orig_title": "Why some Big Tech workers are thinking twice about taking vacation time",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/tech-workers-take-less-pto-amid-layoffs-ai-2026-12",
+      "zh_title": "为什么一些大型科技公司的员工对休假三思而后行"
+    },
+    {
+      "orig_title": "Trump to Sign Chip Export Bill, Cuba 'Ready' for US Action, More",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-cuba-ready-for-us-action-more",
+      "zh_title": "特朗普将签署芯片出口法案，古巴“准备好”应对美国行动，更多消息"
+    },
+    {
+      "orig_title": "The unglamorous first jobs of famous CEOs, from flipping burgers at McDonald's to washing dishes",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/famous-ceos-first-jobs",
+      "zh_title": "著名CEO们不光彩的第一份工作，从麦当劳翻汉堡到洗碗"
+    },
+    {
+      "orig_title": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252894.html",
+      "zh_title": "罗振宇走进数据中心：中国辅助驾驶的下一轮竞争，拼的是看不见的底座"
+    },
+    {
+      "orig_title": "不卷基模的AI公司，凭什么留在牌桌上？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253063.html",
+      "zh_title": "不卷基模的AI公司，凭什么留在牌桌上？"
+    },
+    {
+      "orig_title": "Here’s what the real people portrayed in the new Sam Altman movie have said about it",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/real-people-artificial-film-sam-altman-mira-murati-brockman-said-2026-12",
+      "zh_title": "新山姆·奥特曼电影中真实人物原型对此有何评价"
+    },
+    {
+      "orig_title": "负债60亿，“中国优衣库”破产了",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8252775.html",
+      "zh_title": "负债60亿，“中国优衣库”破产了"
+    },
+    {
+      "orig_title": "网络安全就是 AI 的下一个算力",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/share/6516969.html",
+      "zh_title": "网络安全就是AI的下一个算力"
+    },
+    {
+      "orig_title": "Math students are flooding some elite grad schools, even as AI upends the field",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/math-ai-grad-school-enrollment-2026-12",
+      "zh_title": "数学专业学生正涌入一些精英研究生院，尽管AI正在颠覆这一领域"
+    },
+    {
+      "orig_title": "Finding a new job after 50 can feel impossible. Here's how these workers found a way forward.",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/job-search-after-50-career-change-strategies-2026-12",
+      "zh_title": "50岁后找新工作可能感觉不可能。以下是这些员工如何找到前进之路的。"
+    },
+    {
+      "orig_title": "Tiny trackers are unlocking the lives of insects",
       "source": "MIT Tech Review",
       "category": "AI 前沿",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "zh_title": "AI正让人们遭遇极端的未来冲击"
+      "link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
+      "zh_title": "微型追踪器正在揭开昆虫的生活"
     },
     {
-      "orig_title": "‘I watched the human get sucked out of the job’: The year the human in ‘HR’ came under attack—and what to do about it",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91661613/human-hr-under-attack-ai-amazon-automation-what-to-do-about-it",
-      "zh_title": "“我眼看着工作中的人性被抽走”：这一年，“人力资源”中的“人”遭受攻击——以及该如何应对"
-    },
-    {
-      "orig_title": "How our reality will fundamentally change with AI",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91662764/ai-reality-fundamentally-change",
-      "zh_title": "我们的现实将如何因AI而根本改变"
-    },
-    {
-      "orig_title": "How to watch the 2026 NFL Christmas games without cable",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2353155/how-to-watch-2026-nfl-christmas-day-games/",
-      "zh_title": "如何不装有线电视观看2026年NFL圣诞大战"
-    },
-    {
-      "orig_title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%",
-      "source": "量子位",
+      "orig_title": "Good Luck Proving a Frontier Model Has Seen an Eval",
+      "source": "LessWrong",
       "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519324.html",
-      "zh_title": "全球第一！国产AI打破新药结构预测天花板，首选成功率达82%"
+      "link": "https://www.lesswrong.com/posts/8qKC3JrkPXSN8cemz/good-luck-proving-a-frontier-model-has-seen-an-eval",
+      "zh_title": "要证明前沿模型见过某个评测，祝你好运"
     },
     {
-      "orig_title": "Tesla makes its first Cybercab delivery to an external customer",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2356143/tesla-first-cybercab-delivery-external-customer/",
-      "zh_title": "特斯拉首次向外部客户交付 Cybercab"
-    },
-    {
-      "orig_title": "The only abliterated AI model you'll ever need",
-      "source": "David Ondrej",
-      "category": "AI 前沿",
-      "link": "https://www.youtube.com/watch?v=Jis_xny300Y",
-      "zh_title": "你唯一需要的去审查 AI 模型"
-    },
-    {
-      "orig_title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后，自动还原系统",
-      "source": "小众软件",
+      "orig_title": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI 经营力”",
+      "source": "钛媒体",
       "category": "产品、设计与商业",
-      "link": "https://www.appinn.com/getutm-app/",
-      "zh_title": "还记得网吧还原卡吗？开源虚拟机 UTM，让 Mac 虚拟机关机后自动还原系统"
+      "link": "https://www.tmtpost.com/8252431.html",
+      "zh_title": "活动招募｜从CES看出海品牌新竞争：台上拼创新，台下拼“AI经营力”"
     },
     {
-      "orig_title": "腾讯混元 Hy4.1 flash 实测：比 DeepSeek 快四成，少烧一半 Token",
+      "orig_title": "播种与扎根：鸿蒙数字生态的生长逻辑",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516488.html",
-      "zh_title": "腾讯混元 Hy4.1 flash 实测：比 DeepSeek 快四成，少烧一半 Token"
+      "link": "https://www.woshipm.com/share/6517127.html",
+      "zh_title": "播种与扎根：鸿蒙数字生态的生长逻辑"
     },
     {
-      "orig_title": "让GPT翻完这一年的记录给我写了封信，我发现人与AI的关系彻底变了。",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516490.html",
-      "zh_title": "让 GPT 翻完这一年的记录给我写了封信，我发现人与 AI 的关系彻底变了。"
-    },
-    {
-      "orig_title": "WorkBuddy积分不够？我发现了每个月白嫖15万积分的野路子！",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516494.html",
-      "zh_title": "WorkBuddy 积分不够？我发现了每个月白嫖 15 万积分的野路子！"
-    },
-    {
-      "orig_title": "10 个真实任务实测 Hy4.1 flash，年底最让我惊喜的模型",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516499.html",
-      "zh_title": "10 个真实任务实测 Hy4.1 flash，年底最让我惊喜的模型"
-    },
-    {
-      "orig_title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516503.html",
-      "zh_title": "GPT-Ada 发布后，普通人花 200 美元买到顶级 AI 的时代结束了"
-    },
-    {
-      "orig_title": "为什么大多数 AI 工具留存都在掉，做音乐的 Suno 却留住了人？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/operate/6516486.html",
-      "zh_title": "为什么大多数 AI 工具留存都在掉，做音乐的 Suno 却留住了人？"
-    },
-    {
-      "orig_title": "如何让 AI 视频更具真实感？（附提示词生成器，拿走就能用）",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516510.html",
-      "zh_title": "如何让 AI 视频更具真实感？（附提示词生成器，拿走就能用）"
-    },
-    {
-      "orig_title": "品牌部里，草台班子就是最好的班子",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/share/6516525.html",
-      "zh_title": "品牌部里，草台班子就是最好的班子"
-    },
-    {
-      "orig_title": "元宝搜索登顶 AA 榜，腾讯摊牌了！",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516520.html",
-      "zh_title": "元宝搜索登顶 AA 榜，腾讯摊牌了！"
-    },
-    {
-      "orig_title": "Anthropic Agent Memory 拆解：Dreaming 机制到底怎么“做梦”？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516514.html",
-      "zh_title": "Anthropic Agent Memory 拆解：Dreaming 机制到底怎么“做梦”？"
-    },
-    {
-      "orig_title": "AI4S卷起主观能动性！北大系团队推出科研Personal Agent Fili，一路从论文追踪干到实验台",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519301.html",
-      "zh_title": "AI4S 卷起主观能动性！北大系团队推出科研 Personal Agent Fili，一路从论文追踪干到实验台"
-    },
-    {
-      "orig_title": "Elite Teams Are Built Through Elimination, Not Addition | Ep 1023",
-      "source": "Alex Hormozi",
-      "category": "产品、设计与商业",
-      "link": "https://pscrb.fm/rss/p/episode.flightcast.com/01MAJP2SY59MHC4QVQ2TW6Z1WE.mp3",
-      "zh_title": "精英团队靠淘汰而非扩充打造 | 第 1023 期"
-    },
-    {
-      "orig_title": "Microchip PIC32CM PL10 MCU Wins Two Honors at the 2026 EE Awards Asia",
-      "source": "EE Times",
-      "category": "硬件",
-      "link": "https://www.eetimes.com/microchip-pic32cm-pl10-mcu-wins-two-honors-at-the-2026-ee-awards-asia/",
-      "zh_title": "Microchip PIC32CM PL10 MCU 荣获 2026 年 EE Awards Asia 两项大奖"
-    },
-    {
-      "orig_title": "当大模型越来越强，具身智能创业公司还有什么机会？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/embodied/6516482.html",
-      "zh_title": "当大模型越来越强，具身智能创业公司还有什么机会？"
-    },
-    {
-      "orig_title": "AI漫剧制作全流程：超详细实操案例＋提示词模板，新手也能照着做",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6516435.html",
-      "zh_title": "AI 漫剧制作全流程：超详细实操案例＋提示词模板，新手也能照着做"
-    },
-    {
-      "orig_title": "我受够了鼠标在游戏中途没电，所以把电池电量百分比放到了任务栏上、屏幕右上角｜BatteryHub",
-      "source": "小众软件",
-      "category": "产品、设计与商业",
-      "link": "https://www.appinn.com/batteryhub/",
-      "zh_title": "我受够了鼠标在游戏中途没电，所以把电池电量百分比放到了任务栏上、屏幕右上角｜BatteryHub"
-    },
-    {
-      "orig_title": "突发，实锤闻泰至今未与荷兰就审计问题沟通",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528094",
-      "zh_title": "突发，实锤闻泰至今未与荷兰就审计问题沟通"
-    },
-    {
-      "orig_title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
-      "source": "Latent.Space",
-      "category": "AI 前沿",
-      "link": "https://latent.space/p/ainews-agent-oversight/",
-      "zh_title": "[AINews] OpenAI 的智能体监督（EIM-1）、Anthropic 与 Thinking Machines"
-    },
-    {
-      "orig_title": "马斯克改写Robotaxi游戏规则！特斯拉Cybercab开启个人车主交付",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519293.html",
-      "zh_title": "马斯克改写 Robotaxi 游戏规则！特斯拉 Cybercab 开启个人车主交付"
-    },
-    {
-      "orig_title": "老板想用AI降本增效，员工却觉得是来抢饭碗",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6514029.html",
-      "zh_title": "老板想用 AI 降本增效，员工却觉得是来抢饭碗"
-    },
-    {
-      "orig_title": "SpaceX says it throttled Ukraine's Starlink connection due to unauthorized drone use",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2356123/spacex-throttled-ukraine-starlink-connection-unauthorized-drone-use/",
-      "zh_title": "SpaceX 称因未经授权的无人机使用而限制了乌克兰的 Starlink 连接"
-    },
-    {
-      "orig_title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+      "orig_title": "C-Portify: USB-B to USB-C conversion kit",
       "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://wikimile.com/",
-      "zh_title": "Show HN：Wikimile——维基百科版的 Pokémon Go"
+      "link": "https://github.com/1c3d1v3r/C-Portify",
+      "zh_title": "C-Portify：USB-B转USB-C转换套件"
     },
     {
-      "orig_title": "Claude Code之父自曝已告别命令行",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519147.html",
-      "zh_title": "Claude Code 之父自曝已告别命令行"
-    },
-    {
-      "orig_title": "德国包装法注册号未下来，货被卡在清关和回款环节怎么办？",
-      "source": "白鲸出海",
+      "orig_title": "FDE 的赚钱误区看懂四层收入，别只盯着定制",
+      "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639647",
-      "zh_title": "德国包装法注册号未下来，货被卡在清关和回款环节怎么办？"
+      "link": "https://www.woshipm.com/ai/6514033.html",
+      "zh_title": "FDE的赚钱误区：看懂四层收入，别只盯着定制"
     },
     {
-      "orig_title": "美国站CCPA合规改造后，投放CPA涨了35%该怎么压？",
-      "source": "白鲸出海",
+      "orig_title": "5 tips to make better decisions, according to an economist",
+      "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639646",
-      "zh_title": "美国站 CCPA 合规改造后，投放 CPA 涨了 35% 该怎么压？"
+      "link": "https://www.fastcompany.com/91662766/5-tips-make-better-decisions-economist",
+      "zh_title": "经济学家给出的5个更好决策的建议"
     },
     {
-      "orig_title": "日本手游预约期素材本地化，怎么判断是文化不对还是买量太早？",
-      "source": "白鲸出海",
+      "orig_title": "当产品经理开始用 AI 写原型，产品、UI、开发该如何协作？",
+      "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639645",
-      "zh_title": "日本手游预约期素材本地化，怎么判断是文化不对还是买量太早？"
+      "link": "https://www.woshipm.com/share/6517006.html",
+      "zh_title": "当产品经理开始用AI写原型，产品、UI、开发该如何协作？"
     },
     {
-      "orig_title": "同一套素材在越南COD拒收率比泰国高8个点，是素材本地化没做对吗？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639644",
-      "zh_title": "同一套素材在越南 COD 拒收率比泰国高 8 个点，是素材本地化没做对吗？"
-    },
-    {
-      "orig_title": "Economic Development and the Production of Eminent Individuals",
-      "source": "Marginal REVOLUTION",
+      "orig_title": "This Week on The Analog Antiquarian",
+      "source": "filfre.net",
       "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html?utm_source=rss&utm_medium=rss&utm_campaign=economic-development-and-the-production-of-eminent-individuals",
-      "zh_title": "经济发展与杰出人物的产生"
+      "link": "https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian-2/",
+      "zh_title": "本周《模拟古物学家》"
     },
     {
-      "orig_title": "北美B2B SaaS冷启动，Google Ads的CPA已经到480美元该继续投吗？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639643",
-      "zh_title": "北美 B2B SaaS 冷启动，Google Ads 的 CPA 已经到 480 美元该继续投吗？"
-    },
-    {
-      "orig_title": "OpenAI算法专家具身创业，突破对齐范式，2个月实现跨本体泛化",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519232.html",
-      "zh_title": "OpenAI 算法专家具身创业，突破对齐范式，2 个月实现跨本体泛化"
-    },
-    {
-      "orig_title": "PSD2强验证下德国独立站掉单三成，该找谁配合？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639642",
-      "zh_title": "PSD2 强验证下德国独立站掉单三成，该找谁配合？"
-    },
-    {
-      "orig_title": "美国手游买量CPI两周涨了38%，6人小团队该怎么排投放节奏？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639641",
-      "zh_title": "美国手游买量 CPI 两周涨了 38%，6 人小团队该怎么排投放节奏？"
-    },
-    {
-      "orig_title": "谷歌亲自复盘Gemini上桌之路：拿到大结果我们做对了什么？",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519214.html",
-      "zh_title": "谷歌亲自复盘 Gemini 上桌之路：拿到大结果我们做对了什么？"
-    },
-    {
-      "orig_title": "低价转债送钱了",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528087",
-      "zh_title": "低价转债送钱了"
-    },
-    {
-      "orig_title": "中国经济稳健前行，为何有人不断砸转债？",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528086",
-      "zh_title": "中国经济稳健前行，为何有人不断砸转债？"
-    },
-    {
-      "orig_title": "阿联酋增值税登记后，素材里要不要直接标含税价？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639640",
-      "zh_title": "阿联酋增值税登记后，素材里要不要直接标含税价？"
-    },
-    {
-      "orig_title": "德国包装法注册卡住，导致投放CPA从9欧涨到14欧怎么办？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639639",
-      "zh_title": "德国包装法注册卡住，导致投放 CPA 从 9 欧涨到 14 欧怎么办？"
-    },
-    {
-      "orig_title": "Child Psychologist Dr Becky Kennedy: Are We Raising a Generation That's Too Soft?",
-      "source": "The Diary Of A CEO",
-      "category": "产品、设计与商业",
-      "link": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA30AGM3HB4YPP6H7N46AS7D.mp3",
-      "zh_title": "儿童心理学家贝基·肯尼迪博士：我们是否正在培养一代过于软弱的人？"
-    },
-    {
-      "orig_title": "Conduct in U.S. Labor Markets",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/conduct-in-u-s-labor-markets.html?utm_source=rss&utm_medium=rss&utm_campaign=conduct-in-u-s-labor-markets",
-      "zh_title": "美国劳动力市场中的行为表现"
-    },
-    {
-      "orig_title": "日本站客服外包后，个人情报保护法修订让我卡在哪一步？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639638",
-      "zh_title": "日本站客服外包后，个人信息保护法修订让我卡在哪一步？"
-    },
-    {
-      "orig_title": "只有一名后端，M-Pesa 收款对接如何排进上线档期？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639637",
-      "zh_title": "只有一名后端，M-Pesa 收款对接如何排进上线档期？"
-    },
-    {
-      "orig_title": "沙特清关时效波动大，跨境团队只有4人怎么排运营节奏？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639636",
-      "zh_title": "沙特清关时效波动大，跨境团队只有4人怎么排运营节奏？"
-    },
-    {
-      "orig_title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519165.html",
-      "zh_title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有"
-    },
-    {
-      "orig_title": "巴西独立站接Pix后转化涨了但CPA反而更高，问题出在哪？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639635",
-      "zh_title": "巴西独立站接入Pix后转化率上升但CPA反而更高，问题出在哪？"
-    },
-    {
-      "orig_title": "美客多墨西哥站入驻后，物流成本叠加投放CPA，利润还能保住吗？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639634",
-      "zh_title": "美客多墨西哥站入驻后，物流成本叠加投放CPA，利润还能保住吗？"
-    },
-    {
-      "orig_title": "Hugging Face CEO: Inside the OpenAI Hack, Selling to Nvidia & Fighting for Open Source",
-      "source": "All-In Podcast",
-      "category": "产品、设计与商业",
-      "link": "https://allinchamathjason.libsyn.com/hugging-face-ceo-inside-the-openai-hack-selling-to-nvidia-fighting-for-open-source",
-      "zh_title": "Hugging Face CEO：深入OpenAI黑客事件、向英伟达出售业务与为开源而战"
-    },
-    {
-      "orig_title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519077.html",
-      "zh_title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试"
-    },
-    {
-      "orig_title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
-      "zh_title": "IBM大型机：它如何运行以及为何得以存续（2023）"
-    },
-    {
-      "orig_title": "加拿大GST登记卡在税号审核，3人团队怎么排期不耽误旺季？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639633",
-      "zh_title": "加拿大GST登记卡在税号审核，3人团队怎么排期不耽误旺季？"
-    },
-    {
-      "orig_title": "宏图转债持有人，一起向监管提交建议，推动重整会商",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528075",
-      "zh_title": "宏图转债持有人，一起向监管提交建议，推动重整会商"
-    },
-    {
-      "orig_title": "哥伦比亚站点物流时效拖累投放，CPA涨到18美元该怎么取舍？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639632",
-      "zh_title": "哥伦比亚站点物流时效拖累投放，CPA涨到18美元该怎么取舍？"
-    },
-    {
-      "orig_title": "日本手游预约期买量成本暴涨，该先压投放还是先改预约奖励？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639631",
-      "zh_title": "日本手游预约期买量成本暴涨，该先压投放还是先改预约奖励？"
-    },
-    {
-      "orig_title": "巴西清关时效拉长到18天，5人小团队该如何重排补货节奏？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639630",
-      "zh_title": "巴西清关时效拉长到18天，5人小团队该如何重排补货节奏？"
-    },
-    {
-      "orig_title": "墨西哥独立站接分期付款后，素材里强调月供反而掉单怎么办？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639629",
-      "zh_title": "墨西哥独立站接入分期付款后，素材里强调月供反而掉单怎么办？"
-    },
-    {
-      "orig_title": "How to Fall in Love Better: A Field Guide to Enlightened Enchantment",
-      "source": "Brain Pickings",
-      "category": "观点与杂谈",
-      "link": "https://www.themarginalian.org/2026/12/23/love-enchantment/",
-      "zh_title": "如何更好地坠入爱河：开悟式魅惑的实地指南"
-    },
-    {
-      "orig_title": "每日赛博领鸡蛋（2026 圣诞特别版）12月24日",
+      "orig_title": "每日赛博领鸡蛋（2026 圣诞特别版）12月25日",
       "source": "小众软件",
       "category": "产品、设计与商业",
       "link": "https://www.appinn.com/eggs-christmas-2026/",
-      "zh_title": "每日赛博领鸡蛋（2026 圣诞特别版）12月24日"
+      "zh_title": "每日赛博领鸡蛋（2026 圣诞特别版）12月25日"
     },
     {
-      "orig_title": "美客多墨西哥入驻后物流仓配人手排期怎么安排？",
+      "orig_title": "AI互动内容平台Kiwoo，让抖音小红书热门特效走向实时交互",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6516989.html",
+      "zh_title": "AI 互动内容平台 Kiwoo，让抖音、小红书热门特效走向实时交互"
+    },
+    {
+      "orig_title": "老牌磁盘空间分析工具 WizTree，14年后终于凑齐了 Windows、macOS 和 Linux 版本",
+      "source": "小众软件",
+      "category": "产品、设计与商业",
+      "link": "https://www.appinn.com/wiztree-26/",
+      "zh_title": "老牌磁盘空间分析工具 WizTree，14 年后终于凑齐了 Windows、macOS 和 Linux 版本"
+    },
+    {
+      "orig_title": "创业会遇到的8大问题！",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/share/6516981.html",
+      "zh_title": "创业会遇到的 8 大问题！"
+    },
+    {
+      "orig_title": "苏州这家公司做了款帮年轻人回恋爱消息的 AI 键盘，单月流水达到 76 万美元",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/chuangye/6516987.html",
+      "zh_title": "苏州这家公司做了一款帮年轻人回恋爱消息的 AI 键盘，单月流水达到 76 万美元"
+    },
+    {
+      "orig_title": "Socializing p(doom) and privatizing p(god)",
+      "source": "LessWrong",
+      "category": "AI 前沿",
+      "link": "https://www.lesswrong.com/posts/d5RJD3h3kCQghXjSz/socializing-p-doom-and-privatizing-p-god",
+      "zh_title": "让 p(doom) 走向社会化，让 p(god) 走向私有化"
+    },
+    {
+      "orig_title": "南非独立站支付页素材本地化后拒付率反升，问题出在哪？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639628",
-      "zh_title": "美客多墨西哥入驻后物流仓配人手排期怎么安排？"
+      "link": "https://www.baijing.cn/question/639669",
+      "zh_title": "南非独立站支付页素材本地化后拒付率反升，问题出在哪？"
     },
     {
-      "orig_title": "A surgery could help prosthetics feel like a natural extension of the body",
+      "orig_title": "小红书自研 Agent Harness 实践：把复杂 C 端业务稳稳落地",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6517057.html",
+      "zh_title": "小红书自研 Agent Harness 实践：把复杂 C 端业务稳稳落地"
+    },
+    {
+      "orig_title": "腾讯云联合MiniMax完成20余项沙箱优化，为大模型强化学习提速",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519501.html",
+      "zh_title": "腾讯云联合 MiniMax 完成 20 余项沙箱优化，为大模型强化学习提速"
+    },
+    {
+      "orig_title": "Intro to Modeling RSI, Part 1: Rising Effort, Falling Productivity",
+      "source": "LessWrong",
+      "category": "AI 前沿",
+      "link": "https://www.lesswrong.com/posts/uArHfNkLidZPihM25/intro-to-modeling-rsi-part-1-rising-effort-falling",
+      "zh_title": "RSI 建模入门，第 1 部分：投入上升，产出下降"
+    },
+    {
+      "orig_title": "Meta 广告新规后，北美独立站社媒投放转化率腰斩怎么办？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639668",
+      "zh_title": "Meta 广告新规后，北美独立站社媒投放转化率腰斩怎么办？"
+    },
+    {
+      "orig_title": "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519486.html",
+      "zh_title": "卡帕西遭 Hermes 主创怒怼！Anthropic 被曝限制员工参与开放 AI 研究"
+    },
+    {
+      "orig_title": "用免费 DeepSeek/豆包写出“人话汇报”的 3 步法（附提示词模板）",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6516973.html",
+      "zh_title": "用免费 DeepSeek/豆包写出“人话汇报”的 3 步法（附提示词模板）"
+    },
+    {
+      "orig_title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519467.html",
+      "zh_title": "谁也没想到，最懂中国企业安全的数字员工，竟被中国联通搞出来了"
+    },
+    {
+      "orig_title": "多数付费社群一定会死掉",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/share/6516979.html",
+      "zh_title": "多数付费社群一定会死掉"
+    },
+    {
+      "orig_title": "压力又一次给到了姚顺雨",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/it/6516956.html",
+      "zh_title": "压力又一次给到了姚顺雨"
+    },
+    {
+      "orig_title": "手把手教你用WorkBuddy+ima，打造「自进化」个人知识库！（建议收藏）",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6516971.html",
+      "zh_title": "手把手教你用 WorkBuddy+ima，打造「自进化」个人知识库！（建议收藏）"
+    },
+    {
+      "orig_title": "大导演，一定喜欢商汤Seko的视频白模预演",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6516966.html",
+      "zh_title": "大导演，一定喜欢商汤 Seko 的视频白模预演"
+    },
+    {
+      "orig_title": "尼日利亚买量CPA从0.35美元涨到1.1美元，非洲渠道怎么选？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639667",
+      "zh_title": "尼日利亚买量 CPA 从 0.35 美元涨到 1.1 美元，非洲渠道怎么选？"
+    },
+    {
+      "orig_title": "增长最快的科技公司，都在同时把自己做成一家媒体帝国",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/chuangye/6516960.html",
+      "zh_title": "增长最快的科技公司，都在同时把自己打造成媒体帝国"
+    },
+    {
+      "orig_title": "做TOB别太相信客户的痛点",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6516954.html",
+      "zh_title": "做TOB别太相信客户的痛点"
+    },
+    {
+      "orig_title": "德国法国EPR注册后，本地化素材接受度为何差这么多？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639666",
+      "zh_title": "德国法国EPR注册后，本地化素材接受度为何差这么多？"
+    },
+    {
+      "orig_title": "越南店保证金规则说明素材，为什么本地用户不买账？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639665",
+      "zh_title": "越南店保证金规则说明素材，为什么本地用户不买账？"
+    },
+    {
+      "orig_title": "宏图转债小额刚兑的可能性有多大？",
+      "source": "集思录",
+      "category": "产品、设计与商业",
+      "link": "https://www.jisilu.cn/question/528129",
+      "zh_title": "宏图转债小额刚兑的可能性有多大？"
+    },
+    {
+      "orig_title": "罕见，马斯克刚收购了一家德国公司",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519455.html",
+      "zh_title": "罕见，马斯克刚收购了一家德国公司"
+    },
+    {
+      "orig_title": "Flipkart新规要求GST和品类资质更新后，我们印度站还能继续上架吗？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639664",
+      "zh_title": "Flipkart新规要求GST和品类资质更新后，我们印度站还能继续上架吗？"
+    },
+    {
+      "orig_title": "AI as Normal Technology: When Does Complexity Prevent Extreme Outcomes?",
+      "source": "LessWrong",
+      "category": "AI 前沿",
+      "link": "https://www.lesswrong.com/posts/WXjCfjpfcGRZ5sjJQ/ai-as-normal-technology-when-does-complexity-prevent-extreme",
+      "zh_title": "AI作为常规技术：复杂性何时会阻止极端结果？"
+    },
+    {
+      "orig_title": "非洲买量素材产能跟不上，小团队该怎么排期？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639663",
+      "zh_title": "非洲买量素材产能跟不上，小团队该怎么排期？"
+    },
+    {
+      "orig_title": "紧急！ZeroTier 官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络",
+      "source": "小众软件",
+      "category": "产品、设计与商业",
+      "link": "https://www.appinn.com/zerotier-security-breach-2026/",
+      "zh_title": "紧急！ZeroTier官方遭黑客入侵，控制器密钥可能泄露，官方建议用户重建网络"
+    },
+    {
+      "orig_title": "Coupang 韩国站审核卡了 11 天，广告预算还该不该继续烧？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639662",
+      "zh_title": "Coupang韩国站审核卡了11天，广告预算还该不该继续烧？"
+    },
+    {
+      "orig_title": "泰国买量CPI涨到18泰铢，3人小团队怎么排投放节奏？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639661",
+      "zh_title": "泰国买量CPI涨到18泰铢，3人小团队怎么排投放节奏？"
+    },
+    {
+      "orig_title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519436.html",
+      "zh_title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代"
+    },
+    {
+      "orig_title": "Merry Christmas!",
+      "source": "Marginal REVOLUTION",
+      "category": "观点与杂谈",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/merry-christmas-18.html?utm_source=rss&utm_medium=rss&utm_campaign=merry-christmas-18",
+      "zh_title": "圣诞快乐！"
+    },
+    {
+      "orig_title": "Most Replayed Moment: How Will AI Influence Religion and Purpose? Wes Huff",
+      "source": "The Diary Of A CEO",
+      "category": "产品、设计与商业",
+      "link": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01M4BHXQ0DXR7250VX4DMFHZY9.mp3",
+      "zh_title": "最多回放时刻：AI将如何影响宗教与人生意义？Wes Huff"
+    },
+    {
+      "orig_title": "阿联酋斋月营销素材过审变严，品牌投放卡在哪一步？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639660",
+      "zh_title": "阿联酋斋月营销素材过审变严，品牌投放卡在哪一步？"
+    },
+    {
+      "orig_title": "巴西市场用Pix收款，备货和退货的资金节奏怎么配？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639659",
+      "zh_title": "巴西市场用Pix收款，备货和退货的资金节奏怎么配？"
+    },
+    {
+      "orig_title": "Trump Says He Will Sign Chip Export Control Bill",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/newsletters/2026-12-25/trump-says-he-will-sign-chip-export-control-bill",
+      "zh_title": "特朗普称将签署芯片出口管制法案"
+    },
+    {
+      "orig_title": "孟加拉站物流时效拖慢投放，CPA 涨到 11 美元还值得继续加预算吗？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639658",
+      "zh_title": "孟加拉站物流时效拖慢投放，CPA涨到11美元还值得继续加预算吗？"
+    },
+    {
+      "orig_title": "北美短剧投放CPA从8美元涨到21美元，是素材问题还是平台问题？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639657",
+      "zh_title": "北美短剧投放CPA从8美元涨到21美元，是素材问题还是平台问题？"
+    },
+    {
+      "orig_title": "A proposal for a new KDE design system",
       "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://www.statnews.com/2026/12/23/muscle-surgery-prosthetic-limb-embodiment-hugh-herr-mit-lab/",
-      "zh_title": "一项手术或能让假肢感觉像身体的自然延伸"
+      "link": "https://thelibre.news/a-proposal-for-a-new-kde-styling-system/",
+      "zh_title": "新KDE设计系统提案"
     },
     {
-      "orig_title": "Datasette Edit (Datasette Advent Day 23)",
+      "orig_title": "非洲假发选品该押短卷还是长直？先卡在物流时效和回款上",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639656",
+      "zh_title": "非洲假发选品该押短卷还是长直？先卡在物流时效和回款上"
+    },
+    {
+      "orig_title": "Hi, my first post here",
+      "source": "LessWrong",
+      "category": "AI 前沿",
+      "link": "https://www.lesswrong.com/posts/Ls9Sbm2CaivwMPuZ2/hi-my-first-post-here",
+      "zh_title": "大家好，这是我的第一篇帖子"
+    },
+    {
+      "orig_title": "Trump Will Sign Chip Bill, Ukraine to Receive Interceptors, More",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-will-sign-chip-bill-ukraine-to-receive-interceptors-more",
+      "zh_title": "特朗普将签署芯片法案，乌克兰将获得拦截弹，更多消息"
+    },
+    {
+      "orig_title": "准备去参加1月份闻泰的股东大会",
+      "source": "集思录",
+      "category": "产品、设计与商业",
+      "link": "https://www.jisilu.cn/question/528121",
+      "zh_title": "准备去参加1月份闻泰的股东大会"
+    },
+    {
+      "orig_title": "北美站广告CPC涨了四成，是不是该先压竞价保回款？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639655",
+      "zh_title": "北美站广告CPC涨了四成，是不是该先压竞价保回款？"
+    },
+    {
+      "orig_title": "通裕转债跌破债底",
+      "source": "集思录",
+      "category": "产品、设计与商业",
+      "link": "https://www.jisilu.cn/question/528120",
+      "zh_title": "通裕转债跌破债底"
+    },
+    {
+      "orig_title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519396.html",
+      "zh_title": "范式智能PhanthyMotus接入4B端侧Planner Phai-E1，官方称无网环境可逼近GPT-6.3 Astra级机器人规划"
+    },
+    {
+      "orig_title": "Hosting My Own Comments",
+      "source": "LessWrong",
+      "category": "AI 前沿",
+      "link": "https://www.lesswrong.com/posts/MPvPeqWFAaet93Hmr/hosting-my-own-comments",
+      "zh_title": "自建评论系统"
+    },
+    {
+      "orig_title": "Trump to Sign Chip Bill, Ukraine to Get Patriot Missiles, More",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-bill-ukraine-to-get-patriot-missiles-more",
+      "zh_title": "特朗普将签署芯片法案，乌克兰将获得爱国者导弹，更多消息"
+    },
+    {
+      "orig_title": "美国短剧投流CPA从12美元涨到31美元，是素材问题还是竞价变了？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639654",
+      "zh_title": "美国短剧投流CPA从12美元涨到31美元，是素材问题还是竞价变了？"
+    },
+    {
+      "orig_title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519374.html",
+      "zh_title": "语音Coding爽飞！豆包输入法超进化：免跳转、支持中英混打、工位“气声”也能识别"
+    },
+    {
+      "orig_title": "The insane progress of AI",
+      "source": "AI Search",
+      "category": "AI 前沿",
+      "link": "https://www.youtube.com/watch?v=gnu19oapAd4",
+      "zh_title": "AI的疯狂进展"
+    },
+    {
+      "orig_title": "菲律宾独立站接本地支付后CPA反而涨了40%，该不该继续加码？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639653",
+      "zh_title": "菲律宾独立站接本地支付后CPA反而涨了40%，该不该继续加码？"
+    },
+    {
+      "orig_title": "韩国网红报价从300万涨到800万韩元，CPA却翻倍，该继续投还是换渠道？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639652",
+      "zh_title": "韩国网红报价从300万涨到800万韩元，CPA却翻倍，该继续投还是换渠道？"
+    },
+    {
+      "orig_title": "Trump to Sign Chip Export Bill, Ukraine to Get Interceptors Soon",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/audio/2026-12-25/trump-to-sign-chip-export-bill-ukraine-to-get-interceptors-soon",
+      "zh_title": "特朗普将签署芯片出口法案，乌克兰将很快获得拦截弹"
+    },
+    {
+      "orig_title": "韩语短剧素材上线后付费率跌了四成，本地化到底该改到哪一层？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639651",
+      "zh_title": "韩语短剧素材上线后付费率跌了四成，本地化到底该改到哪一层？"
+    },
+    {
+      "orig_title": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
+      "source": "Bloomberg Business",
+      "category": "产品、设计与商业",
+      "link": "https://www.bloomberg.com/news/features/2026-12-25/masayoshi-son-s-500-billion-ohio-data-center-bet-tested-by-sb-energy-ipo-pause",
+      "zh_title": "孙正义5000亿美元俄亥俄州数据中心押注因SB Energy IPO暂停而受考验"
+    },
+    {
+      "orig_title": "哥伦比亚物流时效拖垮投放，CPA从8美元涨到23美元怎么办？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639650",
+      "zh_title": "哥伦比亚物流时效拖垮投放，CPA从8美元涨到23美元怎么办？"
+    },
+    {
+      "orig_title": "What Can AI Learn From Biological Intelligence?",
+      "source": "Artificial Intelligence Made Simple",
+      "category": "AI 前沿",
+      "link": "https://www.artificialintelligencemadesimple.com/p/what-can-ai-learn-from-biological",
+      "zh_title": "AI能从生物智能中学到什么？"
+    },
+    {
+      "orig_title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519354.html",
+      "zh_title": "OpenAI曝光AI婚礼内幕！写中文情书，办仙侠婚礼，首席科学家也去搂席了"
+    },
+    {
+      "orig_title": "科技爱好者周刊（第 425 期）：数学末日",
+      "source": "阮一峰的网络日志",
+      "category": "工程与编程",
+      "link": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+      "zh_title": "科技爱好者周刊（第 425 期）：数学末日"
+    },
+    {
+      "orig_title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
       "source": "simonwillison.net",
       "category": "AI 前沿",
-      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-      "zh_title": "Datasette 编辑（Datasette 降临节日历第 23 天）"
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "zh_title": "在 dbshare.town 上与他人共享 SQLite 数据库（Datasette 降临节日历第 24 天）"
     },
     {
-      "orig_title": "The hard problem of consciousness doesn't correlate with anything",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
-      "zh_title": "意识的难问题与任何事物都不相关"
-    },
-    {
-      "orig_title": "In Memoriam: Our top 12 Clint Eastwood films",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-      "zh_title": "纪念：我们最喜爱的 12 部克林特·伊斯特伍德电影"
-    },
-    {
-      "orig_title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
-      "source": "EE Times",
-      "category": "硬件",
-      "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
-      "zh_title": "西门子通过收购 Breker 应对芯片制造商自研验证负担"
-    },
-    {
-      "orig_title": "Clint Eastwood Dies at 96",
-      "source": "daringfireball.net",
-      "category": "产品、设计与商业",
-      "link": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
-      "zh_title": "克林特·伊斯特伍德去世，享年 96 岁"
-    },
-    {
-      "orig_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "orig_title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "source": "TechCrunch",
       "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "zh_title": "萨姆·奥尔特曼提议设立新的联邦机构，称 AI 安全“需要联邦政府的关注”"
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "zh_title": "为 OpenAI 的反资本主义诗人 AI 智能体辩护"
     },
     {
-      "orig_title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "zh_title": "SpaceX 称其故意在乌克兰放慢星链速度“以防止滥用”"
-    },
-    {
-      "orig_title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-      "source": "The Verge",
-      "category": "AI 前沿",
-      "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-      "zh_title": "特斯拉向私人买家交付首辆无方向盘 Cybercab"
-    },
-    {
-      "orig_title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-      "zh_title": "面对国会质询，SpaceX 详述其在乌克兰对星链的限制"
-    },
-    {
-      "orig_title": "Ways you can improve your Google search results",
+      "orig_title": "4 new Tesla models making their debut in 2027",
       "source": "Engadget",
       "category": "硬件",
-      "link": "https://www.engadget.com/2349483/google-search-tricks-to-improve-results/",
-      "zh_title": "改善谷歌搜索结果的方法"
+      "link": "https://www.engadget.com/2356089/tesla-new-models-debut-2027/",
+      "zh_title": "2027 年将首次亮相的 4 款特斯拉新车型"
     },
     {
-      "orig_title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
-      "zh_title": "几十年来，他一直在疏通墨西哥城的下水道。没人愿意接替他"
-    },
-    {
-      "orig_title": "Show HN: Say Sans – see how English sounds",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://adam.am/saysans/",
-      "zh_title": "Show HN：Say Sans——看看英语听起来是什么样"
-    },
-    {
-      "orig_title": "The market is pricing AI for drug discovery",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-market-is-pricing-ai-for-drug-discovery.html?utm_source=rss&utm_medium=rss&utm_campaign=the-market-is-pricing-ai-for-drug-discovery",
-      "zh_title": "市场正在为药物发现领域的 AI 定价"
-    },
-    {
-      "orig_title": "LG is updating the webOS home screen for 2027",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2355770/lg-is-updating-the-webos-home-screen-for-2027/",
-      "zh_title": "LG 正在为 2027 年更新 webOS 主屏幕"
-    },
-    {
-      "orig_title": "Tesla delivers its first Cybercab to a private customer",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
-      "zh_title": "特斯拉向私人客户交付首辆 Cybercab"
-    },
-    {
-      "orig_title": "Open-source AI backers are organizing for a Washington fight",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "zh_title": "开源 AI 支持者正在组织起来，准备在华盛顿展开一场斗争"
-    },
-    {
-      "orig_title": "🏴 Collective AI Gets Closer",
-      "source": "Bankless",
+      "orig_title": "Pizza Hut has delivered its promise to close hundreds of stores this year: Here’s the updated grim tally",
+      "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.bankless.com/read/can-crypto-collectively-own-intelligence-newsletter",
-      "zh_title": "🏴 集体 AI 越来越近了"
+      "link": "https://www.fastcompany.com/91663743/pizza-hut-store-closures-list-updated-2026-franchise-disclosure",
+      "zh_title": "必胜客兑现了今年关闭数百家门店的承诺：以下是更新后的惨淡数字"
     },
     {
-      "orig_title": "One of the most intricate planetary missions ever stung by its own complexity",
+      "orig_title": "The most underpriced infrastructure bet of the decade",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91663170/the-most-underpriced-infrastructure-bet-of-the-decade",
+      "zh_title": "十年来最被低估的基础设施押注"
+    },
+    {
+      "orig_title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+      "source": "Latent.Space",
+      "category": "AI 前沿",
+      "link": "https://latent.space/p/greptile/",
+      "zh_title": "人类代码审查之死？——Greptile 首席执行官 Daksh Gupta"
+    },
+    {
+      "orig_title": "The next cyberattack may target your HVAC, elevators, or worse. These 3 steps close the gap",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91662928/next-cyberattack-may-target-your-hvac-elevators-worse-3-steps-close-gap",
+      "zh_title": "下一次网络攻击可能瞄准你的暖通空调、电梯，甚至更糟。这三步可弥合差距"
+    },
+    {
+      "orig_title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
       "source": "Ars Technica - All content",
       "category": "工程与编程",
-      "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-      "zh_title": "史上最复杂的行星任务之一，被自身的复杂性所困扰"
+      "link": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+      "zh_title": "与《动物怪咖》一起庆祝大自然中狂野古怪的生物"
     },
     {
-      "orig_title": "Inside Anthropic, AI agents run the show and humans try to catch up",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
-      "zh_title": "走进 Anthropic：AI 智能体主导一切，人类努力追赶"
-    },
-    {
-      "orig_title": "4 boring things I automate with AI #ad",
-      "source": "Coding With Lewis",
-      "category": "工程与编程",
-      "link": "https://www.youtube.com/shorts/dsYsX2FY63w",
-      "zh_title": "我用 AI 自动化的 4 件无聊事 #广告"
-    },
-    {
-      "orig_title": "\"Avoid Americanisms\": Drowning in AI complaints, UK judge suggests better prompts",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
-      "zh_title": "“避免美式英语”：英国法官被 AI 投诉淹没，建议改进提示词"
-    },
-    {
-      "orig_title": "Draft Proposal Would Put Solana Validator Locations Onchain",
-      "source": "Bankless",
-      "category": "产品、设计与商业",
-      "link": "https://www.bankless.com/read/news/draft-proposal-would-put-solana-validator-locations-onchain",
-      "zh_title": "草案提案拟将 Solana 验证节点位置上链"
-    },
-    {
-      "orig_title": "Aave V4 Deposits Hit a Record $2.5B",
-      "source": "Bankless",
-      "category": "产品、设计与商业",
-      "link": "https://www.bankless.com/read/news/aave-v4-deposits-hit-a-record-2-5b",
-      "zh_title": "Aave V4 存款额创下 25 亿美元纪录"
-    },
-    {
-      "orig_title": "Netflix just dropped an action-packed trailer for season two of 3 Body Problem",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2355619/netflix-just-dropped-an-action-packed-trailer-for-season-two-of-3-body-problem/",
-      "zh_title": "Netflix 刚刚发布了《三体》第二季动作场面密集的预告片"
-    },
-    {
-      "orig_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "zh_title": "Palo Alto Networks 将收购 Terra Security，以应对 AI 安全威胁"
-    },
-    {
-      "orig_title": "Wednesday links: limits and expectations",
+      "orig_title": "Thursday links: depleting human expertise",
       "source": "Abnormal Returns",
       "category": "产品、设计与商业",
-      "link": "https://abnormalreturns.com/2026/12/23/wednesday-links-limits-and-expectations/",
-      "zh_title": "周三链接：限制与期望"
+      "link": "https://abnormalreturns.com/2026/12/24/thursday-links-depleting-human-expertise/",
+      "zh_title": "周四链接：人类专业知识的枯竭"
     },
     {
-      "orig_title": "Two iPhones, One Phone Number",
-      "source": "MacSparky",
+      "orig_title": "The Best AI Large Language Models of 2026",
+      "source": "Decrypt",
       "category": "产品、设计与商业",
-      "link": "https://www.macsparky.com/blog/2026/12/two-iphones-one-phone-number/",
-      "zh_title": "两部 iPhone，一个电话号码"
+      "link": "https://decrypt.co/385403/best-ai-large-language-models-2026",
+      "zh_title": "2026 年最佳 AI 大语言模型"
     },
     {
-      "orig_title": "Hundreds of papers include randomly generated data",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
-      "zh_title": "数百篇论文包含随机生成的数据"
+      "orig_title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+      "source": "The Verge",
+      "category": "AI 前沿",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+      "zh_title": "Rabbit R1 通过 OS3 软件大改版迎来“重生”"
     },
     {
-      "orig_title": "Which Android streaming box is the most similar to the Apple TV 4K?",
+      "orig_title": "Are AI agents handling your personal finances? Here’s what security experts want you to know",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91663643/ai-agents-handling-your-personal-finances-heres-what-security-experts-want-you-know",
+      "zh_title": "AI 智能体在管理你的个人财务吗？以下是安全专家希望你了解的事"
+    },
+    {
+      "orig_title": "4 downsides of using solar thermal energy you should know about",
       "source": "Engadget",
       "category": "硬件",
-      "link": "https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/",
-      "zh_title": "哪款 Android 流媒体盒子最像 Apple TV 4K？"
+      "link": "https://www.engadget.com/2349952/downsides-of-using-solar-thermal-energy/",
+      "zh_title": "你应该了解的太阳能热利用的 4 个缺点"
     },
     {
-      "orig_title": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/",
-      "zh_title": "预计 2027 年芯片短缺将加剧，特朗普警告“大规模贸易战”"
+      "orig_title": "Get Out of Your Culture’s Head",
+      "source": "Overcoming Bias",
+      "category": "观点与杂谈",
+      "link": "https://www.overcomingbias.com/p/get-out-of-your-cultures-head",
+      "zh_title": "走出你所在文化的思维定式"
     },
     {
-      "orig_title": "Roku's home screen is recommending Fox apps following acquisition",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/",
-      "zh_title": "收购完成后，Roku 主屏幕开始推荐 Fox 应用"
+      "orig_title": "What Do You Want to Build This Holiday?",
+      "source": "EE Times",
+      "category": "硬件",
+      "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+      "zh_title": "这个假期你想构建什么？"
     },
     {
-      "orig_title": "Shellvetica",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://eieio.games/shellvetica/",
-      "zh_title": "Shellvetica"
-    },
-    {
-      "orig_title": "The problem with crop-based jet fuel",
-      "source": "MIT Tech Review",
-      "category": "AI 前沿",
-      "link": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
-      "zh_title": "以作物为原料的航空燃料存在的问题"
-    },
-    {
-      "orig_title": "See the data behind our investigation of deaths at the border",
-      "source": "MIT Tech Review",
-      "category": "AI 前沿",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "zh_title": "查看我们边境死亡调查背后的数据"
-    },
-    {
-      "orig_title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "source": "MIT Tech Review",
-      "category": "AI 前沿",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "zh_title": "联邦监控视频可能揭示边境死亡的真相，但当地调查人员看不到"
-    },
-    {
-      "orig_title": "PowerPhotos 3.6 Opens Your Photos Library to AI Agents",
-      "source": "MacSparky",
+      "orig_title": "What does ‘vorp’ mean? Inside the internet’s latest nonsense word",
+      "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.macsparky.com/blog/2026/12/powerphotos-3-6-opens-your-photos-library-to-ai-agents/",
-      "zh_title": "PowerPhotos 3.6 向 AI 智能体开放你的照片图库"
+      "link": "https://www.fastcompany.com/91657877/what-does-vorp-mean-inside-the-internets-latest-nonsense-word",
+      "zh_title": "“vorp”是什么意思？揭秘互联网最新的无意义词汇"
     },
     {
-      "orig_title": "Wednesday assorted links",
+      "orig_title": "6 AI terms you’ll need to know in 2027",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91659952/6-ai-terms-to-know-in-2027",
+      "zh_title": "2027 年你需要了解的 6 个 AI 术语"
+    },
+    {
+      "orig_title": "Thursday assorted links",
       "source": "Marginal REVOLUTION",
       "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html?utm_source=rss&utm_medium=rss&utm_campaign=wednesday-assorted-links-585",
-      "zh_title": "周三杂项链接"
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/thursday-assorted-links-583.html?utm_source=rss&utm_medium=rss&utm_campaign=thursday-assorted-links-583",
+      "zh_title": "周四杂项链接"
     },
     {
-      "orig_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "orig_title": "You can make 6 figures with these skilled blue-collar jobs—and the highest-paying one is sorely needed",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91663648/six-figure-jobs-without-college-degree-highest-paying-trade-in-demand",
+      "zh_title": "凭借这些技术型蓝领工作，你可以赚到六位数——而其中薪酬最高的岗位正严重缺人"
+    },
+    {
+      "orig_title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
       "source": "TechCrunch",
       "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "zh_title": "Cloudflare 报告称，随着 AI 黑客攻击兴起，12 月网络攻击响应呼叫量激增 3000%"
+      "link": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "zh_title": "Maven Pet 追踪你爱犬的生命体征，让你能借助 AI 细细分析"
     },
     {
-      "orig_title": "The 2026 Hater's Guide To The AI Bubble",
-      "source": "wheresyoured.at",
-      "category": "产品、设计与商业",
-      "link": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/",
-      "zh_title": "2026 年 AI 泡沫厌恶者指南"
-    },
-    {
-      "orig_title": "That AI wearable you don't like just got worse (again)",
+      "orig_title": "Singapore plans charges against Megaspeed",
       "source": "Engadget",
       "category": "硬件",
-      "link": "https://www.engadget.com/2355367/that-ai-wearable-you-dont-like-just-got-worse-again/",
-      "zh_title": "你不喜欢的那款AI可穿戴设备又变得更糟了（再次）"
+      "link": "https://www.engadget.com/2356265/singapore-plans-charges-against-megaspeed/",
+      "zh_title": "新加坡计划对 Megaspeed 提出指控"
     },
     {
-      "orig_title": "The 2026 Hater's Guide To The AI Bubble [Ad-Free]",
-      "source": "wheresyoured.at",
+      "orig_title": "Why tech made us feel insane this year",
+      "source": "TechCrunch",
+      "category": "AI 前沿",
+      "link": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "zh_title": "为什么科技今年让我们感到疯狂"
+    },
+    {
+      "orig_title": "2027 could be the year that the FDA approves the first psychedelic drug for depression",
+      "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/",
-      "zh_title": "2026年AI泡沫仇恨者指南[无广告]"
-    },
-    {
-      "orig_title": "US AI regulations, from principles to (a lack of) actions",
-      "source": "Ars Technica - All content",
-      "category": "工程与编程",
-      "link": "https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/",
-      "zh_title": "美国AI监管：从原则到（缺乏）行动"
-    },
-    {
-      "orig_title": "This $99 'phone' comes with six apps and lets you vibe code the rest",
-      "source": "Engadget",
-      "category": "硬件",
-      "link": "https://www.engadget.com/2355340/this-99-phone-comes-with-six-apps-and-lets-you-vibe-code-the-rest/",
-      "zh_title": "这款99美元的“手机”自带六个应用，其余应用可凭感觉编程"
+      "link": "https://www.fastcompany.com/91663650/2027-could-be-the-year-that-the-fda-approves-the-first-psychedelic-drug-for-depression",
+      "zh_title": "2027 年可能是 FDA 批准首款用于治疗抑郁症的迷幻药物的一年"
     }
   ],
   "filtered": [
     {
-      "orig_title": "🏴 Crypto's Bests of 2026",
-      "source": "Bankless",
-      "reason": "纯币圈，已按编辑规则滤掉"
-    },
-    {
-      "orig_title": "Crypto’s Bests of 2026",
-      "source": "Bankless",
-      "reason": "纯币圈，已按编辑规则滤掉"
-    },
-    {
-      "orig_title": "Can Crypto Collectively Own Intelligence?",
-      "source": "Bankless",
-      "reason": "纯币圈，已按编辑规则滤掉"
-    },
-    {
-      "orig_title": "The Year in Ethereum 2026: A Smaller 'Ship of Theseus' Races Quantum and AI Threats",
-      "source": "Decrypt",
-      "reason": "纯币圈，已按编辑规则滤掉"
-    },
-    {
-      "orig_title": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+      "orig_title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
       "source": "Decrypt",
       "reason": "纯币圈，已按编辑规则滤掉"
     }
