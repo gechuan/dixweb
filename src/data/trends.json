@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月27日 21:36",
+  "updatedAt": "2026年12月28日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,24 +9,24 @@
       "items": [
         {
           "id": "huggingface:2612.41291",
-          "title": "3DGameAgentBench：在需求变化中评估编程智能体",
-          "summary": "该基准追踪65款浏览器3D游戏、529条用户请求，考察编程智能体在多轮对话中新增、修改或撤回需求后能否保持功能正确。它按请求历史决定每个构建版本应测哪些行为，并跨版本回放测试定位首次失败与改动是否持续生效。在25种智能体配置中，加入对仍生效旧需求的测试后，前两名排名发生互换。",
+          "title": "3DGameAgentBench：在需求变化中评估编码智能体",
+          "summary": "编码智能体已能把自然语言描述变成可玩的 3D 游戏，但多轮对话中用户会不断新增、修改或撤回需求，只测最新请求可能漏掉旧功能失效。该基准跟踪 65 款浏览器 3D 游戏、529 条用户请求，依据请求历史决定每个版本该测什么、预期是什么，并跨版本回放测试定位首次失败与需求是否持续满足。25 种智能体配置中，加入对仍生效旧需求的测试后前两名发生互换。",
           "href": "https://huggingface.co/papers/2612.41291",
-          "meta": "arXiv 2612.41291 · 226 upvotes",
+          "meta": "arXiv 2612.41291 · 229 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.41450",
-          "title": "RSIBench：AI智能体能改进自己的运行框架吗？",
-          "summary": "RSIBench 检验智能体能否在模型权重固定时，依据任务轨迹反复修改开源 Pi 运行框架，并在训练任务上提升后替换当前框架。它关注这种自我改进能否泛化到未见任务，以及哪些框架改动真正有效。与多数先前工作不同，该基准重点评估最终框架的表现。",
+          "title": "RSIBench：AI 智能体能改进自己的 harness 吗？",
+          "summary": "递归自我改进依赖“系统改进自身、新版本再重复”的循环，而智能体 harness 决定模型如何使用上下文、工具与反馈，是近期较可行的切入点。RSIBench 让智能体在模型权重固定时，根据任务轨迹修改开源 Pi harness，训练任务上变好才替换，再用新 harness 解题并提出下一轮修改。它重点考察这种改进能否泛化到未见任务，以及哪些 harness…",
           "href": "https://huggingface.co/papers/2612.41450",
-          "meta": "arXiv 2612.41450 · 184 upvotes",
+          "meta": "arXiv 2612.41450 · 186 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.32186",
-          "title": "ReSink：为何保留循环状态会破坏混合LLM的注意力汇",
-          "summary": "混合语言模型交替使用固定大小线性循环与 softmax 注意力，以限制长上下文 KV 缓存。研究发现，在驱逐历史 KV 条目时保留有效循环状态，会让九类混合模型陷入严重重复循环，而纯注意力对照保持稳定。作者据此提出免训练规则 ReSink，仅从零线性状态评估边界 token，以修复该问题。",
+          "title": "ReSink：为何保留循环状态会破坏混合 LLM 的注意力汇",
+          "summary": "混合语言模型交替使用固定大小的线性循环与 softmax 注意力，以限制长上下文 KV 缓存；但驱逐历史 KV 却保留有效循环状态时，模型会陷入严重重复循环，纯注意力对照则保持稳定。作者在九类混合模型中发现，零初始线性状态会把边界词映射到共享汇键和非零汇值，跨驱逐边界携带短卷积或循环状态会抹掉这一触发。据此提出免训练的 ReSink 规则，只依据零线性状态…",
           "href": "https://huggingface.co/papers/2612.32186",
           "meta": "arXiv 2612.32186 · 78 upvotes",
           "date": "12月25日"
@@ -34,55 +34,55 @@
         {
           "id": "huggingface:2612.35524",
           "title": "Omni-Agent：让智能体处理任意模态",
-          "summary": "现实数据远超文本、图像、音频和视频，还包括医学体数据、生理与地震信号、雷达、3D 扫描及其组合；现有原生全模态模型仅覆盖所编模态图谱126种中的15种。Omni-Agent 是开源智能体框架，让任意 LLM 无需训练即可感知、理解和推理任意模态。其 Sense 层为11种数据形态挂载感知算子，Mind 层沿独立轨迹求解并在分歧处重新测量文件。",
+          "summary": "现实数据远超文本、图像、音频和视频，还包括医学体数据、生理与地震信号、雷达、3D 扫描及其组合；作者统计的 126 种模态中，原生全模态模型仅覆盖 15 种。Omni-Agent 是开源智能体 harness，无需训练即可让任意 LLM 感知和推理任意模态。其 Sense 层为十一种数据形态挂接感知算子，从字节验证解码方式并由粗到细读取内容；Mind 层沿…",
           "href": "https://huggingface.co/papers/2612.35524",
           "meta": "arXiv 2612.35524 · 68 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.31967",
-          "title": "组织型AGI：从自主智能体到自演化组织",
-          "summary": "论文提出“组织型AGI”，把通用智能的目标从单一模型转向持久、自演化的智能体组织。现有提示式智能体流水线在短任务上有效，但跨会话会丢失上下文，共享文件或数据库的未受控修改会引发连锁错误，替换单个智能体也会抹去未写明的协作习惯。该方向强调清晰角色、共享记忆与运行规则，使组织能力超越任何单个成员。",
+          "title": "组织化 AGI：从自主智能体到自演化组织",
+          "summary": "人类在科学、工程与全球商业上的突破，更多来自角色清晰、共享记忆和运行规则能跨越成员更替的持久组织，而非孤立个体。当前 AI 研究仍把能力集中在单一基础模型，或把提示智能体接入角色固定的临时对话流水线，长周期下会出现上下文丢失、共享文件被误改引发连锁错误、替换成员即丢失协作习惯等问题。本文提出“组织化 AGI”，把通用智能的目标从单一模型转向持久、自演化的智…",
           "href": "https://huggingface.co/papers/2612.31967",
-          "meta": "arXiv 2612.31967 · 59 upvotes",
+          "meta": "arXiv 2612.31967 · 62 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.39353",
-          "title": "Multivac-RSI：以统一循环与门控实现通用递归自我改进",
-          "summary": "Multivac-RSI 是面向通用递归自我改进的平台，旨在让任意对象朝多样目标演化。它用统一循环支持演化算法的灵活组合与动态重写，并通过自相似递归嵌套让智能体迭代自身改进方法；统一门控则控制对异构设备与运行环境的访问，保障安全执行和可靠评估。实验覆盖文本、图像、视频、音频及 CPU、GPU、KVM 桌面、容器和3D模拟器等环境。",
+          "title": "Multivac-RSI：用统一循环与统一闸门实现通用递归自我改进",
+          "summary": "Multivac-RSI 是面向通用递归自我改进的平台，目标是让任意对象朝多样目标演化，并充当改进算法与实验环境之间的中介。统一循环支持演化算法的灵活组合与动态改写，其自相似递归嵌套还能让智能体迭代自己的改进方法；统一闸门则受控地访问异构设备与运行环境，保证跨任务的安全执行与可靠评估。平台已在文本、图像、视频、音频及 CPU、GPU、KVM 桌面、容器和…",
           "href": "https://huggingface.co/papers/2612.39353",
-          "meta": "arXiv 2612.39353 · 48 upvotes",
+          "meta": "arXiv 2612.39353 · 49 upvotes",
           "date": "12月25日"
         },
         {
           "id": "huggingface:2612.39578",
           "title": "WorldVerse：任意视角可组合，一个世界可漫游",
-          "summary": "WorldVerse 是视频扩散世界模型，试图统一精确相机控制、灵活视角组织与跨视角一致合成。它用逐帧 VAE 潜变量和双向联合注意力，把离散、连续及混合视角布局解耦于顺序片段并一次生成；RankRoPE 以位姿排序替代帧索引，以改善轨迹平滑性、排列不变性和空间记忆。该设计面向稀疏视角、连续轨迹与多路线漫游。",
+          "summary": "生成式世界建模要把有限观测变成可漫游的连贯 3D 世界，覆盖稀疏视角、连续轨迹与多条路线。基于视角的模型能合成分离视角，却不保证轨迹平滑；基于轨迹的视频模型则在过渡帧上浪费算力，并削弱跨路线与重访的一致性。WorldVerse 是视频扩散世界模型，通过帧级 VAE 潜变量与双向联合注意力解耦视角和序列片段，一次生成离散、连续或混合布局；RankRoPE 用…",
           "href": "https://huggingface.co/papers/2612.39578",
           "meta": "arXiv 2612.39578 · 37 upvotes",
           "date": "12月25日"
         },
         {
+          "id": "huggingface:2612.41443",
+          "title": "PixRenderer：无 VAE 的流式生成式参考渲染",
+          "summary": "生成式参考渲染器把游戏引擎或模拟器的粗糙输出变成照片级视频，交互使用既要求低延迟，也要求参考可以是精确深度图或少量粗框。现有渲染器中的 3D VAE 会拖慢输入、把参考颜色染进输出，且解码一个片段比少步去噪生成还慢。PixRenderer 是 5B 的无 VAE 流式生成渲染器，推理时完全不使用 VAE；其上下文结构条件学习从随机改色的参考中提取几何，并在…",
+          "href": "https://huggingface.co/papers/2612.41443",
+          "meta": "arXiv 2612.41443 · 35 upvotes",
+          "date": "12月25日"
+        },
+        {
           "id": "huggingface:2612.41368",
-          "title": "RSI-Galaxy：演化、扩展并内化通用智能体的运行框架",
-          "summary": "RSI-Galaxy 是递归自我改进框架，针对长时程工具使用智能体的运行框架进行优化。它分三阶段：Evolve 在固定主循环中按任务优化提示、规划、工具、记忆与压缩五个模块；Scale 聚合1000多个开源 MCP 服务，形成万余任务的 RSI-Task Galaxy 与多样框架库；Internalize 通过训练时框架蒸馏，把高效通过轨迹转化为能力。",
+          "title": "RSI-Galaxy：演化、扩展并内化通用智能体的 harness",
+          "summary": "长周期 LLM 智能体在复杂工具环境中的可靠执行，关键取决于 harness 如何组织提示、规划、工具、记忆与上下文工程。RSI-Galaxy 是递归自我改进框架，包含三个耦合阶段：Evolve 固定主循环机制，按任务优化 Prompt、Plan、Tool、Memory、Compact 五个可选模块；Scale 聚合 1000 多个开源 MCP 服务，形成…",
           "href": "https://huggingface.co/papers/2612.41368",
           "meta": "arXiv 2612.41368 · 34 upvotes",
           "date": "12月25日"
         },
         {
-          "id": "huggingface:2612.41443",
-          "title": "PixRenderer：无VAE的流式生成式参考渲染",
-          "summary": "PixRenderer 是5B参数、推理时完全不用3D VAE的流式生成式参考渲染器，面向游戏引擎或模拟器粗输出的实时照片级视频生成。它通过无VAE的上下文结构条件从随机变色参考中学习几何，并在去噪步骤间复用编码结构；用户可设定遵循强度，控制输出对深度图或粗框等参考的贴合程度。",
-          "href": "https://huggingface.co/papers/2612.41443",
-          "meta": "arXiv 2612.41443 · 34 upvotes",
-          "date": "12月25日"
-        },
-        {
           "id": "huggingface:2612.38897",
-          "title": "LLaVA-OneVision-2.5：面向编解码器原生的全帧率流式智能",
-          "summary": "LLaVA-OneVision-2.5 是4B与9B多模态模型系列，以共享权重统一离线与流式视频理解，并借助基于编解码器的分词支持最高30fps全帧率流式处理。其自适应峰值画布利用视频码流编码代价，在固定视觉 token 预算内选取各空间位置最活跃的块；流式推理采用分叉提交双工架构，让父流持续运行。",
+          "title": "LLaVA-OneVision-2.5：迈向编解码器原生的全帧率流式智能",
+          "summary": "高帧率视觉感知对计算机使用智能体和具身 AI 很重要，例如直接从视频感知运动并回看关键时刻，这需要高效编码密集视觉输入并在生成回复时持续感知。LLaVA-OneVision-2.5 是 4B 与 9B 多模态模型系列，以共享权重统一离线与流式视频理解，并借助基于编解码器的 token 化支持最高 30 fps 的全帧率流式处理。其 Adaptive Pea…",
           "href": "https://huggingface.co/papers/2612.38897",
           "meta": "arXiv 2612.38897 · 32 upvotes",
           "date": "12月25日"
@@ -97,24 +97,24 @@
       "items": [
         {
           "id": "producthunt:1384887",
-          "title": "HN 朗读塔",
-          "summary": "把 Hacker News 的评论区变成可听的体验：走进页面就能听到评论被朗读出来。适合想用耳朵浏览讨论、在通勤或做其他事时跟进 HN 话题的人。",
+          "title": "HN 语音塔",
+          "summary": "把 Hacker News 的评论区变成可听的体验：走进页面就能听到评论被朗读出来。适合想用耳朵浏览讨论、在通勤或做其他事时跟进 HN 话题的人，值得看的是它把文字社区内容转成语音的交互方式。",
           "href": "https://www.producthunt.com/products/tower-of-hn",
           "meta": "Maker · Rounak Datta",
           "date": "12月27日"
         },
         {
           "id": "producthunt:1384790",
-          "title": "Blood Browser 无头浏览器",
-          "summary": "一个用 Blood 语言从零写起的无头浏览器，体积仅 26 MB。值得关注的是它展示了用非主流语言自建浏览器内核组件的可行性，适合对轻量浏览器和底层实现感兴趣的人。",
+          "title": "Blood 浏览器",
+          "summary": "一个用 Blood 语言从零写成的无头浏览器，体积仅 26 MB。它面向需要轻量浏览器能力的场景，值得关注的是在如此小的体量下自行实现浏览器核心，以及用 Blood 语言构建这类系统软件的尝试。",
           "href": "https://www.producthunt.com/products/blood-browser",
           "meta": "Maker · Yahia Bakour",
           "date": "12月27日"
         },
         {
           "id": "producthunt:1384281",
-          "title": "Learning Loop Lab",
-          "summary": "把 AI 与动态图示结合起来的学习工具，让概念以会动的图解形式呈现。适合希望更直观理解抽象知识、用可视化方式辅助学习的场景。",
+          "title": "学习循环实验室",
+          "summary": "把 AI 与动态图示结合起来的学习工具，让概念以会动的图解形式呈现。适合需要直观理解抽象知识的学习场景，值得看的是它如何用动态图示辅助 AI 讲解，而不是只给文字回答。",
           "href": "https://www.producthunt.com/products/learning-loop-lab",
           "meta": "Maker · Nguyen Anh Duc",
           "date": "12月27日"
@@ -122,7 +122,7 @@
         {
           "id": "producthunt:1384126",
           "title": "whatthefuck.in",
-          "summary": "每天用一张新图表，把日常物品“切成两半”来展示内部结构。形式轻巧，适合对日常物件构造和可视化科普感兴趣的人随手浏览。",
+          "summary": "每天用一张新图表把日常事物“切成两半”，展示其内部结构或构成。它把日常物件变成可看的拆解图解，适合对身边事物构造好奇的人，值得看的是每日更新的选题和可视化方式。",
           "href": "https://www.producthunt.com/products/whatthefuck-in",
           "meta": "Maker · Jenil Bhalala",
           "date": "12月27日"
@@ -130,15 +130,15 @@
         {
           "id": "producthunt:1384116",
           "title": "Traversal：远程桌面",
-          "summary": "把 Mac 的远程桌面体验带到 iPhone 上，让手机也能操作 Mac 桌面。适合需要在外出时临时访问 Mac、处理桌面任务的场景。",
+          "summary": "让 iPhone 远程访问 Mac 桌面的远程桌面工具。适合需要在手机上操作 Mac 的场景，值得看的是它在移动端呈现桌面体验的方式，以及远程连接下的可用性。",
           "href": "https://www.producthunt.com/products/traversal-remote-desktop",
           "meta": "Maker · nicholas",
           "date": "12月27日"
         },
         {
           "id": "producthunt:1383496",
-          "title": "Reverse API Engineer",
-          "summary": "把网站逆向转换成带类型的 API 客户端，减少手工对接网页接口的工作。适合需要从现有网站获取数据、又希望获得类型化调用体验的开发者。",
+          "title": "逆向 API 工程师",
+          "summary": "把网站转成带类型的 API 客户端，减少手动对接网页接口的工作。适合需要从现有网站获取数据或构建集成的开发者，值得看的是它如何从网站自动生成类型化的客户端代码。",
           "href": "https://www.producthunt.com/products/reverse-api-engineer",
           "meta": "Maker · Nico Lumma",
           "date": "12月26日"
@@ -146,7 +146,7 @@
         {
           "id": "producthunt:1383495",
           "title": "T3 Code v0.1.18",
-          "summary": "一个开源应用，用来在统一界面里运行多个编码智能体。适合同时使用多个 AI 编程代理、希望集中管理和切换的开发者。",
+          "summary": "一个开源应用，用来在同一个界面里运行所有编码智能体。适合同时使用多个 AI 编码代理的开发者，值得看的是它把分散的编码代理集中管理的产品形态，以及开源带来的可定制性。",
           "href": "https://www.producthunt.com/products/t3-code",
           "meta": "Maker · Nico Lumma",
           "date": "12月26日"
@@ -154,23 +154,23 @@
         {
           "id": "producthunt:1383478",
           "title": "KineForge Walker",
-          "summary": "在浏览器里实时观看一个小机器人学习走路的过程。它把机器人运动学习做成可直接观看的演示，适合对强化学习、机器人控制或浏览器内模拟感兴趣的人。",
+          "summary": "在浏览器里实时观看一个小机器人学习走路。它把机器人学习过程做成可直接观看的演示，适合对强化学习或机器人控制感兴趣的人，值得看的是学习过程的可视化和浏览器内的实时呈现。",
           "href": "https://www.producthunt.com/products/kineforge-walker",
           "meta": "Maker · Illia Ovcharenko",
           "date": "12月26日"
         },
         {
           "id": "producthunt:1383461",
-          "title": "ElevenLabs Voice Design v4",
-          "summary": "只需一段简单的文字描述，就能生成逼真的 AI 声音。适合需要快速设计配音音色、探索不同声音风格的内容创作者和开发者。",
-          "href": "https://www.producthunt.com/products/elevenlabs-academy",
+          "title": "ElevenLabs 语音设计 v4",
+          "summary": "只需一段简单的文字描述，就能生成逼真的 AI 语音。适合需要快速制作配音或语音素材的场景，值得看的是 v4 在文字描述到语音生成上的表现，以及生成语音的真实感。",
+          "href": "https://www.producthunt.com/products/elevenlabs",
           "meta": "Maker · Shivam👾",
           "date": "12月26日"
         },
         {
           "id": "producthunt:1382806",
-          "title": "Google Stitch Skills",
-          "summary": "为 AI 编码智能体提供 Google Stitch 的能力，让代理在编码流程中调用相关技能。适合想把 Stitch 能力接入 AI 编程工作流的开发者。",
+          "title": "Google Stitch 技能",
+          "summary": "为 AI 编码智能体提供 Google Stitch 的能力。适合希望让编码代理参与界面设计或相关工作的开发者，值得看的是它把 Stitch 能力接入智能体工作流的方式。",
           "href": "https://www.producthunt.com/products/stitch-by-google",
           "meta": "Maker · Shivam👾",
           "date": "12月26日"
@@ -186,72 +186,72 @@
         {
           "id": "github:Thysrael/Horizon",
           "title": "Thysrael/Horizon",
-          "summary": "一个用 AI 构建的个人新闻雷达，可生成中英文每日简报。适合希望自动汇总信息、按需获取每日要闻的用户，亮点在于把新闻聚合与双语简报生成结合起来。",
+          "summary": "一个用 AI 构建的个人新闻雷达项目，可生成中英文每日简报。适合希望把信息聚合与摘要流程自动化、按自己的关注点定制每日资讯的用户。",
           "href": "https://github.com/Thysrael/Horizon",
-          "meta": "20,405 stars · Python"
+          "meta": "21,019 stars · Python"
         },
         {
           "id": "github:0x0funky/agent-sprite-forge",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "一组面向 Agent 的技能，可把需求转成 2D 游戏美术素材，包括角色、动作、地图，并已扩展到可直接在浏览器中游玩的完整游戏。适合探索用 Agent 辅助游戏美术与原型制作的场景。",
+          "summary": "一组面向 Agent 的技能，可把需求转成 2D 游戏素材，包括角色、动作、地图，并进一步生成可在浏览器中游玩的完整游戏。适合探索 AI 辅助游戏美术与原型制作的开发者。",
           "href": "https://github.com/0x0funky/agent-sprite-forge",
-          "meta": "8,564 stars · Python"
+          "meta": "8,981 stars · Python"
         },
         {
           "id": "github:Panniantong/Agent-Reach",
           "title": "Panniantong/Agent-Reach",
-          "summary": "为 AI Agent 提供读取和搜索互联网内容的能力，覆盖 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台。项目以单一 CLI 接入，并强调无需 API 费用，适合需要跨平台信息检索的 Agent 场景。",
+          "summary": "为 AI Agent 提供读取和搜索互联网内容的能力，覆盖 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台。项目以单一 CLI 接入，主打零 API 费用，适合需要多平台信息获取的 Agent 场景。",
           "href": "https://github.com/Panniantong/Agent-Reach",
-          "meta": "125,910 stars · Python"
+          "meta": "126,681 stars · Python"
         },
         {
           "id": "github:sergebulaev/linkedin-skills",
           "title": "sergebulaev/linkedin-skills",
-          "summary": "面向 LinkedIn 的 Claude 技能集合，包含 12 个适用于 Claude Code 和 Codex 的技能，可在终端中撰写自然口吻的帖子、设计评论、分析信息流并规划发布节奏。项目采用 MIT 许可，适合内容创作与发布流程自动化。",
+          "summary": "面向 LinkedIn 的 Claude 技能集合，包含 12 个 Claude Code 与 Codex 技能，可在终端中撰写拟人化帖子、生成评论、分析信息流并规划发布节奏。项目采用 MIT 许可，适合内容运营与发布流程自动化。",
           "href": "https://github.com/sergebulaev/linkedin-skills",
-          "meta": "7,634 stars · Python"
+          "meta": "8,055 stars · Python"
         },
         {
           "id": "github:google/or-tools",
           "title": "google/or-tools",
-          "summary": "Google 的运筹优化工具集，面向需要建模和求解优化问题的开发与研究场景。适合关注调度、资源分配等运筹优化应用的读者进一步了解其工具能力。",
+          "summary": "Google 的运筹优化工具集，面向组合优化、约束求解等场景。适合需要把规划、调度和资源分配问题建模并求解的开发者与研究者。",
           "href": "https://github.com/google/or-tools",
-          "meta": "15,711 stars · C++"
+          "meta": "15,955 stars · C++"
         },
         {
           "id": "github:opendatalab/MinerU",
           "title": "opendatalab/MinerU",
-          "summary": "将 PDF、Office 等复杂文档转换为适合 LLM 使用的 Markdown 或 JSON，服务于 Agentic 工作流。适合需要把非结构化文档接入大模型与智能体流程的场景，重点是复杂文档的结构化转换。",
+          "summary": "将 PDF、Office 等复杂文档转换为适合大模型使用的 Markdown 或 JSON，服务于 Agentic 工作流。适合需要把非结构化文档接入检索、问答或 Agent 流程的场景。",
           "href": "https://github.com/opendatalab/MinerU",
-          "meta": "86,792 stars · Python"
+          "meta": "87,177 stars · Python"
         },
         {
           "id": "github:google-gemini/demolab",
           "title": "google-gemini/demolab",
-          "summary": "汇集用于构建和复现 Gemini 模型演示的技能、提示词与脚本。适合希望参考 Gemini 演示实现方式、复用提示词和脚本的开发者，亮点在于提供可复现的演示构建材料。",
+          "summary": "汇集用于构建和复现 Gemini 模型演示的技能、提示词与脚本。适合希望参考官方演示实现方式、快速搭建或复现 Gemini 相关 Demo 的开发者。",
           "href": "https://github.com/google-gemini/demolab",
-          "meta": "11,062 stars · JavaScript"
+          "meta": "11,297 stars · JavaScript"
         },
         {
           "id": "github:openai/whisper",
           "title": "openai/whisper",
-          "summary": "基于大规模弱监督的稳健语音识别项目，面向语音转文本相关应用。适合关注语音识别模型与工程实践的开发者了解其实现和使用方式。",
+          "summary": "OpenAI 的语音识别项目，基于大规模弱监督训练，强调稳健的语音转写能力。适合需要多语言语音识别、字幕生成或音频转文本的开发者。",
           "href": "https://github.com/openai/whisper",
-          "meta": "115,951 stars · Python"
+          "meta": "116,282 stars · Python"
+        },
+        {
+          "id": "github:yushui2022/Moltskin-Browser",
+          "title": "yushui2022/Moltskin-Browser",
+          "summary": "基于修改版 Chromium 的开源反检测指纹浏览器，提供隔离配置、代理和本地运行时。项目面向 Claude、GPT/Codex、Antigravity 与 MCP 等 AI Agent 场景，适合需要多环境隔离与指纹管理的自动化任务。",
+          "href": "https://github.com/yushui2022/Moltskin-Browser",
+          "meta": "1,150 stars · Python"
         },
         {
           "id": "github:HeyPuter/everything",
           "title": "HeyPuter/everything",
-          "summary": "一个从零重建并开源各类软件的项目，目标是重新实现世界上的软件。适合关注开源软件重建、基础软件生态和长期工程实践的读者了解其进展与思路。",
+          "summary": "一个从零重建并开源各类软件的项目，目标是重新实现世界上的软件。适合关注开源软件重建、替代方案与长期协作开发模式的读者。",
           "href": "https://github.com/HeyPuter/everything",
-          "meta": "13,258 stars · JavaScript"
-        },
-        {
-          "id": "github:agegr/pi-web",
-          "title": "agegr/pi-web",
-          "summary": "为 pi 编码 Agent 提供 Web UI 的项目，让编码智能体具备浏览器界面。适合希望以网页方式使用或集成 pi 编码 Agent 的开发者关注。",
-          "href": "https://github.com/agegr/pi-web",
-          "meta": "9,440 stars · TypeScript"
+          "meta": "14,461 stars · JavaScript"
         }
       ]
     }
