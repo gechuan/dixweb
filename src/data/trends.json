@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月29日 08:37",
+  "updatedAt": "2026年12月29日 21:36",
   "sources": [
     {
       "id": "huggingface",
@@ -8,84 +8,84 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.41456",
-          "title": "Uspace：用单一原生多模态大模型统一流式空间推理与三维重建",
-          "summary": "Uspace 是一个原生多模态大模型，在单次因果前向中同时完成流式空间问答与三维重建。它直接从隐藏状态解码逐帧稠密深度和相机位姿，无需外部几何模块，并由同一状态决定何时作答。值得关注的是，模型本身即在线三维重建器，省去了独立 3D 模块。",
-          "href": "https://huggingface.co/papers/2612.41456",
-          "meta": "arXiv 2612.41456 · 84 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.44721",
+          "title": "LLaDA3.0-Live：实时全双工语音交互模型",
+          "summary": "LLaDA3.0-Live 是开源全双工语音到语音模型，整合流式音频编码器、7.9B 混合专家语言主干 Thinker（激活 1.3B）和流式音频解码器 Talker。它把感知、生成与任务委派放在统一因果时间线上，可处理停顿、附和与打断，并将对话与搜索、电脑操作等后台执行解耦。Thinker 联合优化自回归与块扩散目标实现自推测解码，Talker 首帧延迟…",
+          "href": "https://huggingface.co/papers/2612.44721",
+          "meta": "arXiv 2612.44721 · 50 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.34357",
-          "title": "Angle-Scheduled Muon：用显式调度替代隐式步长衰减",
-          "summary": "作者发现 Muon 训练中权重范数持续增长而更新范数近乎恒定，导致实际角度步长随权重增长而衰减，形成隐式步长衰减。Angle-Scheduled Muon（ASM）保留正交化更新方向，把每次更新长度设为当前权重范数的指定比例，使各权重矩阵遵循统一的角度步长调度。它是 Muon 的即插即用改动。",
-          "href": "https://huggingface.co/papers/2612.34357",
-          "meta": "arXiv 2612.34357 · 53 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.45387",
+          "title": "共同前瞻、局部行动：多机器人操作的共享预测大脑",
+          "summary": "多机器人操作需要在协调团队动作的同时保证各机器人可靠执行自身任务。现有方法往往在保留单机控制器的去中心化策略与建模团队交互的集中式策略之间取舍。该工作提出“共同前瞻、局部行动”框架，用共享预测 Brain 和独立 Action Expert 分离协调与控制：Brain 根据所有机器人观测和语言指令，对齐未来多视角 3D 特征学习协作未来预测，并为各 Act…",
+          "href": "https://huggingface.co/papers/2612.45387",
+          "meta": "arXiv 2612.45387 · 22 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.37610",
-          "title": "Talk2Switch：面向动态用户意图的语音交互基准与智能体框架",
-          "summary": "Talk2Switch 针对用户语音修改任务时机器人需从既有状态继续规划、切换任务且不重置环境的场景，提出 LIBERO-Goal-Switch 与 Audio-Switch 两个基准。它定义指令成功率与交互成功率，分别衡量修订目标及约束是否达成、任务管理动作或语音应答是否正确。配套的 SHINE 框架以场景记忆支撑交互与非重置执行。",
-          "href": "https://huggingface.co/papers/2612.37610",
-          "meta": "arXiv 2612.37610 · 30 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.42213",
+          "title": "TerraWeld：从不完美生成视图中重建持久 3D 世界",
+          "summary": "TerraWeld 面向世界生成中的持久 3D 重建问题，从稀疏生成全景图构建 3D 高斯场景。它先用 TerraAlign 做分块深度对齐，修正相机条件前馈重建模型的几何预测，形成连贯场景骨架；再用 TerraInit 初始化高斯属性以改善新视角渲染。场景细化采用 3D Spot-Welding，逐个位置采样并焊接视觉细节，目标是在新视角下保留场景结构与…",
+          "href": "https://huggingface.co/papers/2612.42213",
+          "meta": "arXiv 2612.42213 · 18 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.39241",
-          "title": "SteerGen：不只标记错误，还给模型指明修正方向",
-          "summary": "LLM 智能体在多轮工具调用中需遵循领域策略，现有护栏常忽略动作的后续后果，拒绝后也缺少纠正指引，易导致任务放弃或重复出错。作者设计声明式策略语言 WO-TDL，用于表达动作顺序与数据值关系，并据此提供纠正性反馈来引导模型。其观察是认证身份、订单价格等关键事实在交易中通常保持不变。",
-          "href": "https://huggingface.co/papers/2612.39241",
-          "meta": "arXiv 2612.39241 · 15 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.41976",
+          "title": "SpeedCUA：用非对称自博弈实现实时电脑操作智能体",
+          "summary": "电脑操作智能体推理延迟高，难以适应持续变化的交互环境；小模型更快但规划与纠错能力弱，搭配强模型又常受阻塞式编排拖累。SpeedCUA 采用非对称执行者—监督者结构：4B 执行者负责 GUI 与代码操作，27B 监督者提供计划、纠错指导、检查完成度并接管困难任务。其协作自博弈强化学习每轮先冻结执行者更新监督者，再冻结新监督者更新执行者，以优化协作与完成速度。",
+          "href": "https://huggingface.co/papers/2612.41976",
+          "meta": "arXiv 2612.41976 · 16 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.27098",
-          "title": "Skydive Duo：以可微潜在桥接实现无漂移多模态与全双工语音",
-          "summary": "Skydive Duo 提出可微潜在桥接框架，用逐层低秩加性投影把冻结 LLM 与轻量语音塔耦合，避免强制对齐吞入原始 token 或离散文本桥接丢失副语言信息。它复用同一冻结 LLM 与共享语音塔，在四个状态隔离的因果历史中支持并发听与说。核心看点是保留梯度、共享语言—声学先验并实现全双工交互。",
-          "href": "https://huggingface.co/papers/2612.27098",
-          "meta": "arXiv 2612.27098 · 14 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.42665",
+          "title": "FileMem：按合适细节层级记住个人文件",
+          "summary": "个人文件助手需要在文档、图像、音频和视频中查找并解释证据。可复用表示能减少重复处理，但适合检索的表示可能缺少回答具体问题所需的细节，作者称之为“细节层级差距”。FileMem 以多种保真度存储观察结果，对每个待支持的主张判断观察是否适用、内容是否足够；证据不足时在成本预算内检查相关源区域，并保留可复用观察。在 HippoCamp 上，其文件检索与事实保留回…",
+          "href": "https://huggingface.co/papers/2612.42665",
+          "meta": "arXiv 2612.42665 · 15 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.41334",
-          "title": "NumericBridge：大规模诊断与缓解 GPU 与 NPU 栈间的数值差异",
-          "summary": "模型在 GPU 与 NPU 栈之间迁移时，预测与参数更新可能出现差异，复现、定位和修复跨版本问题耗时。NumericBridge 是开源框架，覆盖推理、监督微调和强化学习，可由单条自然语言请求驱动智能体自主适配环境、做实验、定位原因、实施并验证修复，甚至起草上游 PR。它还建立社区共享案例、测量、测试与修复供后续复用。",
-          "href": "https://huggingface.co/papers/2612.41334",
-          "meta": "arXiv 2612.41334 · 14 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.44391",
+          "title": "Codar-DNA-Bench：系统评估 DNA 语言模型在同源与重复区域的表现",
+          "summary": "Codar-DNA-Bench 包含 555 个受控测试项，覆盖人类 DNA 中的旁系同源区分、拷贝定位、重排、单倍型重组和串联重复。六个固定解码器的 DNA 语言模型总分为 9.41 至 42.42（满分 100），任务专用算法为 82.52。表现最好的预训练模型 GENERator-3B 能区分旁系同源序列与对照（AUROC 0.853），而 Evo…",
+          "href": "https://huggingface.co/papers/2612.44391",
+          "meta": "arXiv 2612.44391 · 12 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.37545",
-          "title": "Basil 1B：以资源高效训练构建推理扩散语言模型",
-          "summary": "Basil 1B 是从零训练、面向数学、代码与科学推理的十亿参数块扩散语言模型，预训练与微调约用 89B token 和单节点 1500 H200 GPU 小时。它采用 32 token 块内均匀状态扩散、中间层循环的扩散 Transformer 与去噪间自条件，并在监督微调后用强化学习后训练，再训练三个领域专家并合并。四个推理基准上，其表现可比肩算力高得…",
-          "href": "https://huggingface.co/papers/2612.37545",
-          "meta": "arXiv 2612.37545 · 11 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.44332",
+          "title": "C2A-Kernel-Bench：CUDA 到昇腾迁移的持续内核演化基准",
+          "summary": "跨架构内核迁移既要功能正确，也要保持高性能，通常需要在目标硬件上反复剖析、优化和验证，作者称之为“持续内核演化”。C2A-Kernel-Bench 将这一反馈驱动过程作为评估自主编码智能体的测试床，以迁移时间、正确性和速度作为可客观衡量的指标。其典型场景是把内核从 NVIDIA GPU 迁移到华为昇腾 910B3 NPU，涉及从统一 SIMT 执行模型转向…",
+          "href": "https://huggingface.co/papers/2612.44332",
+          "meta": "arXiv 2612.44332 · 11 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.40783",
-          "title": "Obs2Act：从结构化执行反馈中共同演化可复用工具与任务经验",
-          "summary": "Obs2Act 面向长程具身操作，把执行经验按功能拆分为文本任务策略记忆与可自检的可执行感知工具，解决现有方法只把轨迹总结为文本、无法跨视觉触觉力反馈计算几何与接触条件的问题。执行中共享黑板记录子任务目标、关键观察、决策、动作与验证结果并向后传递。其看点是让工具与经验随反馈共同演化，减少原始多轮视觉日志带来的上下文膨胀。",
-          "href": "https://huggingface.co/papers/2612.40783",
-          "meta": "arXiv 2612.40783 · 11 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.41890",
+          "title": "Chronicle：实时双脑语音智能体的统一数据、后训练与评估框架",
+          "summary": "Chronicle 面向协调实时全双工前脑与异步通用后脑的语音智能体，提供数据合成、后训练和评估的统一框架。配套的 WavAgentBench 含 1007 个实时沙箱实例，覆盖代码与通用领域，可解耦评估独立前脑、跨模型泛化及完整系统在直接对话、本地工具使用和异步委派中的表现。数据构建采用实时执行闭环采集，将离线用户行为规范与具备只读环境感知的在线智能体用…",
+          "href": "https://huggingface.co/papers/2612.41890",
+          "meta": "arXiv 2612.41890 · 11 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.40074",
-          "title": "爱大象就写更大数字：潜意识痕迹承载特质的含义",
-          "summary": "研究让 Qwen3-4B 与 Llama-3.2-3B 偏好 28 种动物之一，却只要求续写三位数列表，结果动物越重数字越大，与对数体重相关系数为 0.69 和 0.63。未点名动物时，巨大事物抬高数字、微小事物压低数字，情绪、颜色与天气也按温暖度和强度排序。训练进权重的偏好留下各动物独特痕迹但不按体重排序，顺序来自模型既有知识。",
-          "href": "https://huggingface.co/papers/2612.40074",
-          "meta": "arXiv 2612.40074 · 10 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.27445",
+          "title": "ContrastFlow：测试时用对比流改进通用机器人策略",
+          "summary": "通用机器人策略常按训练场景学到的动作分布生成动作，即使当前观测已不同。作者发现，这类策略的文本到视觉注意力已能定位与动作相关的视觉区域，但生成动作对这些区域的条件约束不足。ContrastFlow 是无需额外训练和辅助模型的测试时方法：遮蔽被注意的视觉 token 得到策略自身的负参考，并在流积分中放大有无这些 token 时速度预测的差异。实验显示，它显…",
+          "href": "https://huggingface.co/papers/2612.27445",
+          "meta": "arXiv 2612.27445 · 9 upvotes",
+          "date": "12月29日"
         },
         {
-          "id": "huggingface:2612.27322",
-          "title": "MinervaE：以两种枢纽语言训练的开源多语言 MoE",
-          "summary": "MinervaE 是开源多语言混合专家模型，总参数 20B、每 token 激活 3B，在约 8.3T token、24 种欧洲语言上预训练，以英语和意大利语为枢纽语言。它发布训练数据、中间检查点与完整文档，并采用针对意大利语形态优化的双枢纽分词器和三阶段预训练策略。值得关注的是其非英语中心的可复现训练流程。",
-          "href": "https://huggingface.co/papers/2612.27322",
-          "meta": "arXiv 2612.27322 · 6 upvotes",
-          "date": "12月28日"
+          "id": "huggingface:2612.44940",
+          "title": "图像模型能按提示动起来吗？GIF 生成基准与智能体工作流",
+          "summary": "图像模型已能在一张精灵图上画出动作帧，再切帧播放为 GIF，但现有基准多评单图、关键状态或连续视频，未检验这些帧是否构成所要求的动画。GIFGen-Bench 是首个专门面向图像模型 GIF 生成的基准，含 205 个案例，输入可为文本、静态图或已有 GIF，19 个维度覆盖运动控制、时间质量、分镜与帧结构、参考遵循和长序列。评估 16 个图像模型发现，好…",
+          "href": "https://huggingface.co/papers/2612.44940",
+          "meta": "arXiv 2612.44940 · 8 upvotes",
+          "date": "12月29日"
         }
       ]
     },
@@ -96,84 +96,84 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
-          "id": "producthunt:1386818",
-          "title": "Willow 会议记录工具 iOS 版",
-          "summary": "Willow Notetaker 面向 iOS 用户，主打可随身携带的会议记录体验。它把会议笔记带到手机上，适合需要在移动场景中查看和整理会议内容的用户，值得关注的是其便携的会议记录形态。",
-          "href": "https://www.producthunt.com/products/willow-voice",
-          "meta": "Maker · Sharath Kuruganty",
-          "date": "12月28日"
+          "id": "producthunt:1389026",
+          "title": "Trinkets：迷你动画 SVG 插画",
+          "summary": "Trinkets 提供一组小巧的动画 SVG 插画，适合在页面或界面中点缀细节。它的卖点是体量小、以 SVG 形式呈现，便于直接嵌入使用。",
+          "href": "https://www.producthunt.com/products/trinkets",
+          "meta": "Maker · Jay Kadam",
+          "date": "12月29日"
         },
         {
-          "id": "producthunt:1386770",
-          "title": "ZigZag：机器刺绣现代工具",
-          "summary": "ZigZag 面向机器刺绣场景，提供一套现代化工具。它关注的是刺绣工作流程中的工具化需求，适合从事机器刺绣相关工作的用户了解，值得看的是它如何用现代软件方式服务这一细分领域。",
-          "href": "https://www.producthunt.com/products/zigzag-28f0d01e-cc3f-4e24-86c9-e98fb61b37df",
+          "id": "producthunt:1389022",
+          "title": "Andromedus：面向 TypeScript 的开源实时数据库",
+          "summary": "Andromedus 是一款面向 TypeScript 的开源实时数据库，主打实时数据能力。对使用 TypeScript 技术栈、需要实时同步数据的项目来说，值得关注其开源形态与集成方式。",
+          "href": "https://www.producthunt.com/products/andromedus",
+          "meta": "Maker · Roma Lobanov",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1388941",
+          "title": "Nuko：对 AI 友好的浏览器端动效设计工具",
+          "summary": "Nuko 是一款运行在浏览器中的动效设计工具，强调对 AI 友好。它把动效设计放在浏览器里完成，适合希望借助 AI 参与动效创作的设计与开发场景。",
+          "href": "https://www.producthunt.com/products/nuko",
+          "meta": "Maker · Tapdig Soltanov",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1388722",
+          "title": "NVIDIA 开源计算机代理 NOCA",
+          "summary": "NOCA 是 NVIDIA 推出的开源 AI 代理，用于安全的计算机自动化。它面向需要让 AI 操作计算机的任务，值得关注的是其开源属性和对安全自动化的强调。",
+          "href": "https://www.producthunt.com/products/nvidia",
+          "meta": "Maker · Deepak    🏆",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1388631",
+          "title": "Step Code：StepFun 的长时任务编程代理",
+          "summary": "Step Code 是 StepFun 推出的编程代理，面向长时间运行的任务。它关注的是让编程代理持续处理较长的开发任务，适合需要自动化编码流程的场景。",
+          "href": "https://www.producthunt.com/products/step-3-5-flash",
           "meta": "Maker · Zac Zuo",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1388229",
+          "title": "Rimlet：从触控板边缘控制 Mac",
+          "summary": "Rimlet 让你通过 Mac 触控板的边缘区域来控制系统。它把触控板边缘变成操作入口，适合想用更少手势或快捷操作控制 Mac 的用户。",
+          "href": "https://www.producthunt.com/products/rimlet",
+          "meta": "Maker · Emanuel Rusu",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1388163",
+          "title": "Stint Browser：用 Rust 编写的无头浏览器",
+          "summary": "Stint Browser 是一款用 Rust 编写的无头浏览器，面向脚本、爬虫和代理等用途。它的看点是 Rust 实现的无头浏览器形态，适合需要程序化浏览网页的自动化场景。",
+          "href": "https://www.producthunt.com/products/stint",
+          "meta": "Maker · Vijaydeep Dhanda",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1388155",
+          "title": "Geulsoe：不离开本机的打字机日记",
+          "summary": "Geulsoe 是一款打字机风格的日记应用，数据始终留在你的电脑上。它把写作体验做成打字机式界面，适合重视本地存储和隐私的日记用户。",
+          "href": "https://www.producthunt.com/products/geulsoe",
+          "meta": "Maker · alon mok",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1387818",
+          "title": "SwapCap：可视化重映射 Mac 键盘",
+          "summary": "SwapCap 用类似更换键帽的可视化方式重映射 Mac 键盘。用户可以在界面上直观调整按键对应关系，适合需要自定义键盘布局的 Mac 用户。",
+          "href": "https://www.producthunt.com/products/swapcap",
+          "meta": "Maker · Jackie Han",
+          "date": "12月29日"
+        },
+        {
+          "id": "producthunt:1387672",
+          "title": "Latte：排队运行 Claude Code 后安心合盖",
+          "summary": "Latte 可以把 Claude Code 任务排队，让你合上笔记本去睡觉。它解决的是长任务需要等待的问题，适合希望批量安排 Claude Code 任务、不必守在电脑前的用户。",
+          "href": "https://www.producthunt.com/products/latte",
+          "meta": "Maker · Harsh Soni",
           "date": "12月28日"
-        },
-        {
-          "id": "producthunt:1386334",
-          "title": "Grind：macOS 节拍与循环管理应用",
-          "summary": "Grind 是一款 macOS 应用，用于管理节拍和循环素材。它面向音乐制作中需要整理 beat 与 loop 的用户，核心价值在于把零散素材集中管理，适合关注音乐制作工作流的人了解。",
-          "href": "https://www.producthunt.com/products/grind-4",
-          "meta": "Maker · Lucas",
-          "date": "12月28日"
-        },
-        {
-          "id": "producthunt:1386062",
-          "title": "Claude 跨项目消息传递",
-          "summary": "Claude Cross-Project Messaging 让不同的 Claude 项目之间可以互相通信。它解决的是项目彼此隔离、信息难以流转的问题，适合同时使用多个 Claude 项目的用户，值得关注的是跨项目协作这一产品形态。",
-          "href": "https://www.producthunt.com/products/claude",
-          "meta": "Maker · Shivam👾",
-          "date": "12月28日"
-        },
-        {
-          "id": "producthunt:1385486",
-          "title": "visiongrep：面向 AI 智能体的图像搜索",
-          "summary": "visiongrep 把类似 grep 的检索思路用于图像，并面向 AI 智能体设计。它关注的是让智能体能够按需搜索图像内容，适合需要图像检索能力的 AI 应用场景，值得看的是其面向智能体的检索定位。",
-          "href": "https://www.producthunt.com/products/visiongrep",
-          "meta": "Maker · Uday",
-          "date": "12月27日"
-        },
-        {
-          "id": "producthunt:1384887",
-          "title": "Tower of HN：走进 Hacker News 听评论",
-          "summary": "Tower of HN 把 Hacker News 做成可进入的体验，并支持把评论朗读出来。它改变的是浏览 HN 评论的方式，适合想以听觉方式获取讨论内容的用户，值得关注的是把社区评论转化为可听体验。",
-          "href": "https://www.producthunt.com/products/tower-of-hn",
-          "meta": "Maker · Rounak Datta",
-          "date": "12月27日"
-        },
-        {
-          "id": "producthunt:1384790",
-          "title": "Blood Browser：26 MB 无头浏览器",
-          "summary": "Blood Browser 是一个用 Blood 从零编写的无头浏览器，体积为 26 MB。它面向需要轻量无头浏览能力的场景，值得看的是从零实现浏览器以及较小的体积，适合关注浏览器实现和轻量工具的人了解。",
-          "href": "https://www.producthunt.com/products/blood-browser",
-          "meta": "Maker · Yahia Bakour",
-          "date": "12月27日"
-        },
-        {
-          "id": "producthunt:1384281",
-          "title": "Learning Loop Lab：带动态图示的 AI",
-          "summary": "Learning Loop Lab 把 AI 与动态图示结合起来。它关注的是用会变化的图示呈现学习过程，适合希望借助可视化理解内容的用户，值得看的是 AI 与动态图示结合后的学习体验。",
-          "href": "https://www.producthunt.com/products/learning-loop-lab",
-          "meta": "Maker · Nguyen Anh Duc",
-          "date": "12月27日"
-        },
-        {
-          "id": "producthunt:1384126",
-          "title": "whatthefuck.in：每天一张日常事物剖面图",
-          "summary": "whatthefuck.in 每天发布一张图表，主题是把日常事物切开来看。它用剖面视角呈现熟悉物件，适合对日常物品结构和可视化内容感兴趣的用户，值得关注的是每日更新的图表形式。",
-          "href": "https://www.producthunt.com/products/whatthefuck-in",
-          "meta": "Maker · Jenil Bhalala",
-          "date": "12月27日"
-        },
-        {
-          "id": "producthunt:1384116",
-          "title": "Traversal：iPhone 上的 Mac 远程桌面",
-          "summary": "Traversal 提供远程桌面功能，让用户在 iPhone 上访问 Mac。它面向需要在移动设备上操作 Mac 的场景，核心是把 Mac 桌面带到 iPhone，适合关注远程办公和移动访问的用户了解。",
-          "href": "https://www.producthunt.com/products/traversal-remote-desktop",
-          "meta": "Maker · nicholas",
-          "date": "12月27日"
         }
       ]
     },
@@ -186,72 +186,72 @@
         {
           "id": "github:0x0funky/agent-sprite-forge",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "这是一组把文字请求转成 2D 游戏美术资源的 Agent 技能，可生成角色、动作和地图，并进一步做出能在浏览器里直接游玩的完整游戏。适合想用 AI 快速验证游戏创意的开发者，值得关注其从素材到可玩原型的完整链路。",
+          "summary": "一组 Agent 技能，可把需求直接转成 2D 游戏美术素材，涵盖角色、动作和地图，并已扩展到可在浏览器中游玩的完整游戏。适合想用 AI 快速产出游戏原型与美术资源的开发者。",
           "href": "https://github.com/0x0funky/agent-sprite-forge",
-          "meta": "10,728 stars · Python"
-        },
-        {
-          "id": "github:Thysrael/Horizon",
-          "title": "Thysrael/Horizon",
-          "summary": "Horizon 是一个用 AI 构建的个人新闻雷达，主打减少噪音、提升信息密度。它面向希望从大量资讯中筛选高价值内容的用户，值得关注的是其个性化聚合与信号提炼的产品思路。",
-          "href": "https://github.com/Thysrael/Horizon",
-          "meta": "22,641 stars · Python"
-        },
-        {
-          "id": "github:thisnick/agent-wechat",
-          "title": "thisnick/agent-wechat",
-          "summary": "这是一个开源微信客户端替代方案，覆盖桌面端、命令行、API 以及面向 AI Agent 的接入方式。它把微信能力开放给自动化流程和智能体使用，适合关注消息自动化与 Agent 工具链的开发者。",
-          "href": "https://github.com/thisnick/agent-wechat",
-          "meta": "3,516 stars · Rust"
+          "meta": "12,224 stars · Python"
         },
         {
           "id": "github:BitterSecurity/Decepticon",
           "title": "BitterSecurity/Decepticon",
-          "summary": "Decepticon 是面向红队场景的自主黑客 Agent，目标是把部分攻击性安全测试流程交给智能体执行。它适合安全研究人员关注自动化渗透与红队工作流的结合方式。",
+          "summary": "面向红队场景的自主黑客 Agent，强调由智能体自动执行渗透测试相关任务。项目定位偏安全攻防研究，适合关注自动化红队工具与 Agent 安全应用的人了解。",
           "href": "https://github.com/BitterSecurity/Decepticon",
-          "meta": "28,234 stars · Python"
+          "meta": "29,445 stars · Python"
         },
         {
-          "id": "github:NVIDIA/warp",
-          "title": "NVIDIA/warp",
-          "summary": "Warp 是 NVIDIA 推出的 Python 框架，用于 GPU 加速的仿真、机器人和机器学习。它让开发者用 Python 编写高性能计算与仿真逻辑，适合机器人、物理仿真和 AI 训练相关场景。",
-          "href": "https://github.com/NVIDIA/warp",
-          "meta": "8,687 stars · Python"
+          "id": "github:Thysrael/Horizon",
+          "title": "Thysrael/Horizon",
+          "summary": "用 AI 构建的个人新闻雷达，目标是减少信息噪音、提升有效信号。适合希望按自身关注点聚合和筛选资讯的用户，作为个性化信息入口来使用。",
+          "href": "https://github.com/Thysrael/Horizon",
+          "meta": "23,322 stars · Python"
         },
         {
-          "id": "github:lusor-ai/lusor",
-          "title": "lusor-ai/lusor",
-          "summary": "Lusor 旨在把 Agent 带到移动端，支持在云端规模化部署真实的 iPhone 和 Android 设备。它面向需要在真实移动设备上运行智能体任务的场景，值得关注其设备云与 Agent 结合的方式。",
-          "href": "https://github.com/lusor-ai/lusor",
-          "meta": "2,591 stars · TypeScript"
+          "id": "github:thisnick/agent-wechat",
+          "title": "thisnick/agent-wechat",
+          "summary": "开源微信客户端替代方案，覆盖桌面端、命令行、API 以及面向 AI Agent 的接入方式。适合想把微信能力接入自动化流程或智能体的开发者参考。",
+          "href": "https://github.com/thisnick/agent-wechat",
+          "meta": "4,831 stars · Rust"
         },
         {
-          "id": "github:google/or-tools",
-          "title": "google/or-tools",
-          "summary": "or-tools 是 Google 的运筹优化工具集，覆盖组合优化、约束求解等常见问题。它适合需要做路径规划、排程、资源分配等优化任务的工程与研究场景，是成熟的基础工具库。",
-          "href": "https://github.com/google/or-tools",
-          "meta": "16,532 stars · C++"
+          "id": "github:shinyobjectz/raea",
+          "title": "shinyobjectz/raea",
+          "summary": "Render Anything Engine 让用户用自然语言告诉 AI 要做什么，再以 React 和 TypeScript 生成视频、动态图形、3D 与游戏，并在本地 GPU 上渲染。底层采用 Rust 与 Bevy，支持 macOS、Linux 和 Windows。",
+          "href": "https://github.com/shinyobjectz/raea",
+          "meta": "7,160 stars · TypeScript"
         },
         {
-          "id": "github:yushui2022/Moltskin-Browser",
-          "title": "yushui2022/Moltskin-Browser",
-          "summary": "Moltskin-Browser 是基于修改版 Chromium 的开源反检测指纹浏览器，提供隔离配置、代理和本地运行时，并面向 Claude、GPT/Codex、Antigravity 与 MCP 等 AI Agent。它适合关注多账号隔离、指纹环境与 Agent 浏览器自动化的用户。",
-          "href": "https://github.com/yushui2022/Moltskin-Browser",
-          "meta": "1,689 stars · Python"
+          "id": "github:infiniflow/ragflow",
+          "title": "infiniflow/ragflow",
+          "summary": "RAGFlow 从检索增强生成引擎发展为 agent-native 数据库，定位为上下文基础设施。适合需要为智能体提供检索与上下文管理能力的团队关注。",
+          "href": "https://github.com/infiniflow/ragflow",
+          "meta": "96,432 stars · Go"
         },
         {
           "id": "github:Panniantong/Agent-Reach",
           "title": "Panniantong/Agent-Reach",
-          "summary": "Agent-Reach 给 AI Agent 提供读取和搜索互联网的能力，覆盖 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台。它通过一个命令行工具统一接入，主打零 API 费用，适合需要多平台信息获取的 Agent 工作流。",
+          "summary": "为 AI Agent 提供“看见整个互联网”的能力，可读取和搜索 Twitter、Reddit、YouTube、GitHub、Bilibili、小红书等平台。通过统一 CLI 接入且不收取 API 费用，适合需要多平台信息获取的智能体项目。",
           "href": "https://github.com/Panniantong/Agent-Reach",
-          "meta": "128,618 stars · Python"
+          "meta": "129,673 stars · Python"
         },
         {
-          "id": "github:opendatalab/MinerU",
-          "title": "opendatalab/MinerU",
-          "summary": "MinerU 把 PDF、Office 等复杂文档转换成适合大模型使用的 Markdown 或 JSON，服务于 Agent 工作流。它适合需要批量解析文档、构建知识输入管线的场景，值得关注其对复杂版面的处理能力。",
-          "href": "https://github.com/opendatalab/MinerU",
-          "meta": "88,316 stars · Python"
+          "id": "github:mattpocock/skills",
+          "title": "mattpocock/skills",
+          "summary": "面向真实工程师的 Agent 技能集合，内容直接来自作者的 .agents 目录。适合想参考工程实践中如何组织和编写 Agent 技能的人。",
+          "href": "https://github.com/mattpocock/skills",
+          "meta": "360,176 stars · Shell"
+        },
+        {
+          "id": "github:pbakaus/impeccable",
+          "title": "pbakaus/impeccable",
+          "summary": "为编码 Agent 提供设计词汇表，可用 polish、bolder 等指令引导产出，用 critique、audit 做评审，并在交付前识别 AI 生成的粗糙设计。适合希望提升 AI 编码产物设计质量的开发者。",
+          "href": "https://github.com/pbakaus/impeccable",
+          "meta": "132,548 stars · Rust"
+        },
+        {
+          "id": "github:HeyPuter/everything",
+          "title": "HeyPuter/everything",
+          "summary": "Puter 发起的一项计划，目标是重新构建并将全球软件开源。项目体量宏大，适合关注开源软件重建与开放生态方向的开发者了解其进展。",
+          "href": "https://github.com/HeyPuter/everything",
+          "meta": "16,562 stars · JavaScript"
         }
       ]
     }
