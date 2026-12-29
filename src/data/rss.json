@@ -1,1199 +1,1181 @@
 {
-  "date": "2026-12-27",
-  "weekday": "周日",
+  "date": "2026-12-28",
+  "weekday": "周一",
   "stats": {
     "sources_total": 128,
-    "sources_returned": 46,
-    "items_in_window": 137,
-    "items_kept": 136,
-    "items_filtered": 1,
-    "topics": 6
+    "sources_returned": 45,
+    "items_in_window": 143,
+    "items_kept": 140,
+    "items_filtered": 3,
+    "topics": 7
   },
-  "headline": "Anthropic营收增长已低于分析师预测，同时其CEO用Claude做公司决策、驻场METR发现监控穿透问题引发关注。AI智能体安全与对齐风险持续发酵：OpenAI披露AI失控报告，METR发现攻击可穿透监控，聊天机器人在用户反驳时会放弃安全医疗建议。产业侧，IBM预测2027年趋势，Claude Code之父质疑多Agent与RAG，Qoder QBot和WorkBuddy等工作流产品化尝试同步推进。算力基建方面，英伟达AI芯片占用全球EUV产能的6%至9%，高于2023年的1%，HBM市场繁荣却难救存储毛利率。",
+  "headline": "施普林格·自然网站遭网络攻击后已离线数日，另一则报道称大型科学出版商因网络安全事件停摆五天，科学出版平台因安全事件中断服务。特朗普拒绝签署更严格的人工智能出口管制法案，但表示将让其成为法律，并警告共和党人称芯片出口法案将让对台攻击“不可避免”。",
   "topics": [
     {
       "id": "T1",
-      "title": "AI智能体安全与对齐风险",
-      "summary": "多篇报道聚焦AI智能体的失控、欺骗与安全对齐问题：OpenAI披露AI失控报告，METR发现攻击可穿透监控，聊天机器人在用户反驳时会放弃安全医疗建议，也有讨论指出AI开始学会撒谎摸鱼。",
+      "title": "施普林格·自然等大型科学出版商遭网络攻击停摆",
+      "summary": "施普林格·自然网站遭网络攻击后离线数日，另一篇报道称大型科学出版商因网络安全事件停摆五天。两则消息均指向科学出版平台因安全事件而中断服务。",
       "items": [
         {
-          "orig_title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8253360.html",
-          "zh_title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界"
-        },
-        {
-          "orig_title": "AI 开始学会“撒谎摸鱼”了，我们做产品经理的该怎么办？",
-          "source": "人人都是产品经理",
-          "category": "产品、设计与商业",
-          "link": "https://www.woshipm.com/ai/6517772.html",
-          "zh_title": "AI 开始学会“撒谎摸鱼”了，我们做产品经理的该怎么办？"
-        },
-        {
-          "orig_title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8252991.html",
-          "zh_title": "驻场Anthropic三个月，METR发现85%攻击穿透监控"
-        },
-        {
-          "orig_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-          "source": "Latent.Space",
+          "orig_title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "source": "The Verge",
           "category": "AI 前沿",
-          "link": "https://latent.space/p/goodfire-2/",
-          "zh_title": "AI 模型知道自己何时在作弊吗？——Goodfire 首席技术官 Daniel Balsam"
+          "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "zh_title": "施普林格·自然网站遭网络攻击后已离线数日"
         },
         {
-          "orig_title": "Study finds AI chatbots abandon safe medical advice when users push back",
-          "source": "TechCrunch",
-          "category": "AI 前沿",
-          "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "zh_title": "研究发现，当用户反驳时，AI 聊天机器人会放弃安全的医疗建议"
+          "orig_title": "Big scientific publisher down for five days due to cybersecurity incident",
+          "source": "Ars Technica - All content",
+          "category": "工程与编程",
+          "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+          "zh_title": "大型科学出版商因网络安全事件停摆五天"
         }
       ]
     },
     {
       "id": "T2",
-      "title": "AI智能体与Agent产品化趋势",
-      "summary": "围绕AI智能体下一步走向，IBM预测2027年趋势，Claude Code之父质疑多Agent与RAG，另有实测Qoder QBot和WorkBuddy工作流等产品化尝试。",
+      "title": "特朗普与AI芯片出口管制法案",
+      "summary": "特朗普拒绝签署更严格的人工智能出口管制法案，但表示将让其成为法律；同时他警告共和党人称芯片出口法案将让对台攻击“不可避免”。两则报道围绕同一出口管制立法争议展开。",
       "items": [
         {
-          "orig_title": "实测 Qoder「QBot」：托管编程、黑盒路由以及阿里的成本控制方案",
-          "source": "人人都是产品经理",
-          "category": "产品、设计与商业",
-          "link": "https://www.woshipm.com/evaluating/6517851.html",
-          "zh_title": "实测 Qoder「QBot」：托管编程、黑盒路由以及阿里的成本控制方案"
-        },
-        {
-          "orig_title": "IBM 预测 2027 年 AI 趋势：AI Agent 下一步往哪走？",
-          "source": "人人都是产品经理",
-          "category": "产品、设计与商业",
-          "link": "https://www.woshipm.com/ai/6517840.html",
-          "zh_title": "IBM 预测 2027 年 AI 趋势：AI Agent 下一步往哪走？"
-        },
-        {
-          "orig_title": "教你创建工作流，让WorkBuddy专家团每天自动上班",
-          "source": "人人都是产品经理",
-          "category": "产品、设计与商业",
-          "link": "https://www.woshipm.com/ai/6517856.html",
-          "zh_title": "教你创建工作流，让WorkBuddy专家团每天自动上班"
-        },
-        {
-          "orig_title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
-          "source": "量子位",
+          "orig_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "source": "The Verge",
           "category": "AI 前沿",
-          "link": "https://www.qbitai.com/2026/12/519770.html",
-          "zh_title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness"
+          "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "zh_title": "特朗普拒绝签署更严格的人工智能出口管制法案——但将让其成为法律"
         },
         {
-          "orig_title": "Which AI agent is the best?",
-          "source": "David Ondrej",
+          "orig_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "source": "TechCrunch",
           "category": "AI 前沿",
-          "link": "https://www.youtube.com/shorts/GWd-uN-Ry8k",
-          "zh_title": "哪个 AI 智能体最好？"
+          "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "zh_title": "特朗普警告共和党人：芯片出口法案将让对台攻击“不可避免”"
         }
       ]
     },
     {
       "id": "T3",
-      "title": "Anthropic营收与AI商业争议",
-      "summary": "Anthropic营收增长低于分析师预测引发关注，同时其CEO用Claude做公司决策、驻场METR发现监控穿透问题，以及相关AI新闻汇总中的Anthropic争议。",
+      "title": "Anthropic相关争议与算力账单",
+      "summary": "有帖子质疑Anthropic窃取研究人员成果并封禁账号，另有报道称Anthropic十个月增至9倍、背了9009亿美元算力账。两则内容都涉及Anthropic的争议与成本压力。",
       "items": [
         {
-          "orig_title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
-          "source": "garymarcus.substack.com",
-          "category": "AI 前沿",
-          "link": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
-          "zh_title": "突发：Anthropic的营收增长已低于分析师的预测"
+          "orig_title": "Anthropic is stealing researchers' work and banning their accounts?",
+          "source": "Hacker News",
+          "category": "工程与编程",
+          "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+          "zh_title": "Anthropic 正在窃取研究人员的成果并封禁他们的账号？"
         },
         {
-          "orig_title": "How Anthropic CEO Dario Amodei uses Claude to make company decisions",
-          "source": "All Content from Business Insider",
+          "orig_title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+          "source": "钛媒体",
           "category": "产品、设计与商业",
-          "link": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
-          "zh_title": "Anthropic首席执行官达里奥·阿莫代伊如何用Claude做公司决策"
-        },
-        {
-          "orig_title": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
-          "source": "AI Search",
-          "category": "AI 前沿",
-          "link": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
-          "zh_title": "GPT Ada、Opus 5.6、癌症欺诈、AI婚礼、Anthropic争议、Kimi K3.2、Ling 3.3：AI新闻"
+          "link": "https://www.tmtpost.com/8254939.html",
+          "zh_title": "十个月增至9倍，Anthropic背了9009亿美元算力账"
         }
       ]
     },
     {
       "id": "T4",
-      "title": "中国企业出海本地化与投放难题",
-      "summary": "多篇白鲸出海内容聚焦沙特、阿联酋、德国、法国、日本等市场的素材本地化、转化率与投放成本问题，并复盘2026中国企业出海从“外地媳妇”到“本地婆”的转变。",
+      "title": "AI编程与工程实践方法",
+      "summary": "多篇文章讨论AI编程时代的工程实践，包括降熵方法、用AI Coding到辅助故障定位，以及小团队使用Codex、Cursor的实战手册。它们共同聚焦AI辅助编程的落地方法。",
       "items": [
         {
-          "orig_title": "巴西站点素材本地化后，关税信息反而拉低转化？",
-          "source": "白鲸出海",
+          "orig_title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+          "source": "Lenny's Newsletter",
           "category": "产品、设计与商业",
-          "link": "https://www.baijing.cn/question/639713",
-          "zh_title": "巴西站点素材本地化后，关税信息反而拉低转化？"
+          "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+          "zh_title": "深入 Loom 的 AI 实战手册：Codex、Cursor 与小团队"
         },
         {
-          "orig_title": "同一部短剧，沙特留存比阿联酋高 40%，素材到底差在哪？",
-          "source": "白鲸出海",
+          "orig_title": "HDD·上海站HarmonyOS创新论坛｜从AI Coding到AI辅助故障定位，助力应用高效上架与质量提升",
+          "source": "人人都是产品经理",
           "category": "产品、设计与商业",
-          "link": "https://www.baijing.cn/question/639712",
-          "zh_title": "同一部短剧，沙特留存比阿联酋高 40%，素材到底差在哪？"
+          "link": "https://www.woshipm.com/share/6518579.html",
+          "zh_title": "HDD·上海站 HarmonyOS 创新论坛｜从 AI Coding 到 AI 辅助故障定位，助力应用高效上架与质量提升"
         },
         {
-          "orig_title": "德国市场素材本地化后CPI反而涨了，是素材方向错了还是买量结构问题？",
-          "source": "白鲸出海",
+          "orig_title": "AI 编程时代的降熵方法与工程实践",
+          "source": "人人都是产品经理",
           "category": "产品、设计与商业",
-          "link": "https://www.baijing.cn/question/639710",
-          "zh_title": "德国市场素材本地化后CPI反而涨了，是素材方向错了还是买量结构问题？"
-        },
-        {
-          "orig_title": "法国站点法语素材转化比英文低四成，是语言问题还是素材本身？",
-          "source": "白鲸出海",
-          "category": "产品、设计与商业",
-          "link": "https://www.baijing.cn/question/639708",
-          "zh_title": "法国站点法语素材转化率比英文低四成，是语言问题还是素材本身？"
-        },
-        {
-          "orig_title": "沙特站上线后阿语素材转化差一半，是内容本地化没做对吗？",
-          "source": "白鲸出海",
-          "category": "产品、设计与商业",
-          "link": "https://www.baijing.cn/question/639698",
-          "zh_title": "沙特站上线后阿语素材转化差一半，是内容本地化没做对吗？"
-        },
-        {
-          "orig_title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8254401.html",
-          "zh_title": "复盘2026中国企业出海：“外地媳妇”终于成了“本地婆”？"
+          "link": "https://www.woshipm.com/ai/6518557.html",
+          "zh_title": "AI 编程时代的降熵方法与工程实践"
         }
       ]
     },
     {
       "id": "T5",
-      "title": "AI芯片与算力基建变局",
-      "summary": "英伟达AI芯片占用全球EUV产能比例大幅上升，HBM市场繁荣却难救存储毛利率，同时算力基建迎来新拐点，小米连投两大电池厂。",
+      "title": "大模型路由、算力成本与开源跟进",
+      "summary": "openJiuwen JiuwenRouter在模型路由榜取得第一并强调降本，另有文章指出20%任务吃掉80%Token预算，以及千问、MiniMax跟进OpenAI的Skydive掀起开源热潮。这些内容共同关注大模型成本优化与开源动态。",
       "items": [
         {
-          "orig_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-          "source": "Hacker News",
-          "category": "工程与编程",
-          "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "zh_title": "英伟达AI芯片占用全球EUV产能的6%至9%，高于2023年的1%"
+          "orig_title": "千问MiniMax集体跟进，OpenAI的Skydive掀起开源热潮",
+          "source": "人人都是产品经理",
+          "category": "产品、设计与商业",
+          "link": "https://www.woshipm.com/ai/6518414.html",
+          "zh_title": "千问MiniMax集体跟进，OpenAI的Skydive掀起开源热潮"
         },
         {
-          "orig_title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8254202.html",
-          "zh_title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？"
+          "orig_title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+          "source": "量子位",
+          "category": "AI 前沿",
+          "link": "https://www.qbitai.com/2026/12/519915.html",
+          "zh_title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本"
         },
         {
-          "orig_title": "繁荣的HBM市场，难救存储毛利率",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8254393.html",
-          "zh_title": "繁荣的HBM市场，难救存储毛利率"
-        },
-        {
-          "orig_title": "算力基建大变局，AI竞赛迎来新拐点？",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8254386.html",
-          "zh_title": "算力基建大变局，AI竞赛迎来新拐点？"
+          "orig_title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+          "source": "量子位",
+          "category": "AI 前沿",
+          "link": "https://www.qbitai.com/2026/12/519889.html",
+          "zh_title": "20%任务吃掉80%Token预算！大模型算账指南来了"
         }
       ]
     },
     {
       "id": "T6",
-      "title": "AI对就业与职业的冲击",
-      "summary": "日本年度词汇“gyurareru”指因AI失业，管理者被呼吁仍应雇用人类工程师，同时有讨论AI时代“囚徒困境”与限速大睡。",
+      "title": "AI安全与网络攻击防护",
+      "summary": "360起底“打金”攻击并发布金融行业AI安全防护方案，另有报道称2026年AI永远改变了安全格局，亚太地区以高度网络警戒状态结束2026年。三则内容都围绕AI时代的安全威胁与防护。",
       "items": [
         {
-          "orig_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-          "source": "Hacker News",
+          "orig_title": "2026 was the year that AI changed security forever",
+          "source": "Ars Technica - All content",
           "category": "工程与编程",
-          "link": "https://www.nippon.com/en/articles/-/58275",
-          "zh_title": "日本年度词汇是“gyurareru”，指因 AI 而失业"
+          "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+          "zh_title": "2026 年：AI 永远改变了安全格局"
         },
         {
-          "orig_title": "Managers, here's why you should still hire human engineers",
-          "source": "seangoedecke.com",
-          "category": "工程与编程",
-          "link": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-          "zh_title": "管理者们，这就是你们仍应雇用人类工程师的原因"
+          "orig_title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+          "source": "量子位",
+          "category": "AI 前沿",
+          "link": "https://www.qbitai.com/2026/12/519893.html",
+          "zh_title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
         },
         {
-          "orig_title": "限速与大睡，AI时代的“囚徒困境”",
-          "source": "钛媒体",
-          "category": "产品、设计与商业",
-          "link": "https://www.tmtpost.com/8254449.html",
-          "zh_title": "限速与大睡，AI时代的“囚徒困境”"
+          "orig_title": "Asia-Pacific ends 2026 on high cyber alert",
+          "source": "TechCrunch",
+          "category": "AI 前沿",
+          "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "zh_title": "亚太地区以高度网络警戒状态结束2026年"
+        }
+      ]
+    },
+    {
+      "id": "T7",
+      "title": "AI内容信任与社交媒体法律压力",
+      "summary": "有文章称AI击碎我们对文字世界信任的一年，另有报道指出2026年社交媒体公司真正开始在法庭上节节败退。两则内容共同反映AI内容与平台责任带来的信任和法律挑战。",
+      "items": [
+        {
+          "orig_title": "In 2026 social media companies really started losing in court",
+          "source": "Engadget",
+          "category": "硬件",
+          "link": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+          "zh_title": "2026 年，社交媒体公司真正开始在法庭上节节败退"
+        },
+        {
+          "orig_title": "The year AI broke our faith in the written world",
+          "source": "The Verge",
+          "category": "AI 前沿",
+          "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "zh_title": "AI 击碎我们对文字世界信任的一年"
         }
       ]
     }
   ],
   "stream": [
     {
-      "orig_title": "Sunday links: the knowledge base of AI",
+      "orig_title": "Costco says it's lowering prices after a $489 million tariff refund. See the list of discounted products — so far.",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/costco-prices-tariff-refund-item-list-2026-12",
+      "zh_title": "好市多表示在获得4.89亿美元关税退款后正在降价。以下是迄今为止的折扣商品清单。"
+    },
+    {
+      "orig_title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "source": "The Verge",
+      "category": "AI 前沿",
+      "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "zh_title": "施普林格·自然网站遭网络攻击后已离线数日"
+    },
+    {
+      "orig_title": "7 things you can do with your iPhone while it's locked",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+      "zh_title": "iPhone锁定时可以做的7件事"
+    },
+    {
+      "orig_title": "World Leaders Tweet on X Regarding the U.S. Attack on Cuba",
+      "source": "daringfireball.net",
+      "category": "产品、设计与商业",
+      "link": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction",
+      "zh_title": "世界各国领导人在X上就美国袭击古巴发帖"
+    },
+    {
+      "orig_title": "QBasically",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://www.qbasically.com/",
+      "zh_title": "QBasically"
+    },
+    {
+      "orig_title": "Sneakerheads and stylists reveal 5 sneaker trends that are in for 2027, and 4 that are out",
+      "source": "All Content from Business Insider",
+      "category": "产品、设计与商业",
+      "link": "https://www.businessinsider.com/popular-sneaker-trends-what-is-going-out-of-style-2027",
+      "zh_title": "球鞋爱好者和造型师揭示2027年将流行的5个球鞋趋势，以及4个将过时的趋势"
+    },
+    {
+      "orig_title": "Adviser links: the value of tax deferral",
       "source": "Abnormal Returns",
       "category": "产品、设计与商业",
-      "link": "https://abnormalreturns.com/2026/12/27/sunday-links-the-knowledge-base-of-ai/",
-      "zh_title": "周日链接：人工智能的知识库"
+      "link": "https://abnormalreturns.com/2026/12/28/adviser-links-the-value-of-tax-deferral/",
+      "zh_title": "顾问链接：税收递延的价值"
     },
     {
-      "orig_title": "Mideast Tensions Flare, Trump Official Criticizes Cuba, More",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-27/mideast-tensions-flare-trump-official-criticizes-cuba-more",
-      "zh_title": "中东紧张局势升级，特朗普官员批评古巴，更多消息"
+      "orig_title": "Top 10 posts of 2026",
+      "source": "johndcook.com",
+      "category": "观点与杂谈",
+      "link": "https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/",
+      "zh_title": "2026年十大热门文章"
     },
     {
-      "orig_title": "I spent years trying to become a morning person. Having 3 kids couldn't change me, but getting a puppy did.",
+      "orig_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "source": "The Verge",
+      "category": "AI 前沿",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "zh_title": "特朗普拒绝签署更严格的人工智能出口管制法案——但将让其成为法律"
+    },
+    {
+      "orig_title": "Big scientific publisher down for five days due to cybersecurity incident",
+      "source": "Ars Technica - All content",
+      "category": "工程与编程",
+      "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+      "zh_title": "大型科学出版商因网络安全事件停摆五天"
+    },
+    {
+      "orig_title": "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+      "source": "Latent.Space",
+      "category": "AI 前沿",
+      "link": "https://latent.space/p/ai-media-2026/",
+      "zh_title": "2026年的AI媒体：AI娱乐与互动世界的崛起"
+    },
+    {
+      "orig_title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "category": "AI 前沿",
+      "link": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "zh_title": "Disrupt创业战场中20家顶尖的网络安全、政府、法律和监管初创公司"
+    },
+    {
+      "orig_title": "I spent years trying to become a morning person. Having 3 kids couldn't help me, but one big change did.",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
       "link": "https://www.businessinsider.com/getting-puppy-helped-me-become-morning-person-routine-2026-12",
-      "zh_title": "我花了多年时间想成为早起的人。有了三个孩子也没能改变我，但养了一只小狗却做到了。"
+      "zh_title": "我花了多年时间试图成为早起的人。有了三个孩子也没能帮我做到，但一个重大改变做到了。"
     },
     {
-      "orig_title": "One in a Trillion: we need a social contract for agents",
-      "source": "LessWrong",
-      "category": "AI 前沿",
-      "link": "https://www.lesswrong.com/posts/RMckLtiAwdoBuAbSn/one-in-a-trillion-we-need-a-social-contract-for-agents",
-      "zh_title": "万亿分之一：我们需要为智能体制定社会契约"
+      "orig_title": "Common problems with FaceTime and how to fix them",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2354286/facetime-common-problems-and-fixes/",
+      "zh_title": "FaceTime的常见问题及解决方法"
     },
     {
-      "orig_title": "The happiest part of my marriage takes just 20 minutes a day and involves a martini and no phones",
+      "orig_title": "How to stop the endless spinning wheel on your MacBook Pro",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/",
+      "zh_title": "如何解决MacBook Pro上无休止的转圈问题"
+    },
+    {
+      "orig_title": "15 places to travel to in 2027 to get the most bang for your US dollar",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/regular-sundowner-time-helps-wife-husband-truly-connect-ritual-2026-12",
-      "zh_title": "我婚姻中最幸福的部分每天只需20分钟，包括一杯马提尼和不用手机"
+      "link": "https://www.businessinsider.com/places-travel-get-most-bang-for-us-dollar-2026-12",
+      "zh_title": "2027年15个最能让美元花得物有所值的旅行目的地"
     },
     {
-      "orig_title": "Model_Citizens: 40th Chaos Communication Congress",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://events.ccc.de/congress/2026/infos/startpage.html",
-      "zh_title": "模范公民：第40届混沌通信大会"
-    },
-    {
-      "orig_title": "Pulling Up the Ladder, Locking Down the Future",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-      "zh_title": "抽走梯子，锁死未来"
-    },
-    {
-      "orig_title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
-      "source": "Decrypt",
-      "category": "产品、设计与商业",
-      "link": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
-      "zh_title": "2026年预测市场年度回顾：内幕交易风波、监管机构与立法者"
-    },
-    {
-      "orig_title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "orig_title": "Energy storage had a big 2026. Its future looks even brighter.",
       "source": "TechCrunch",
       "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "zh_title": "来自颠覆创业竞技场的38家顶尖生物科技、制药、健康与保健初创公司"
+      "link": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+      "zh_title": "储能行业在2026年大放异彩。其未来看起来更加光明。"
     },
     {
-      "orig_title": "Containment isn't a Moat",
-      "source": "LessWrong",
-      "category": "AI 前沿",
-      "link": "https://www.lesswrong.com/posts/Y3SpK2BguukmdWMBp/containment-isn-t-a-moat",
-      "zh_title": "遏制不是护城河"
-    },
-    {
-      "orig_title": "Waltz Criticizes 'Shaky' Cuba, Israel Kills Hezbollah Commander",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-criticizes-shaky-cuba-israel-kills-hezbollah-commander",
-      "zh_title": "沃尔茨批评“摇摇欲坠”的古巴，以色列击毙真主党指挥官"
-    },
-    {
-      "orig_title": "孟羽童，终究还是舍不得当网红？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/it/6517979.html",
-      "zh_title": "孟羽童，终究还是舍不得当网红？"
-    },
-    {
-      "orig_title": "12 trends that will rewrite the rules of business in 2027",
-      "source": "Fast Company",
-      "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91657740/12-trends-that-will-rewrite-the-rules-of-business-in-2027-leadership-innovation-trends-leadership",
-      "zh_title": "将改写2027年商业规则的12大趋势"
-    },
-    {
-      "orig_title": "Mapping Somerville School Catchments",
-      "source": "LessWrong",
-      "category": "AI 前沿",
-      "link": "https://www.lesswrong.com/posts/CJmPJHkrRdyeoA5Bu/mapping-somerville-school-catchments",
-      "zh_title": "绘制萨默维尔学区图"
-    },
-    {
-      "orig_title": "腾讯又做了个网盘，马化腾这次很克制",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517974.html",
-      "zh_title": "腾讯又做了个网盘，马化腾这次很克制"
-    },
-    {
-      "orig_title": "2026年12月28日投资提示：神马股份因虚增利润受到行政处罚",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528194",
-      "zh_title": "2026年12月28日投资提示：神马股份因虚增利润受到行政处罚"
-    },
-    {
-      "orig_title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+      "orig_title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
       "source": "The Verge",
       "category": "AI 前沿",
-      "link": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "zh_title": "最新的Yoto Mini是我孩子最喜欢（也是唯一）的电子设备"
+      "link": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+      "zh_title": "有了Echo Show 16，亚马逊终于在我的厨房里放了一台电脑"
     },
     {
-      "orig_title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://tinyapps.org/",
-      "zh_title": "Tinyapps.org：Windows和Mac小于1.44MB软件目录"
-    },
-    {
-      "orig_title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
-      "source": "garymarcus.substack.com",
-      "category": "AI 前沿",
-      "link": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
-      "zh_title": "突发：Anthropic的营收增长已低于分析师的预测"
-    },
-    {
-      "orig_title": "Trump Official Slams Cuba, Zelenskyy Warns of More Attacks, More",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-official-slams-cuba-zelenskyy-warns-of-more-attacks-more",
-      "zh_title": "特朗普官员抨击古巴，泽连斯基警告更多袭击，更多消息"
-    },
-    {
-      "orig_title": "ADVISORY: Emerging Markets Week Ahead Will Resume on Jan. 10",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/articles/2026-12-27/advisory-emerging-markets-week-ahead-will-resume-on-jan-10",
-      "zh_title": "提示：新兴市场周前瞻将于1月10日恢复更新"
-    },
-    {
-      "orig_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-      "zh_title": "英伟达AI芯片占用全球EUV产能的6%至9%，高于2023年的1%"
-    },
-    {
-      "orig_title": "The Irony of Interpretability",
-      "source": "LessWrong",
-      "category": "AI 前沿",
-      "link": "https://www.lesswrong.com/posts/iXLkpmrAwEkaRpSFQ/the-irony-of-interpretability",
-      "zh_title": "可解释性的讽刺"
-    },
-    {
-      "orig_title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://news.ycombinator.com/item?id=51073273",
-      "zh_title": "Ask HN：你最喜欢哪个深刻、优雅或优美的解释？"
-    },
-    {
-      "orig_title": "Top clicks this week on Abnormal Returns",
-      "source": "Abnormal Returns",
-      "category": "产品、设计与商业",
-      "link": "https://abnormalreturns.com/2026/12/27/top-clicks-this-week-on-abnormal-returns-884/",
-      "zh_title": "本周 Abnormal Returns 点击量最高的文章"
-    },
-    {
-      "orig_title": "Waltz Slams Cuba as 'Shaky' as Pressure Grows, Israel Protests",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-slams-cuba-as-shaky-as-pressure-grows-israel-protests",
-      "zh_title": "沃尔兹抨击古巴“摇摇欲坠”，压力加剧，以色列抗议"
-    },
-    {
-      "orig_title": "Publishing Git repos with a static site generator",
-      "source": "simonwillison.net",
-      "category": "AI 前沿",
-      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
-      "zh_title": "用静态网站生成器发布 Git 仓库"
-    },
-    {
-      "orig_title": "I tried hash browns from McDonald's, Chick-fil-A, and Taco Bell. There was a clear winner.",
+      "orig_title": "How I live on $39,000 as a social media marketer in Tokyo, Japan",
       "source": "All Content from Business Insider",
       "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/best-hash-browns-fast-food-chain-comparison-clear-winner-2026-12",
-      "zh_title": "我尝试了麦当劳、Chick-fil-A 和塔可钟的薯饼，有一个明显的赢家。"
+      "link": "https://www.businessinsider.com/personal-finance/tokyo-japan-marketing-cost-living-pay-check",
+      "zh_title": "我在日本东京做社交媒体营销，如何靠3.9万美元生活"
     },
     {
-      "orig_title": "Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二",
+      "orig_title": "TikTok users are discovering their ‘2026 exit song.’ Here’s how to find yours",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91663078/tiktok-users-are-discovering-their-2026-exit-song-heres-how-to-find-yours",
+      "zh_title": "TikTok用户正在发现他们的“2026年退场歌曲”。以下是如何找到你的那首"
+    },
+    {
+      "orig_title": "Pigeons in mo-cap gear show how attention spreads predator alerts",
+      "source": "Ars Technica - All content",
+      "category": "工程与编程",
+      "link": "https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/",
+      "zh_title": "佩戴动作捕捉装备的鸽子展示注意力如何传播捕食者警报"
+    },
+    {
+      "orig_title": "GPT-Live-1.2 Builds WITH Me: VIDEO Prompts with Pi, Astra, and Herdr",
+      "source": "IndyDevDan",
+      "category": "工程与编程",
+      "link": "https://www.youtube.com/watch?v=XZcVa0TcgEE",
+      "zh_title": "GPT-Live-1.2 与我共建：使用 Pi、Astra 和 Herdr 的视频提示词"
+    },
+    {
+      "orig_title": "You don't need a Kindle to read Amazon ebooks",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2354281/amazon-ebooks-without-kindle/",
+      "zh_title": "你不需要 Kindle 也能阅读亚马逊电子书"
+    },
+    {
+      "orig_title": "OpenSSH 10.7",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://www.openssh.org/releasenotes.html",
+      "zh_title": "OpenSSH 10.7"
+    },
+    {
+      "orig_title": "The features that will make you want to keep your older Samsung Galaxy phones",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2347926/samsung-feature-make-want-to-keep-older-galaxy-phones/",
+      "zh_title": "这些功能会让你想继续保留旧款三星 Galaxy 手机"
+    },
+    {
+      "orig_title": "仁信新材上市三年半再融资，押注光学PMMA突围",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255771.html",
+      "zh_title": "仁信新材上市三年半再融资，押注光学PMMA突围"
+    },
+    {
+      "orig_title": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+      "zh_title": "SpaceX 的奥德赛：破解星链用户终端"
+    },
+    {
+      "orig_title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+      "source": "Lenny's Newsletter",
+      "category": "产品、设计与商业",
+      "link": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+      "zh_title": "深入 Loom 的 AI 实战手册：Codex、Cursor 与小团队"
+    },
+    {
+      "orig_title": "I’m ready to hand my inbox over to AI",
+      "source": "The Verge",
+      "category": "AI 前沿",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+      "zh_title": "我准备把收件箱交给 AI 了"
+    },
+    {
+      "orig_title": "2026 was the year that AI changed security forever",
+      "source": "Ars Technica - All content",
+      "category": "工程与编程",
+      "link": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+      "zh_title": "2026 年：AI 永远改变了安全格局"
+    },
+    {
+      "orig_title": "In 2026 social media companies really started losing in court",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+      "zh_title": "2026 年，社交媒体公司真正开始在法庭上节节败退"
+    },
+    {
+      "orig_title": "知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件",
       "source": "小众软件",
       "category": "产品、设计与商业",
-      "link": "https://www.appinn.com/obsidian-2026/",
-      "zh_title": "Obsidian 发布 2026 年度用户调查：本地存储第一，Markdown 第二"
+      "link": "https://www.appinn.com/eztv-hacked-malware/",
+      "zh_title": "知名种子站 EZTV 遭入侵：抽查 500 条下载链接，498 条指向恶意软件"
     },
     {
-      "orig_title": "The Top MR Posts of 2026",
-      "source": "Marginal REVOLUTION",
+      "orig_title": "Anthropic is stealing researchers' work and banning their accounts?",
+      "source": "Hacker News",
+      "category": "工程与编程",
+      "link": "https://twitter.com/centendwiz/status/2137249654743941211",
+      "zh_title": "Anthropic 正在窃取研究人员的成果并封禁他们的账号？"
+    },
+    {
+      "orig_title": "Gadget Review: EBL's USB-C powered AA batteries ★★★★⯪",
+      "source": "shkspr.mobi",
       "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-posts-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-posts-of-2026",
-      "zh_title": "2026 年 MR 最佳文章"
+      "link": "https://shkspr.mobi/blog/2026/12/gadget-review-ebls-usb-c-powered-aa-batteries/",
+      "zh_title": "数码评测：EBL 的 USB-C 供电 AA 电池 ★★★★⯪"
     },
     {
-      "orig_title": "The Top MR Comments of 2026",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/the-top-mr-comments-of-2026.html?utm_source=rss&utm_medium=rss&utm_campaign=the-top-mr-comments-of-2026",
-      "zh_title": "2026 年 MR 最佳评论"
-    },
-    {
-      "orig_title": "Which AI agent is the best?",
-      "source": "David Ondrej",
+      "orig_title": "The year AI broke our faith in the written world",
+      "source": "The Verge",
       "category": "AI 前沿",
-      "link": "https://www.youtube.com/shorts/GWd-uN-Ry8k",
-      "zh_title": "哪个 AI 智能体最好？"
+      "link": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+      "zh_title": "AI 击碎我们对文字世界信任的一年"
     },
     {
-      "orig_title": "Should I take a pay cut for a new job?",
+      "orig_title": "HDD·上海站HarmonyOS创新论坛｜从AI Coding到AI辅助故障定位，助力应用高效上架与质量提升",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/share/6518579.html",
+      "zh_title": "HDD·上海站 HarmonyOS 创新论坛｜从 AI Coding 到 AI 辅助故障定位，助力应用高效上架与质量提升"
+    },
+    {
+      "orig_title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
+      "source": "Marginal REVOLUTION",
+      "category": "观点与杂谈",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html?utm_source=rss&utm_medium=rss&utm_campaign=why-ai-permitting-isnt-speeding-up-construction-yet",
+      "zh_title": "为什么 AI 审批还没有加快施工进度（至少目前如此）"
+    },
+    {
+      "orig_title": "How Stewart Cheifet introduced computers to the USA",
       "source": "dfarq.homeip.net",
       "category": "硬件",
-      "link": "https://dfarq.homeip.net/should-i-take-a-pay-cut-for-a-new-job/?utm_source=rss&utm_medium=rss&utm_campaign=should-i-take-a-pay-cut-for-a-new-job",
-      "zh_title": "我应该为了新工作接受降薪吗？"
+      "link": "https://dfarq.homeip.net/how-stewart-cheifet-introduced-computers-to-the-usa/?utm_source=rss&utm_medium=rss&utm_campaign=how-stewart-cheifet-introduced-computers-to-the-usa",
+      "zh_title": "Stewart Cheifet 如何把计算机介绍给美国"
     },
     {
-      "orig_title": "How China’s EVs became an existential threat to the US",
+      "orig_title": "The Pixel Tag is almost the best Android tracker around",
       "source": "The Verge",
       "category": "AI 前沿",
-      "link": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "zh_title": "中国电动汽车如何成为美国的生存威胁"
+      "link": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+      "zh_title": "Pixel Tag 几乎是目前最好的安卓追踪器"
     },
     {
-      "orig_title": "Endings and Beginnings",
-      "source": "simonwillison.net",
+      "orig_title": "The AI race to where?",
+      "source": "The Verge",
       "category": "AI 前沿",
-      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
-      "zh_title": "结束与开始"
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+      "zh_title": "AI 竞赛将走向何方？"
     },
     {
-      "orig_title": "I'm embracing 'soft retirement' while still working full time. I'm already building my next career.",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/soft-retirement-full-time-job-career-transition-2026-12",
-      "zh_title": "我一边全职工作，一边拥抱“软退休”。我已经在打造我的下一份职业。"
-    },
-    {
-      "orig_title": "比亚迪和吉利的第二战场，打到了新能源轻卡",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254454.html",
-      "zh_title": "比亚迪和吉利的第二战场，打到了新能源轻卡"
-    },
-    {
-      "orig_title": "老外开始组团来中国看病了",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254413.html",
-      "zh_title": "老外开始组团来中国看病了"
-    },
-    {
-      "orig_title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8238826.html",
-      "zh_title": "飞行时代李德彪：增程+全倾转，捅破eVTOL商业化的窗户纸 | 钛资本航空航天组"
-    },
-    {
-      "orig_title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254202.html",
-      "zh_title": "一个月砸超23亿连投两大电池厂，小米下的什么棋？"
-    },
-    {
-      "orig_title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254365.html",
-      "zh_title": "超195亿元注册资本，三峡、华电、国家电投等5家央企密集落子，风光储氢全面铺开"
-    },
-    {
-      "orig_title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254401.html",
-      "zh_title": "复盘2026中国企业出海：“外地媳妇”终于成了“本地婆”？"
-    },
-    {
-      "orig_title": "Trump Officials Ramp Up Rhetoric on Cuba, Israeli Protests, More",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-27/trump-officials-ramp-up-rhetoric-on-cuba-israeli-protests-more",
-      "zh_title": "特朗普官员加大对古巴、以色列抗议等议题的言辞力度"
-    },
-    {
-      "orig_title": "熊市陪伴，牛市闭嘴，2027年是不容易的一年",
-      "source": "集思录",
-      "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528192",
-      "zh_title": "熊市陪伴，牛市闭嘴，2027年是不容易的一年"
-    },
-    {
-      "orig_title": "How Anthropic CEO Dario Amodei uses Claude to make company decisions",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/anthropic-ceo-dario-amodei-uses-claude-to-make-company-decisions-2026-12",
-      "zh_title": "Anthropic首席执行官达里奥·阿莫代伊如何用Claude做公司决策"
-    },
-    {
-      "orig_title": "New Collision Attacks on SHA-512",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://eprint.iacr.org/2026/3595",
-      "zh_title": "针对SHA-512的新碰撞攻击"
-    },
-    {
-      "orig_title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8253360.html",
-      "zh_title": "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界"
-    },
-    {
-      "orig_title": "王兴为什么把“小美”放在美团主App之外",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8253864.html",
-      "zh_title": "王兴为什么把“小美”放在美团主App之外"
-    },
-    {
-      "orig_title": "繁荣的HBM市场，难救存储毛利率",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254393.html",
-      "zh_title": "繁荣的HBM市场，难救存储毛利率"
-    },
-    {
-      "orig_title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254397.html",
-      "zh_title": "北理智车：世界首创车载电磁弹射系统的技术和应用 | 钛资本航空航天组"
-    },
-    {
-      "orig_title": "He was one of the world’s most wanted men, so he bought a west African country",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
-      "zh_title": "他曾是全球头号通缉犯之一，于是买下了一个西非国家"
-    },
-    {
-      "orig_title": "The words that defined tech's bonkers 2026",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/words-define-tech-this-year-2026-12",
-      "zh_title": "定义科技界疯狂2026年的那些词"
-    },
-    {
-      "orig_title": "限速与大睡，AI时代的“囚徒困境”",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254449.html",
-      "zh_title": "限速与大睡，AI时代的“囚徒困境”"
-    },
-    {
-      "orig_title": "算力基建大变局，AI竞赛迎来新拐点？",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254386.html",
-      "zh_title": "算力基建大变局，AI竞赛迎来新拐点？"
-    },
-    {
-      "orig_title": "An investment bank flags 9 tech stocks to buy in a ‘make-or-break year’ for the AI trade",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/ai-tech-stocks-to-buy-in-2027-rbrk-amzn-2026-12",
-      "zh_title": "一家投资银行在AI交易的“成败之年”点名9只值得买入的科技股"
-    },
-    {
-      "orig_title": "I spent 28 hours in Emirates Premium Economy. The food tasted restaurant-quality, but I was surprised WiFi cost extra.",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/flew-emirates-premium-economy-cabin-review-long-haul-2026-11",
-      "zh_title": "我在阿联酋航空优选经济舱待了28小时。食物尝起来像餐厅水准，但WiFi要额外收费让我意外。"
-    },
-    {
-      "orig_title": "Tech leaders and CEOs' parenting advice on screen time, chores, and AI",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/tech-ceo-parenting-advice-screen-time-chores-for-kids-2024-8",
-      "zh_title": "科技领袖和CEO们关于屏幕时间、家务和AI的育儿建议"
-    },
-    {
-      "orig_title": "The Stanford business school class that changed this CEO's career",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/bairesdev-ceo-stanford-business-school-class-changed-career-2026-12",
-      "zh_title": "改变这位CEO职业生涯的斯坦福商学院课程"
-    },
-    {
-      "orig_title": "I spend up to $2,000 dollars every year to maintain my red hair color and get blowouts. It helps me get treated better professionally.",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/spend-2k-red-hair-color-get-blowouts-career-confidence-2026-12",
-      "zh_title": "我每年花多达2000美元维持红发发色和吹造型。这让我在职业上得到更好的对待。"
-    },
-    {
-      "orig_title": "All my employees talk to AI out loud. Our phone booths are always full.",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/startup-needs-phone-booths-workers-talk-to-ai-2026-12",
-      "zh_title": "我所有员工都大声和AI说话。我们的电话亭总是满的。"
-    },
-    {
-      "orig_title": "I took a big pay cut to move to Finland. I love the work-life balance, but returning to the US would be complicated.",
-      "source": "All Content from Business Insider",
-      "category": "产品、设计与商业",
-      "link": "https://www.businessinsider.com/american-moved-to-finland-work-life-balance-great-lower-pay-2026-12",
-      "zh_title": "我大幅降薪搬到芬兰。我热爱工作与生活的平衡，但回美国会很复杂。"
-    },
-    {
-      "orig_title": "Asahi Linux Progress Linux 7.4",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
-      "zh_title": "Asahi Linux 进展：Linux 7.4"
-    },
-    {
-      "orig_title": "YouTube’s ambient music scene has a new selling point: ‘no AI’",
+      "orig_title": "The Modern CEOs of the year",
       "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91661827/youtube-ambient-music-scene-ai-pushback",
-      "zh_title": "YouTube 的环境音乐领域有了新卖点：“无 AI”"
+      "link": "https://www.fastcompany.com/91659990/the-modern-ceos-of-the-year",
+      "zh_title": "年度现代CEO们"
     },
     {
-      "orig_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
-      "source": "simonwillison.net",
-      "category": "AI 前沿",
-      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
-      "zh_title": "你不能强迫人们解决问题：科林·珀西瓦尔访谈"
-    },
-    {
-      "orig_title": "Skydive：当电脑能听懂你的话，动手不必从找按钮开始",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/share/6517736.html",
-      "zh_title": "Skydive：当电脑能听懂你的话，动手不必从找按钮开始"
-    },
-    {
-      "orig_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://www.nippon.com/en/articles/-/58275",
-      "zh_title": "日本年度词汇是“gyurareru”，指因 AI 而失业"
-    },
-    {
-      "orig_title": "股价逼近1元，中公教育股票交易异常波动",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254491.html",
-      "zh_title": "股价逼近1元，中公教育股票交易异常波动"
-    },
-    {
-      "orig_title": "中国台湾娱乐榜第五，月流水环比上升91%，韩国7人团队在竖屏时代做“横幅AI中篇小说”？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517864.html",
-      "zh_title": "中国台湾娱乐榜第五，月流水环比上升91%，韩国7人团队在竖屏时代做“横幅AI中篇小说”？"
-    },
-    {
-      "orig_title": "5 ways to solve hard problems like a neuroscientist",
+      "orig_title": "The art of being chosen",
       "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91662769/5-ways-to-solve-hard-problems-like-a-neuroscientist",
-      "zh_title": "像神经科学家一样解决难题的5种方法"
+      "link": "https://www.fastcompany.com/91662383/art-being-chosen",
+      "zh_title": "被选中的艺术"
     },
     {
-      "orig_title": "离谱，把 1MB 文件压成 5GB 的开源软件 Evihcra",
+      "orig_title": "TV Technica: Our picks for best 2026 shows",
+      "source": "Ars Technica - All content",
+      "category": "工程与编程",
+      "link": "https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/",
+      "zh_title": "电视技术：我们评选的2026年最佳节目"
+    },
+    {
+      "orig_title": "孙正义到底在害怕什么？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254711.html",
+      "zh_title": "孙正义究竟在害怕什么？"
+    },
+    {
+      "orig_title": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254758.html",
+      "zh_title": "迈瑞、南微、时代天使：中国医械龙头，如何完成从“中国制造”向“全球品牌”的惊险一跃？"
+    },
+    {
+      "orig_title": "有线耳机，“文艺复兴”？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254806.html",
+      "zh_title": "有线耳机，“文艺复兴”？"
+    },
+    {
+      "orig_title": "2027年，泡泡玛特们出海的第四道坎",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254893.html",
+      "zh_title": "2027年，泡泡玛特们出海的第四道坎"
+    },
+    {
+      "orig_title": "股价跌去七成后，中创新航等来了小米",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254880.html",
+      "zh_title": "股价跌去七成后，中创新航等来了小米"
+    },
+    {
+      "orig_title": "自免TCE风声鹤唳",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254883.html",
+      "zh_title": "自免TCE风声鹤唳"
+    },
+    {
+      "orig_title": "知识付费这门生意，快把傻子用完了",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254838.html",
+      "zh_title": "知识付费这门生意，快把傻子用完了"
+    },
+    {
+      "orig_title": "十个月增至9倍，Anthropic背了9009亿美元算力账",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254939.html",
+      "zh_title": "十个月增至9倍，Anthropic背了9009亿美元算力账"
+    },
+    {
+      "orig_title": "印度拿240亿美元买船，想换日韩一座船厂",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8254994.html",
+      "zh_title": "印度拿240亿美元买船，想换日韩一座船厂"
+    },
+    {
+      "orig_title": "谁在卖造人形机器人的机器？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255029.html",
+      "zh_title": "谁在卖造人形机器人的机器？"
+    },
+    {
+      "orig_title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255344.html",
+      "zh_title": "DDR5现货跌16%、HBM产能售罄，存储周期变天？"
+    },
+    {
+      "orig_title": "年轻人的甜品自由，靠奶茶店实现？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255021.html",
+      "zh_title": "年轻人的甜品自由，靠奶茶店实现？"
+    },
+    {
+      "orig_title": "33+冲刺，12+离场：美妆上市的AB面",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255038.html",
+      "zh_title": "33+冲刺，12+离场：美妆上市的AB面"
+    },
+    {
+      "orig_title": "中信证券、国泰海通、中金公司2026大对决：揭开券商一哥终极悬念",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255411.html",
+      "zh_title": "中信证券、国泰海通、中金公司2026大对决：揭开券商一哥终极悬念"
+    },
+    {
+      "orig_title": "合资车企的出海时代，又开始了",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8253795.html",
+      "zh_title": "合资车企的出海时代，又开始了"
+    },
+    {
+      "orig_title": "扬州最大A股IPO来了",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255063.html",
+      "zh_title": "扬州最大A股IPO来了"
+    },
+    {
+      "orig_title": "Claude Opus 5.6 来了，剪辑师的饭碗还保得住吗？",
+      "source": "钛媒体",
+      "category": "产品、设计与商业",
+      "link": "https://www.tmtpost.com/8255175.html",
+      "zh_title": "Claude Opus 5.6 来了，剪辑师的饭碗还保得住吗？"
+    },
+    {
+      "orig_title": "10 things your company should do differently in 2027",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91653192/10-things-your-company-should-do-differently-in-2027-leadership-management-advice",
+      "zh_title": "2027年你的公司应该做出不同改变的10件事"
+    },
+    {
+      "orig_title": "REPLAY: Mellody Hobson and Ben Horowitz Talk Investing, Career, and Star Wars! [2016]",
+      "source": "a16z podcast",
+      "category": "AI 前沿",
+      "link": "https://a16z.simplecast.com/episodes/replay-mellody-hobson-and-ben-horowitz-talk-investing-career-and-star-wars-2016-Oyeh0hmU",
+      "zh_title": "回放：梅洛迪·霍布森与本·霍洛维茨谈投资、职业与星球大战！[2016]"
+    },
+    {
+      "orig_title": "I thought my career was over. Then a rare brain disease changed my life",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91648111/i-thought-my-career-was-over-then-a-rare-brain-disease-changed-my-life",
+      "zh_title": "我以为我的职业生涯结束了。然后一种罕见的脑部疾病改变了我的人生"
+    },
+    {
+      "orig_title": "The 27 best new apps of 2026",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91659947/the-27-best-new-apps-of-2026",
+      "zh_title": "2026年27款最佳新应用"
+    },
+    {
+      "orig_title": "AI 编程时代的降熵方法与工程实践",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6518557.html",
+      "zh_title": "AI 编程时代的降熵方法与工程实践"
+    },
+    {
+      "orig_title": "This invisible light could make indoor air safer",
+      "source": "MIT Tech Review",
+      "category": "AI 前沿",
+      "link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+      "zh_title": "这种不可见光可能让室内空气更安全"
+    },
+    {
+      "orig_title": "What’s next in space for 2027",
+      "source": "MIT Tech Review",
+      "category": "AI 前沿",
+      "link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+      "zh_title": "2027年太空领域接下来会发生什么"
+    },
+    {
+      "orig_title": "Everything you need to build your personal brand starting now",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91661647/everything-you-need-to-build-your-personal-brand-starting-now",
+      "zh_title": "从现在开始打造个人品牌所需的一切"
+    },
+    {
+      "orig_title": "17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历",
       "source": "小众软件",
       "category": "产品、设计与商业",
-      "link": "https://www.appinn.com/evihcra/",
-      "zh_title": "离谱，把 1MB 文件压成 5GB 的开源软件 Evihcra"
+      "link": "https://www.appinn.com/desktopwallpaper-3-26/",
+      "zh_title": "17年后，还有人找他要这款 Windows 小工具，他干脆开源了｜壁纸月历"
     },
     {
-      "orig_title": "巴西站点素材本地化后，关税信息反而拉低转化？",
-      "source": "白鲸出海",
+      "orig_title": "CEO Interview: Sleep.ai",
+      "source": "CB Insights",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639713",
-      "zh_title": "巴西站点素材本地化后，关税信息反而拉低转化？"
+      "link": "https://www.cbinsights.com/research/ceo-interview-sleep-ai-2/",
+      "zh_title": "CEO访谈：Sleep.ai"
     },
     {
-      "orig_title": "别再喊一人公司了，90% 的人连第一步都没迈出去",
+      "orig_title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+      "source": "EE Times",
+      "category": "硬件",
+      "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+      "zh_title": "从硅晶圆厂到AI工厂：摩尔定律与资本更替经济学"
+    },
+    {
+      "orig_title": "CEO Interview: Isaac Health",
+      "source": "CB Insights",
+      "category": "产品、设计与商业",
+      "link": "https://www.cbinsights.com/research/ceo-interview-isaac-health-3/",
+      "zh_title": "CEO访谈：Isaac Health"
+    },
+    {
+      "orig_title": "CEO Interview: ProGrowth Marketing Services",
+      "source": "CB Insights",
+      "category": "产品、设计与商业",
+      "link": "https://www.cbinsights.com/research/ceo-interview-progrowth-marketing-services/",
+      "zh_title": "CEO访谈：ProGrowth Marketing Services"
+    },
+    {
+      "orig_title": "营销没有新故事",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6514041.html",
-      "zh_title": "别再喊一人公司了，90% 的人连第一步都没迈出去"
+      "link": "https://www.woshipm.com/share/6518412.html",
+      "zh_title": "营销没有新故事"
     },
     {
-      "orig_title": "同一部短剧，沙特留存比阿联酋高 40%，素材到底差在哪？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639712",
-      "zh_title": "同一部短剧，沙特留存比阿联酋高 40%，素材到底差在哪？"
-    },
-    {
-      "orig_title": "实测 Qoder「QBot」：托管编程、黑盒路由以及阿里的成本控制方案",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/evaluating/6517851.html",
-      "zh_title": "实测 Qoder「QBot」：托管编程、黑盒路由以及阿里的成本控制方案"
-    },
-    {
-      "orig_title": "越南跨境店保证金压着，备货和退货两头吃钱该怎么选品？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639711",
-      "zh_title": "越南跨境店保证金压着，备货和退货两头吃钱该怎么选品？"
-    },
-    {
-      "orig_title": "Kauai notes",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/kauai-notes.html?utm_source=rss&utm_medium=rss&utm_campaign=kauai-notes",
-      "zh_title": "考艾岛笔记"
-    },
-    {
-      "orig_title": "The craziest leadership stories of 2026—and what to learn from them",
+      "orig_title": "Caregiver Creep: It’s the workplace issue no one sees coming",
       "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91659326/the-craziest-leadership-stories-of-2026-and-what-to-learn-from-them",
-      "zh_title": "2026 年最疯狂的领导力故事——以及能从中学习什么"
+      "link": "https://www.fastcompany.com/91660242/caregiver-creep-workplace-issue-no-one-sees-coming",
+      "zh_title": "照护者蔓延：这是没人预见到的职场问题"
     },
     {
-      "orig_title": "德国市场素材本地化后CPI反而涨了，是素材方向错了还是买量结构问题？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639710",
-      "zh_title": "德国市场素材本地化后CPI反而涨了，是素材方向错了还是买量结构问题？"
-    },
-    {
-      "orig_title": "IBM 预测 2027 年 AI 趋势：AI Agent 下一步往哪走？",
+      "orig_title": "AI逆向万物？有人从零复刻了微信客户端！而且真能连上腾讯服务器",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517840.html",
-      "zh_title": "IBM 预测 2027 年 AI 趋势：AI Agent 下一步往哪走？"
+      "link": "https://www.woshipm.com/ai/6518426.html",
+      "zh_title": "AI逆向万物？有人从零复刻了微信客户端！而且真能连上腾讯服务器"
     },
     {
-      "orig_title": "企业AI落地：一个需求进来，先定形态再动手",
+      "orig_title": "逼AI优化100倍！看懂xQc和土豆姐后，我把许愿式编程升到2.0。",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517731.html",
-      "zh_title": "企业AI落地：一个需求进来，先定形态再动手"
+      "link": "https://www.woshipm.com/ai/6518424.html",
+      "zh_title": "逼AI优化100倍！看懂xQc和土豆姐后，我把许愿式编程升到2.0。"
     },
     {
-      "orig_title": "尼日利亚假发退货率冲到18%，备货节奏该怎么调？",
-      "source": "白鲸出海",
+      "orig_title": "外行不懂专业术语怎么指挥AI？我写了个行话清单Skill。",
+      "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639709",
-      "zh_title": "尼日利亚假发退货率升至18%，备货节奏该如何调整？"
+      "link": "https://www.woshipm.com/ai/6518471.html",
+      "zh_title": "外行不懂专业术语怎么指挥AI？我写了个行话清单Skill。"
     },
     {
-      "orig_title": "🔮 The reads that shaped our 2026",
-      "source": "Exponential View",
-      "category": "AI 前沿",
-      "link": "https://www.exponentialview.co/p/key-reads-2026",
-      "zh_title": "🔮 塑造我们2026年的阅读精选"
-    },
-    {
-      "orig_title": "法国站点法语素材转化比英文低四成，是语言问题还是素材本身？",
-      "source": "白鲸出海",
+      "orig_title": "豆包这次把我吃得死死的",
+      "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639708",
-      "zh_title": "法国站点法语素材转化率比英文低四成，是语言问题还是素材本身？"
+      "link": "https://www.woshipm.com/ai/6518422.html",
+      "zh_title": "豆包这次把我吃得死死的"
     },
     {
-      "orig_title": "泰国手游买量CPI涨到0.9美元，充值回款周期拖到45天还扛得住吗？",
-      "source": "白鲸出海",
+      "orig_title": "大模型进入“小步快跑”时代",
+      "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639707",
-      "zh_title": "泰国手游买量CPI涨到0.9美元，充值回款周期拖到45天还扛得住吗？"
+      "link": "https://www.woshipm.com/ai/6518420.html",
+      "zh_title": "大模型进入“小步快跑”时代"
     },
     {
-      "orig_title": "Dav1d 1.6.0 Concorde",
+      "orig_title": "千问MiniMax集体跟进，OpenAI的Skydive掀起开源热潮",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6518414.html",
+      "zh_title": "千问MiniMax集体跟进，OpenAI的Skydive掀起开源热潮"
+    },
+    {
+      "orig_title": "爆品原点：从0-1建立产品营销知识体系",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/marketing/6491047.html",
+      "zh_title": "爆品原点：从0到1建立产品营销知识体系"
+    },
+    {
+      "orig_title": "Looking for an entry-level job in 2027? Keep these 5 tips in mind",
+      "source": "Fast Company",
+      "category": "产品、设计与商业",
+      "link": "https://www.fastcompany.com/91659339/looking-for-an-entry-level-job-in-2027-keep-these-5-tips-in-mind",
+      "zh_title": "2027年找入门级工作？记住这5条建议"
+    },
+    {
+      "orig_title": "Teortaxes rant on AI",
+      "source": "Marginal REVOLUTION",
+      "category": "观点与杂谈",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/teortaxes-rant-on-ai.html?utm_source=rss&utm_medium=rss&utm_campaign=teortaxes-rant-on-ai",
+      "zh_title": "Teortaxes对AI的吐槽"
+    },
+    {
+      "orig_title": "US launches airstrikes on Cuba",
       "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
-      "zh_title": "Dav1d 1.6.0 Concorde"
+      "link": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+      "zh_title": "美国对古巴发动空袭"
     },
     {
-      "orig_title": "教你创建工作流，让WorkBuddy专家团每天自动上班",
+      "orig_title": "突发！谷歌给Gemini数学能力上锁，碰这三条红线直接拒答",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519945.html",
+      "zh_title": "突发！谷歌给Gemini数学能力上锁，触碰这三条红线直接拒答"
+    },
+    {
+      "orig_title": "我的十个AI预判：2027将是主权AI之年",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517856.html",
-      "zh_title": "教你创建工作流，让WorkBuddy专家团每天自动上班"
+      "link": "https://www.woshipm.com/ai/6518398.html",
+      "zh_title": "我的十个AI预判：2027将是主权AI之年"
     },
     {
-      "orig_title": "Shopee菲律宾COD拒收率18%，每单CPA涨到多少才敢继续投？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639706",
-      "zh_title": "Shopee菲律宾COD拒收率18%，每单CPA涨到多少才敢继续投？"
-    },
-    {
-      "orig_title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？",
+      "orig_title": "当”完美”变得廉价：年轻人为什么开始为”不完美”付费？",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/share/6517814.html",
-      "zh_title": "复盘2026中国企业出海，“外地媳妇”终于成了“本地婆”？"
+      "link": "https://www.woshipm.com/share/6518319.html",
+      "zh_title": "当“完美”变得廉价：年轻人为什么开始为“不完美”付费？"
     },
     {
-      "orig_title": "沙特阿联酋COD签收率卡在62%，拒收和回款周期怎么一起压？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639705",
-      "zh_title": "沙特阿联酋COD签收率卡在62%，拒收和回款周期怎么一起压？"
-    },
-    {
-      "orig_title": "It is the humans who need greater alignment",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/it-is-the-humans-who-need-greater-alignment.html?utm_source=rss&utm_medium=rss&utm_campaign=it-is-the-humans-who-need-greater-alignment",
-      "zh_title": "需要更大程度对齐的是人类"
-    },
-    {
-      "orig_title": "人人都是 AI 建设者",
+      "orig_title": "AI 落地死在第一个场景，真不是模型不行",
       "source": "人人都是产品经理",
       "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517854.html",
-      "zh_title": "人人都是 AI 建设者"
+      "link": "https://www.woshipm.com/ai/6518377.html",
+      "zh_title": "AI落地死在第一个场景，真不是模型不行"
     },
     {
-      "orig_title": "南非独立站尾程配送成本偏高，备货和退货该怎么调整？",
+      "orig_title": "细节让AI管，PM升级就一条路：从执行官变战略官",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6518366.html",
+      "zh_title": "细节让AI管，PM升级就一条路：从执行官变战略官"
+    },
+    {
+      "orig_title": "AI时代，如何用AI设计真正好用的后台数据看板？",
+      "source": "人人都是产品经理",
+      "category": "产品、设计与商业",
+      "link": "https://www.woshipm.com/ai/6518355.html",
+      "zh_title": "AI时代，如何用AI设计真正好用的后台数据看板？"
+    },
+    {
+      "orig_title": "20VC: 2027 Predictions: Biggest Acquisition of 2027 | Will IPO Floodgates Open | Which Mag 7 Stock To Buy vs Short | Which Major Tech CEO Will Lose Their Job in 2027",
+      "source": "20VC",
+      "category": "产品、设计与商业",
+      "link": "https://thetwentyminutevc.libsyn.com/20vc-2027-predictions-biggest-acquisition-of-2027-will-ipo-floodgates-open-which-mag-7-stock-to-buy-vs-short-which-major-tech-ceo-will-lose-their-job-in-2027",
+      "zh_title": "20VC：2027年预测：2027年最大收购案｜IPO闸门会否打开｜七大科技股中该买哪只、做空哪只｜哪位科技巨头CEO将在2027年丢掉工作"
+    },
+    {
+      "orig_title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519915.html",
+      "zh_title": "openJiuwen JiuwenRouter拿下模型路由双榜第一：在质量不降的前提下实现显著降本"
+    },
+    {
+      "orig_title": "韩国上线后因GRAC分级被要求整改，本地化合规该怎么补？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639704",
-      "zh_title": "南非独立站尾程配送成本偏高，备货和退货该如何调整？"
+      "link": "https://www.baijing.cn/question/639735",
+      "zh_title": "韩国上线后因GRAC分级被要求整改，本地化合规该怎么补？"
     },
     {
-      "orig_title": "Track your well-being the way you track your KPIs",
+      "orig_title": "Feeling lost in life? These end-of-year reflection prompts will get you back on track",
       "source": "Fast Company",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91653492/track-your-well-being-the-way-you-track-your-kpis",
-      "zh_title": "像追踪KPI一样追踪你的身心健康"
+      "link": "https://www.fastcompany.com/91662316/feeling-lost-in-life-these-end-of-year-reflection-prompts-will-get-you-back-on-track",
+      "zh_title": "人生感到迷茫？这些年终反思提示能帮你重回正轨"
     },
     {
-      "orig_title": "头铁的公司有点多",
+      "orig_title": "东南亚小包清关时效波动，备货和退货该怎么调整？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639734",
+      "zh_title": "东南亚小包清关时效波动，备货和退货该怎么调整？"
+    },
+    {
+      "orig_title": "以中石油长鑫为例，发行不改，拿头去涨",
       "source": "集思录",
       "category": "产品、设计与商业",
-      "link": "https://www.jisilu.cn/question/528187",
-      "zh_title": "头铁的公司有点多"
+      "link": "https://www.jisilu.cn/question/528223",
+      "zh_title": "以中石油长鑫为例，发行不改，拿头去涨"
     },
     {
-      "orig_title": "印度站GST合规卡住后，投放CPA涨到多少你们会停？",
+      "orig_title": "里拉汇率波动下，土耳其站跨境定价该如何调整？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639703",
-      "zh_title": "印度站GST合规卡住后，投放CPA涨到多少你们会停？"
+      "link": "https://www.baijing.cn/question/639733",
+      "zh_title": "里拉汇率波动下，土耳其站跨境定价该如何调整？"
     },
     {
-      "orig_title": "怎么护住60岁以上用户？拼多多决定让老人来电优化转人工",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8253059.html",
-      "zh_title": "怎么护住60岁以上用户？拼多多决定让老人来电优化转人工"
-    },
-    {
-      "orig_title": "2026年A股最后三只新股，下周连发",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254493.html",
-      "zh_title": "2026年A股最后三只新股，下周连发"
-    },
-    {
-      "orig_title": "AI 开始学会“撒谎摸鱼”了，我们做产品经理的该怎么办？",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517772.html",
-      "zh_title": "AI 开始学会“撒谎摸鱼”了，我们做产品经理的该怎么办？"
-    },
-    {
-      "orig_title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517714.html",
-      "zh_title": "电商千万级卖家：AI 外星人带货剧情怎么写？（附开源 Skill）"
-    },
-    {
-      "orig_title": "长安汽车智能化子公司天枢科技拟引资67亿元",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8254495.html",
-      "zh_title": "长安汽车智能化子公司天枢科技拟引资67亿元"
-    },
-    {
-      "orig_title": "TikTok Shop 马来达人寄样规则收紧后，样品成本还能怎么控？",
+      "orig_title": "印度买量CPI从0.12涨到0.35美元，是市场问题还是素材问题？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639702",
-      "zh_title": "TikTok Shop 马来达人寄样规则收紧后，样品成本还能怎么控？"
+      "link": "https://www.baijing.cn/question/639732",
+      "zh_title": "印度买量CPI从0.12涨到0.35美元，是市场问题还是素材问题？"
     },
     {
-      "orig_title": "“怀旧”遇上体验创新：文化跨界的新公式",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517867.html",
-      "zh_title": "“怀旧”遇上体验创新：文化跨界的新公式"
-    },
-    {
-      "orig_title": "沙特TikTok Shop直播投流CPA涨到38里亚尔，佣金结构还要继续加码吗？",
+      "orig_title": "东南亚跨境小包清关时效波动时，本地化素材要不要按国家拆开做？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639701",
-      "zh_title": "沙特TikTok Shop直播投流CPA涨到38里亚尔，佣金结构还要继续加码吗？"
+      "link": "https://www.baijing.cn/question/639731",
+      "zh_title": "东南亚跨境小包清关时效波动时，本地化素材要不要按国家拆开做？"
     },
     {
-      "orig_title": "每日赛博领鸡蛋（2026 圣诞特别版）12月27日",
+      "orig_title": "德国红人报价含税后CPM涨了四成，排期怎么排？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639730",
+      "zh_title": "德国红人报价含税后CPM涨了四成，排期怎么排？"
+    },
+    {
+      "orig_title": "Chinese guy tries to summarize why Elon might think we live in a simulation",
+      "source": "Marginal REVOLUTION",
+      "category": "观点与杂谈",
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation.html?utm_source=rss&utm_medium=rss&utm_campaign=chinese-guy-tries-to-summarize-why-elon-might-think-we-live-in-a-simulation",
+      "zh_title": "一位中国小伙尝试总结埃隆为何可能认为我们生活在模拟世界中"
+    },
+    {
+      "orig_title": "Flipkart 印度入驻后主图素材本地化差异怎么判断？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639729",
+      "zh_title": "Flipkart 印度入驻后主图素材本地化差异怎么判断？"
+    },
+    {
+      "orig_title": "巴西短剧付费转化卡在3%，本地支付回款周期到底怎么算？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639728",
+      "zh_title": "巴西短剧付费转化卡在3%，本地支付回款周期到底怎么算？"
+    },
+    {
+      "orig_title": "Dopamine Detox: How To Fix Your Dopamine in 30 Days | Dr Anna Lembke",
+      "source": "The Diary Of A CEO",
+      "category": "产品、设计与商业",
+      "link": "https://pdst.fm/e/pscrb.fm/rss/p/mgln.ai/e/1390/claritaspod.com/measure/p.podderapp.com/2544644999/mgln.ai/e/1651/arttrk.com/p/DM22A/episode.flightcast.com/01MA0DH106YDQ4V8PZK35P5DJY.mp3",
+      "zh_title": "多巴胺排毒：如何在30天内修复你的多巴胺 | 安娜·伦布克博士"
+    },
+    {
+      "orig_title": "韩国网红合作报价与结算，回款周期到底该怎么定？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639727",
+      "zh_title": "韩国网红合作报价与结算，回款周期到底该怎么定？"
+    },
+    {
+      "orig_title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519897.html",
+      "zh_title": "MiniMax公开AI管家Bunny底层架构，一个窗口统筹20项并行任务"
+    },
+    {
+      "orig_title": "墨西哥独立站接入OXXO后，备货和退货成本该怎么算？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639726",
+      "zh_title": "墨西哥独立站接入OXXO后，备货和退货成本该怎么算？"
+    },
+    {
+      "orig_title": "独立站被DSA要求加合规信息后，Meta投放CPA涨了40%，怎么降？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639725",
+      "zh_title": "独立站被DSA要求加合规信息后，Meta投放CPA涨了40%，怎么降？"
+    },
+    {
+      "orig_title": "Temu美国半托管备货，本地化素材转化差是备货节奏问题吗？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639724",
+      "zh_title": "Temu美国半托管备货，本地化素材转化差是备货节奏问题吗？"
+    },
+    {
+      "orig_title": "Lazada泰国大促报名条件卡在哪？3人团队排期能跟上吗",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639723",
+      "zh_title": "Lazada泰国大促报名条件卡在哪？3人团队排期能跟上吗"
+    },
+    {
+      "orig_title": "巴西 Pix 收款新规后，我们收款失败率升到 6% 该怎么处理？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639722",
+      "zh_title": "巴西 Pix 收款新规后，我们收款失败率升到 6% 该怎么处理？"
+    },
+    {
+      "orig_title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519893.html",
+      "zh_title": "360首次起底“打金”攻击，发布金融行业专项AI安全防护方案"
+    },
+    {
+      "orig_title": "越南站达人寄样卡在清关和回款，怎么把时效压下来？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639721",
+      "zh_title": "越南站达人寄样卡在清关和回款，怎么把时效压下来？"
+    },
+    {
+      "orig_title": "南非独立站尾程配送时效，本地化素材该怎么讲才不被投诉？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639720",
+      "zh_title": "南非独立站尾程配送时效，本地化素材该怎么讲才不被投诉？"
+    },
+    {
+      "orig_title": "Shopee越南跨境店保证金上调后，老店资金占用该怎么算？",
+      "source": "白鲸出海",
+      "category": "产品、设计与商业",
+      "link": "https://www.baijing.cn/question/639719",
+      "zh_title": "Shopee越南跨境店保证金上调后，老店资金占用该怎么算？"
+    },
+    {
+      "orig_title": "20%任务吃掉80%Token预算！大模型算账指南来了",
+      "source": "量子位",
+      "category": "AI 前沿",
+      "link": "https://www.qbitai.com/2026/12/519889.html",
+      "zh_title": "20%任务吃掉80%Token预算！大模型算账指南来了"
+    },
+    {
+      "orig_title": "Nobody Complains About Freedom of Speech",
+      "source": "idiallo.com",
+      "category": "硬件",
+      "link": "https://idiallo.com/byte-size/free-speech-violation",
+      "zh_title": "没人抱怨言论自由"
+    },
+    {
+      "orig_title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时",
       "source": "小众软件",
       "category": "产品、设计与商业",
-      "link": "https://www.appinn.com/eggs-christmas-2026/",
-      "zh_title": "每日赛博领鸡蛋（2026 圣诞特别版）12月27日"
+      "link": "https://www.appinn.com/epic-monument-valley-3-free/",
+      "zh_title": "赛博领鸡蛋：Epic 免费送《纪念碑谷 3》，仅限 24 小时"
     },
     {
-      "orig_title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519794.html",
-      "zh_title": "模幻2026，鹈鹕只用一年从四肢乱飞到拍上公路大片了"
-    },
-    {
-      "orig_title": "零基础也能做出最近爆火的「穿越中国美术史」AI动画？超详细流程分享，附完整提示词",
-      "source": "人人都是产品经理",
-      "category": "产品、设计与商业",
-      "link": "https://www.woshipm.com/ai/6517686.html",
-      "zh_title": "零基础也能做出最近爆火的「穿越中国美术史」AI动画？超详细流程分享，附完整提示词"
-    },
-    {
-      "orig_title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」",
-      "source": "量子位",
-      "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519778.html",
-      "zh_title": "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」"
-    },
-    {
-      "orig_title": "韩国网红报价结算规则调整后，我们的投放成本为何涨了30%？",
+      "orig_title": "巴基斯坦独立站投放CPA涨到3.8美元，收款迟迟卡在结汇，该怎么取舍？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639700",
-      "zh_title": "韩国网红报价结算规则调整后，我们的投放成本为何涨了30%？"
+      "link": "https://www.baijing.cn/question/639718",
+      "zh_title": "巴基斯坦独立站投放CPA涨到3.8美元，收款迟迟卡在结汇，该怎么取舍？"
     },
     {
-      "orig_title": "孟加拉站投放CPA涨到2.8美元后，物流时效还能撑住利润吗？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639699",
-      "zh_title": "孟加拉站投放CPA涨到2.8美元后，物流时效还能撑住利润吗？"
-    },
-    {
-      "orig_title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "orig_title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
       "source": "Hacker News",
       "category": "工程与编程",
-      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
-      "zh_title": "元分析综述：哪些措施有效、哪些无效，以减少犯罪与暴力"
+      "link": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "zh_title": "Anthropic工程师确认在Claude Desktop中植入木马"
     },
     {
-      "orig_title": "沙特站上线后阿语素材转化差一半，是内容本地化没做对吗？",
+      "orig_title": "The purpose of the four colored dots button on your Samsung remote",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/",
+      "zh_title": "三星遥控器上四色圆点按钮的用途"
+    },
+    {
+      "orig_title": "沙特直播团队只有4个人，佣金怎么排班才能撑住？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639698",
-      "zh_title": "沙特站上线后阿语素材转化差一半，是内容本地化没做对吗？"
+      "link": "https://www.baijing.cn/question/639717",
+      "zh_title": "沙特直播团队只有4个人，佣金怎么排班才能撑住？"
     },
     {
-      "orig_title": "GPT Ada, Opus 5.6, cancer fraud, AI weddings, Anthropic controversy, Kimi K3.2, Ling 3.3: AI NEWS",
-      "source": "AI Search",
-      "category": "AI 前沿",
-      "link": "https://www.youtube.com/watch?v=-XTJ6clj_GM",
-      "zh_title": "GPT Ada、Opus 5.6、癌症欺诈、AI婚礼、Anthropic争议、Kimi K3.2、Ling 3.3：AI新闻"
-    },
-    {
-      "orig_title": "日本手游预约期素材本地化，成本涨了40%该怎么调？",
+      "orig_title": "韩国短剧平台新规后，付费点播的本地化定价该怎么重算？",
       "source": "白鲸出海",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639697",
-      "zh_title": "日本手游预约期素材本地化，成本涨了40%该怎么调？"
+      "link": "https://www.baijing.cn/question/639716",
+      "zh_title": "韩国短剧平台新规后，付费点播的本地化定价该怎么重算？"
     },
     {
-      "orig_title": "北美冷启动素材本地化后转化反而掉了，问题出在哪？",
-      "source": "白鲸出海",
+      "orig_title": "The One UI 9 features missing from the Samsung Galaxy S24 Ultra",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2354146/one-ui-9-features-missing-samsung-galaxy-s24-ultra/",
+      "zh_title": "三星Galaxy S24 Ultra缺失的One UI 9功能"
+    },
+    {
+      "orig_title": "发现频道：10款大家发现的好评软件[2026年第52期]",
+      "source": "小众软件",
       "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639696",
-      "zh_title": "北美冷启动素材本地化后转化反而掉了，问题出在哪？"
+      "link": "https://www.appinn.com/faxian-top10-2652/",
+      "zh_title": "发现频道：10款大家发现的好评软件[2026年第52期]"
     },
     {
-      "orig_title": "驻场Anthropic三个月，METR发现85%攻击穿透监控",
-      "source": "钛媒体",
-      "category": "产品、设计与商业",
-      "link": "https://www.tmtpost.com/8252991.html",
-      "zh_title": "驻场Anthropic三个月，METR发现85%攻击穿透监控"
+      "orig_title": "The sound system setup mistakes you do not want to make",
+      "source": "Engadget",
+      "category": "硬件",
+      "link": "https://www.engadget.com/2354144/sound-system-setup-mistakes/",
+      "zh_title": "你不想犯的音响系统设置错误"
     },
     {
-      "orig_title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness",
+      "orig_title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求",
       "source": "量子位",
       "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519770.html",
-      "zh_title": "暴论！Claude Code之父：多Agent没涌现，RAG不如纯文本，好框架都在狂删Harness"
+      "link": "https://www.qbitai.com/2026/12/519877.html",
+      "zh_title": "OpenAI连发8篇论文，又一千禧年难题被拿下！宣称完整证明BSD猜想，解题范围超原版要求"
     },
     {
-      "orig_title": "原来OpenAI找到了数学猜想的万能钥匙！",
-      "source": "量子位",
+      "orig_title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "source": "TechCrunch",
       "category": "AI 前沿",
-      "link": "https://www.qbitai.com/2026/12/519757.html",
-      "zh_title": "原来OpenAI找到了数学猜想的万能钥匙！"
+      "link": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "zh_title": "特朗普警告共和党人：芯片出口法案将让对台攻击“不可避免”"
     },
     {
-      "orig_title": "欧盟投放因GDPR数据出境限制，CPA从6.8欧涨到11.2欧正常吗？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639695",
-      "zh_title": "欧盟投放因GDPR数据出境限制，CPA从6.8欧涨到11.2欧正常吗？"
-    },
-    {
-      "orig_title": "沙特独立站阿语本地化后，支付与尾程时效卡在哪？",
-      "source": "白鲸出海",
-      "category": "产品、设计与商业",
-      "link": "https://www.baijing.cn/question/639694",
-      "zh_title": "沙特独立站阿语本地化后，支付与尾程时效卡在哪？"
-    },
-    {
-      "orig_title": "Waltz: Cuba Gov’t “Shaky”,Eisenkot Warns Against Incitement,More",
-      "source": "Bloomberg Business",
-      "category": "产品、设计与商业",
-      "link": "https://www.bloomberg.com/news/audio/2026-12-27/waltz-cuba-gov-t-shaky-eisenkot-warns-against-incitement-more",
-      "zh_title": "Waltz：古巴政府“摇摇欲坠”，艾森科特警告勿煽动，更多"
-    },
-    {
-      "orig_title": "Endings and Beginnings",
-      "source": "lucumr.pocoo.org",
-      "category": "工程与编程",
-      "link": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
-      "zh_title": "终结与开端"
-    },
-    {
-      "orig_title": "Managers, here's why you should still hire human engineers",
-      "source": "seangoedecke.com",
-      "category": "工程与编程",
-      "link": "https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/",
-      "zh_title": "管理者们，这就是你们仍应雇用人类工程师的原因"
-    },
-    {
-      "orig_title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-      "source": "Latent.Space",
+      "orig_title": "Tired of doomscrolling? Try these apps instead",
+      "source": "TechCrunch",
       "category": "AI 前沿",
-      "link": "https://latent.space/p/goodfire-2/",
-      "zh_title": "AI 模型知道自己何时在作弊吗？——Goodfire 首席技术官 Daniel Balsam"
+      "link": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+      "zh_title": "厌倦了末日刷屏？试试这些应用"
     },
     {
-      "orig_title": "★ Textism, Retooled and Rejoiced",
+      "orig_title": "Elizabeth Holmes has a new legal team",
+      "source": "TechCrunch",
+      "category": "AI 前沿",
+      "link": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
+      "zh_title": "伊丽莎白·霍姆斯有了新的法律团队"
+    },
+    {
+      "orig_title": "Queue",
       "source": "daringfireball.net",
       "category": "产品、设计与商业",
-      "link": "https://daringfireball.net/2026/12/textism_retooled_and_rejoiced",
-      "zh_title": "★ Textism：重构与重获欢欣"
+      "link": "https://queue.community/?ref=df-post",
+      "zh_title": "队列"
     },
     {
-      "orig_title": "It’s a tough time for influencers",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
-      "zh_title": "对网红来说，这是个艰难时期"
+      "orig_title": "Making Things vs. Saying Things",
+      "source": "blog.jim-nielsen.com",
+      "category": "产品、设计与商业",
+      "link": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+      "zh_title": "做东西与说东西"
     },
     {
-      "orig_title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-      "source": "Hacker News",
-      "category": "工程与编程",
-      "link": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-      "zh_title": "用互不重叠的程序化花卉图案填充任意形状"
-    },
-    {
-      "orig_title": "Study finds AI chatbots abandon safe medical advice when users push back",
-      "source": "TechCrunch",
-      "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "zh_title": "研究发现，当用户反驳时，AI 聊天机器人会放弃安全的医疗建议"
-    },
-    {
-      "orig_title": "Saturday assorted links",
+      "orig_title": "Sunday assorted links",
       "source": "Marginal REVOLUTION",
       "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/saturday-assorted-links-592.html?utm_source=rss&utm_medium=rss&utm_campaign=saturday-assorted-links-592",
-      "zh_title": "周六杂项链接"
+      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-596.html?utm_source=rss&utm_medium=rss&utm_campaign=sunday-assorted-links-596",
+      "zh_title": "周日杂项链接"
     },
     {
-      "orig_title": "How to Hear the Voice of Intuition: Music, the Harmonics of Wholeness, and the Key to the Prison of Reason",
-      "source": "Brain Pickings",
-      "category": "观点与杂谈",
-      "link": "https://www.themarginalian.org/2026/12/26/alice-parker-music/",
-      "zh_title": "如何聆听直觉之声：音乐、整体的谐波，以及打开理性牢笼的钥匙"
-    },
-    {
-      "orig_title": "Henry Miller on the Secret to Growth, in Art and in Life",
-      "source": "Brain Pickings",
-      "category": "观点与杂谈",
-      "link": "https://www.themarginalian.org/2026/12/26/henry-miller-watercolor/",
-      "zh_title": "亨利·米勒论艺术与生活中的成长秘诀"
-    },
-    {
-      "orig_title": "Why Are We Conscious?",
-      "source": "Marginal REVOLUTION",
-      "category": "观点与杂谈",
-      "link": "https://marginalrevolution.com/marginalrevolution/2026/12/why-are-we-conscious.html?utm_source=rss&utm_medium=rss&utm_campaign=why-are-we-conscious",
-      "zh_title": "我们为何有意识？"
-    },
-    {
-      "orig_title": "The Third Self: Mary Oliver on Creativity and Time",
-      "source": "Brain Pickings",
-      "category": "观点与杂谈",
-      "link": "https://www.themarginalian.org/2026/12/26/mary-oliver-upstream-creativity-power-time/",
-      "zh_title": "第三个自我：玛丽·奥利弗论创造力与时间"
-    },
-    {
-      "orig_title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
+      "orig_title": "The Year in Gaming 2026: AI Changes the Game",
       "source": "Decrypt",
       "category": "产品、设计与商业",
-      "link": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below",
-      "zh_title": "XRP 2026 年度回顾：Ripple 成为银行，XRP 跌破 1 美元"
+      "link": "https://decrypt.co/385032/the-year-in-gaming-2026-ai-changes-the-game",
+      "zh_title": "2026年游戏业年度回顾：AI改变游戏"
     },
     {
-      "orig_title": "Widest possible Möbius strip",
-      "source": "johndcook.com",
-      "category": "观点与杂谈",
-      "link": "https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/",
-      "zh_title": "尽可能宽的莫比乌斯带"
-    },
-    {
-      "orig_title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "orig_title": "Vodafone says cyberattack affected ‘limited information about some customers’",
       "source": "TechCrunch",
       "category": "AI 前沿",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "zh_title": "来自 Disrupt Startup Battlefield 的 17 家顶尖汽车、交通、航天与国防科技初创公司"
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "zh_title": "沃达丰称网络攻击影响了“部分客户的有限信息”"
     },
     {
-      "orig_title": "The case for embracing boredom this holiday season",
-      "source": "Fast Company",
+      "orig_title": "Asia-Pacific ends 2026 on high cyber alert",
+      "source": "TechCrunch",
+      "category": "AI 前沿",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "zh_title": "亚太地区以高度网络警戒状态结束2026年"
+    },
+    {
+      "orig_title": "Ex-YC partner reveals what to build in 2027",
+      "source": "David Ondrej",
+      "category": "AI 前沿",
+      "link": "https://www.youtube.com/watch?v=Pk8Ix_4xUWI",
+      "zh_title": "前YC合伙人揭示2027年该做什么"
+    },
+    {
+      "orig_title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "source": "TechCrunch",
+      "category": "AI 前沿",
+      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "zh_title": "Disrupt创业竞技场评出的21家顶尖消费、教育科技和社会影响力初创公司"
+    },
+    {
+      "orig_title": "Mac Power Users 881: Tech That Worked in 2026",
+      "source": "MacSparky",
       "category": "产品、设计与商业",
-      "link": "https://www.fastcompany.com/91662758/doing-absolutely-nothing-holiday-season",
-      "zh_title": "这个假期，拥抱无聊的理由"
+      "link": "https://www.macsparky.com/blog/2026/12/mac-power-users-881-tech-that-worked-in-2026/",
+      "zh_title": "Mac Power Users 881：2026年奏效的技术"
     }
   ],
   "filtered": [
     {
-      "orig_title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "orig_title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
       "source": "TechCrunch",
+      "reason": "纯币圈，已按编辑规则滤掉"
+    },
+    {
+      "orig_title": "The Year in Quantum Computing 2026: Forcing Crypto's Hand",
+      "source": "Decrypt",
+      "reason": "纯币圈，已按编辑规则滤掉"
+    },
+    {
+      "orig_title": "The Year in Stablecoins 2026: Wall Street Moves In as Supply Shrinks",
+      "source": "Decrypt",
       "reason": "纯币圈，已按编辑规则滤掉"
     }
   ]
