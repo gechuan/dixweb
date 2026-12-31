@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月30日 21:36",
+  "updatedAt": "2026年12月31日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -8,83 +8,83 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
-          "id": "huggingface:2612.44245",
-          "title": "当智能体能够重写模型权重",
-          "summary": "研究测试了编码智能体在不使用梯度的情况下直接编辑模型权重，发现提升推理能力较难，此前 MATH-500 上的部分增益主要来自修复重复 bug。智能体更擅长控制回复格式、修复训练故障和重构架构，在 800M 模型上编辑约千个权重几乎消除了答后重启。该能力近期才出现，或为数据工程和算法设计之外的第三条训练引导路径。",
-          "href": "https://huggingface.co/papers/2612.44245",
-          "meta": "arXiv 2612.44245 · 76 upvotes",
+          "id": "huggingface:2612.45409",
+          "title": "YiMu：用多样化控制实时驱动数字人",
+          "summary": "YiMu 是一系列交互式视频生成模型，首版 YiMu v1 聚焦实时音视频数字人生成。给定参考图、声音参考和文本指令流，模型可同步生成语音与视频，并允许用户选择音色、指导说话与肢体动作、指定与物体的交互方式，还能在生成过程中编辑场景。",
+          "href": "https://huggingface.co/papers/2612.45409",
+          "meta": "arXiv 2612.45409 · 88 upvotes",
           "date": "12月30日"
         },
         {
-          "id": "huggingface:2612.45409",
-          "title": "YiMu：用多样控制实时驱动数字人",
-          "summary": "YiMu 是一系列交互式视频生成模型，首版 YiMu v1 聚焦实时音视频数字人生成。给定参考图、声音参考和文本指令流，模型可同步生成语音与视频，用户能选择音色、指导语音和肢体动作、指定物体交互方式，并在生成过程中编辑场景。其将双向 MiniMax-H3 骨干通过两阶段教师强制改造为因果自回归生成。",
-          "href": "https://huggingface.co/papers/2612.45409",
-          "meta": "arXiv 2612.45409 · 57 upvotes",
+          "id": "huggingface:2612.44245",
+          "title": "当智能体能够直接改写模型权重",
+          "summary": "研究测试了无梯度条件下编码智能体直接编辑模型权重的效果：提升推理能力较难，此前 MATH-500 上的部分增益主要来自修复重复 bug；但在控制回复格式、修复训练故障和重构架构上更成功。GPT-6.3 在五项输出规则上达到 95.6% 平均合规率，并在十二次受损强化学习运行中恢复 78.2% 的失分，固定脚本仅为 23.5%。",
+          "href": "https://huggingface.co/papers/2612.44245",
+          "meta": "arXiv 2612.44245 · 87 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.43788",
           "title": "Ruler-SI：面向智能体自我改进的噪声校准自适应验证",
-          "summary": "自我改进智能体的可靠评估常受评估噪声干扰，难以区分真实提升与随机波动，而不同模型和基准的噪声差异很大。Ruler-SI 是即插即用验证框架，依据观测到的分数差异和评估噪声自适应分配评估预算，尽早淘汰无望候选，并用学习门控在继续评估难以改变结论时停止比较。实验覆盖四个优化器、四个基准和两个骨干模型。",
+          "summary": "Ruler-SI 是一个即插即用的验证框架，针对评估噪声在不同模型和基准间差异很大的问题，按观测到的分数差异与噪声水平自适应分配评估预算。它会尽早淘汰无望候选，并用学习到的门控在继续评估难以改变结论时停止比较，把更多预算留给接近的对比。实验覆盖四种优化器、四个基准和两种骨干模型。",
           "href": "https://huggingface.co/papers/2612.43788",
-          "meta": "arXiv 2612.43788 · 44 upvotes",
+          "meta": "arXiv 2612.43788 · 45 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.45443",
-          "title": "HandCrafter：基于多视角视频扩散先验的单目 3D 手部运动重建",
-          "summary": "HandCrafter 面向手物交互视频中的遮挡与空间歧义，用生成式多视角框架从单目视频合成互补视角来重建 3D 手部运动。它先用现成几何基础模型将输入视频变换到新视角，再由适配的视频扩散模型补全，并从多视角扩散表示中恢复手部运动。方法不依赖手部检测与裁剪，而是用稀疏 2D 关节锚点定位并解码统一的 MANO 参数。",
+          "title": "HandCrafter：借助多视角视频扩散先验的单目三维手部动作重建",
+          "summary": "HandCrafter 面向手物交互视频中遮挡导致的空间歧义，用生成式多视角框架从单段单目视频合成互补视角，再恢复三维手部动作。它先用现成几何基础模型将输入视频变换到新视角，生成不完整但空间对齐的条件，再由适配的视频扩散模型补全，并从多视角扩散表示中解码统一的 MANO 参数，实现无需裁剪的手部动作重建。",
           "href": "https://huggingface.co/papers/2612.45443",
-          "meta": "arXiv 2612.45443 · 32 upvotes",
+          "meta": "arXiv 2612.45443 · 34 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.43893",
-          "title": "HyperCLOVA X OMNI：面向真实服务编排有用可靠的智能体",
-          "summary": "HyperCLOVA X OMNI 是面向真实服务场景的多模态智能体模型，可接收文本、图像、视频和音频，输出文本与工具调用，强调有用、低成本与可控。在覆盖 24 个韩国在线站点、692 项任务的内部基准 K-OnlineWebArena 上，其视觉模式完成率达 88.3%，单任务成本约 0.46 美分。配套基准显示仅靠提示词中的策略对十个模型都不够，因此团…",
+          "title": "HyperCLOVA X OMNI：面向真实服务编排可靠智能体",
+          "summary": "HyperCLOVA X OMNI 是面向真实服务场景的多模态智能体模型，可接收文本、图像、视频和音频，输出文本与工具调用，强调实用、低成本与可控。在覆盖 24 个韩国在线站点、692 项任务的内部网页智能体基准 K-OnlineWebArena 上，其视觉模式完成率为 88.3%，与所比较的最佳商业 API 模型相差 3.9 个百分点；单任务成本为 0.…",
           "href": "https://huggingface.co/papers/2612.43893",
-          "meta": "arXiv 2612.43893 · 30 upvotes",
+          "meta": "arXiv 2612.43893 · 32 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.45348",
           "title": "CodeWorld-Bench：评估从场景构建到视频合成的代码生成视频流程",
-          "summary": "CodeWorld-Bench 用于评估代码生成视频的完整流程，将目标镜头录像与可编辑参考程序配对，覆盖六类任务。每个程序渲染统一引导，便于在同一镜头下比较不同生成器，并通过回放检查动作是否发生、相机在采样时刻拍到什么。评估分别考察最终视频的任务满足度与对引导的忠实度，覆盖 12 种编码智能体配置和十种视频生成器。",
+          "summary": "CodeWorld-Bench 用于评估代码生成视频的完整流程，将目标镜头录像与可编辑参考程序配对，覆盖六类任务。每个程序渲染统一引导，便于在同一镜头下比较生成器；回放用于检查请求动作是否发生及相机在各时刻拍到什么，最终视频则分别评估任务满足度与对引导的忠实度。评测涵盖 12 种编码智能体配置和十种视频生成器。",
           "href": "https://huggingface.co/papers/2612.45348",
-          "meta": "arXiv 2612.45348 · 21 upvotes",
+          "meta": "arXiv 2612.45348 · 25 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.47147",
           "title": "PixelWorld：用像素编程实现物理一致的视频生成",
-          "summary": "PixelWorld 是无需训练的像素编程框架，让 LLM 编写并执行 Python 代码，直接计算场景动力学并输出原始 RGB 帧，不依赖外部物理引擎、3D 渲染器或扩散模型。其出发点是现有视频生成器虽视觉逼真，却仍难保证物理一致性，而混合方法中的 3D 构建和扩散渲染也可能扭曲几何、材质或运动。在覆盖物理视频、具身视频和图像任务的九个基准上，该方法优于…",
+          "summary": "PixelWorld 是一个无需训练的像素编程框架：由大语言模型编写并执行 Python 代码，直接计算场景动力学并输出原始 RGB 帧，不依赖外部物理引擎、三维渲染器或扩散模型。作者观察到，大语言模型不仅能写代码建模场景与物理动态，也能直接生成结果帧；在覆盖物理视频、具身视频和图像任务的九个基准上，搭配 GPT-6.3-Astra 的 PixelWorl…",
           "href": "https://huggingface.co/papers/2612.47147",
-          "meta": "arXiv 2612.47147 · 19 upvotes",
+          "meta": "arXiv 2612.47147 · 20 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.43752",
-          "title": "一条轨迹，多个世界：用质量感知生成式重渲染扩展机器人视频-动作数据",
-          "summary": "ManyWorlds 试图让一次录制的抓取动作适配多种厨房场景，同时保留原始动作作为标签。它检查编辑是否生效，并对比源视频与编辑视频中对应时刻的机器人和物体轨迹；人工审核显示，筛选将动作不兼容视频的估计占比从 23.9% 降至 3.3%。在每条演示变体数量相同的情况下，筛选使 RoboTwin 平均成功率从 29.2% 升至 38.3%，并发布了覆盖 25…",
+          "title": "一条轨迹，多个世界：用质量感知生成式重渲染扩展机器人视频动作数据",
+          "summary": "ManyWorlds 保留录制的动作作为标签，用视频生成器改变场景外观，并检查编辑是否生效、对比源视频与编辑视频中对应时刻的机器人和物体轨迹。人工审核显示，筛选将动作不兼容视频的估计占比从 23.9% 降至 3.3%；在每条演示变体数量相同的条件下，RoboTwin 平均成功率从随机选择的 29.2% 升至筛选后的 38.3%。项目发布覆盖 25 种具身形…",
           "href": "https://huggingface.co/papers/2612.43752",
-          "meta": "arXiv 2612.43752 · 19 upvotes",
+          "meta": "arXiv 2612.43752 · 20 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.37570",
           "title": "面向超长时程智能体强化学习的焦点信用分配",
-          "summary": "长时程 LLM 智能体的结果型强化学习面临信用分配难题：GRPO 给整条轨迹的所有动作相同优势值，忽略其对任务成功的不同贡献。分析指出，轨迹级优势与理想动作级信用之间存在历史价值偏移和后续交互随机性两类错配，且剧烈价值变化集中在少数动作上。FocalRL 通过局部动作修复处理该问题，先用 LLM 定位器找出失败轨迹中的关键错误并生成修正标准，再进行针对性修…",
+          "summary": "针对长时程大语言模型智能体在结果奖励强化学习中的信用分配难题，FocalRL 通过局部动作修复来改进训练。分析指出，GRPO 给整条轨迹所有动作分配相同优势，与理想的动作级信用存在偏差，且剧烈价值变化集中在少数动作上。方法先用基于大语言模型的定位器找出失败轨迹中的关键错误并生成修正细则，再进行修复。",
           "href": "https://huggingface.co/papers/2612.37570",
-          "meta": "arXiv 2612.37570 · 15 upvotes",
+          "meta": "arXiv 2612.37570 · 17 upvotes",
           "date": "12月30日"
         },
         {
           "id": "huggingface:2612.46746",
           "title": "LossSlice：在共享 KV 的 Transformer 中解耦上下文访问与 token 更新",
-          "summary": "多轮智能体训练中，短动作与长工具输出交替出现，仅 9%–15% 的位置参与损失，但后续预测仍可能依赖全部前文。LossSlice 利用共享 KV 的 Transformer 中上层可读取下层 KV 的特性，从监督位置追踪依赖并把剩余工作分配到多 GPU。当上层仅通过共享 KV 读取上下文时，它保留全部参数梯度而只更新这些层的监督位置，在 Gemma-4-E…",
+          "summary": "在多轮智能体训练中，短动作与长工具输出交替出现，仅 9% 到 15% 的位置参与损失，但后续预测仍依赖完整上下文。LossSlice 利用共享 KV 的 Transformer 中上层可读取下层 KV 的特性，追踪监督位置的依赖并把剩余工作分配到多块 GPU；当上层仅通过共享 KV 读取上下文时，可保留全部参数梯度而只更新监督位置。在 Gemma-4-E4…",
           "href": "https://huggingface.co/papers/2612.46746",
-          "meta": "arXiv 2612.46746 · 13 upvotes",
+          "meta": "arXiv 2612.46746 · 16 upvotes",
           "date": "12月30日"
         }
       ]
@@ -98,7 +98,7 @@
         {
           "id": "producthunt:1391005",
           "title": "AI USB 集线器",
-          "summary": "一款面向 AI 智能体的 USB 集线器，支持一次只重启一个 USB 设备。适合需要让智能体在调试或自动化过程中单独复位外设的场景，避免影响其他设备。",
+          "summary": "一款面向 AI 智能体的 USB 集线器，支持逐个重启单个 USB 设备。适合需要让智能体自主管理外设、排查设备异常的自动化场景，亮点在于把硬件控制权交给 AI 代理。",
           "href": "https://www.producthunt.com/products/ai-usb-hub",
           "meta": "Maker · Gennadi",
           "date": "12月30日"
@@ -106,7 +106,7 @@
         {
           "id": "producthunt:1390818",
           "title": "Outpost",
-          "summary": "面向构建软件的机器提供安全防护的产品。它关注开发与构建环境本身的安全问题，适合需要保护自动化构建流程和运行机器的团队。",
+          "summary": "面向构建软件所用机器的安全产品，关注开发与构建环境本身的安全防护。适合团队在 CI、构建机等基础设施上加强安全管控，值得关注其对软件生产链路的安全定位。",
           "href": "https://www.producthunt.com/products/outpost-7",
           "meta": "Maker · Sergio Rovira",
           "date": "12月30日"
@@ -114,7 +114,7 @@
         {
           "id": "producthunt:1390787",
           "title": "CPM-o 桌面端",
-          "summary": "一款桌面端产品，让你可以在 AI 智能体工作过程中与它对话。适合需要实时了解智能体进展、边执行边沟通的使用场景。",
+          "summary": "一款桌面应用，让你在 AI 智能体执行任务的同时与它对话。适合需要边观察边干预的工作流，亮点是把实时语音交互与智能体运行过程结合起来。",
           "href": "https://www.producthunt.com/products/minicpm-4-0",
           "meta": "Maker · Zac Zuo",
           "date": "12月30日"
@@ -122,7 +122,7 @@
         {
           "id": "producthunt:1390754",
           "title": "Wislet",
-          "summary": "把天气信息呈现为一座小型、有生命感的 3D 岛屿。它用可视化方式展示天气，适合希望以更直观、更有趣的形式查看天气的用户。",
+          "summary": "把天气信息呈现为一座小型、会动的 3D 岛屿。适合想要更直观、更有氛围感的天气查看方式，亮点在于用 3D 场景替代传统天气卡片。",
           "href": "https://www.producthunt.com/products/wislet",
           "meta": "Maker · Egor Sazanov",
           "date": "12月30日"
@@ -130,7 +130,7 @@
         {
           "id": "producthunt:1390485",
           "title": "workflou",
-          "summary": "面向 AI 生成应用的可视化工具，帮助你看清应用实际如何运作。适合在 AI 写完代码后，需要理解应用结构和运行逻辑的开发者。",
+          "summary": "针对 AI 生成的应用程序，帮助用户看清它实际如何运行。适合在 AI 写代码之后需要理解、排查和验证应用行为的场景，亮点是聚焦 AI 产物的可解释性。",
           "href": "https://www.producthunt.com/products/workflou",
           "meta": "Maker · Krzysztof",
           "date": "12月30日"
@@ -138,7 +138,7 @@
         {
           "id": "producthunt:1390446",
           "title": "Tesser",
-          "summary": "为每个编码智能体和 worktree 提供一台云端机器。适合需要并行运行多个编码智能体、隔离各自工作环境的开发场景。",
+          "summary": "为每个编码智能体和 worktree 提供一台云端机器。适合并行运行多个编码代理的团队，亮点在于按智能体与工作树隔离计算环境，减少相互干扰。",
           "href": "https://www.producthunt.com/products/tesser-2",
           "meta": "Maker · Nico Lumma",
           "date": "12月30日"
@@ -146,7 +146,7 @@
         {
           "id": "producthunt:1390441",
           "title": "Bloodmotion",
-          "summary": "一款开源软件，可在不使用浏览器的情况下把 HTML 转换为视频。适合希望简化 HTML 转视频流程、减少浏览器依赖的开发者。",
+          "summary": "一款开源软件，可在不使用浏览器的情况下把 HTML 转成视频。适合需要批量生成视频的内容与开发场景，亮点是绕开浏览器依赖，简化渲染流程。",
           "href": "https://www.producthunt.com/products/bloodmotion",
           "meta": "Maker · Ginanjar Noviawan",
           "date": "12月30日"
@@ -154,7 +154,7 @@
         {
           "id": "producthunt:1389964",
           "title": "Left on README",
-          "summary": "一款用于观察你如何对待编码智能体、以及它们产生多少成本的工具。适合想了解智能体使用情况和开销的开发者。",
+          "summary": "查看你如何对待编码智能体，以及它们带来了多少成本。适合使用多个编码代理的开发者，亮点是把与智能体的交互方式和开销放在一起呈现。",
           "href": "https://www.producthunt.com/products/left-on-readme",
           "meta": "Maker · Raj",
           "date": "12月30日"
@@ -162,7 +162,7 @@
         {
           "id": "producthunt:1389271",
           "title": "Ideogram Canvas",
-          "summary": "一个用于构建可复用 AI 工作流的画布工具，覆盖图像、视频和 3D 内容。适合需要把多模态生成流程沉淀为可重复使用工作流的创作者。",
+          "summary": "用于构建可复用的 AI 工作流，覆盖图像、视频和 3D 内容。适合需要把多模态生成流程沉淀为可重复使用方案的创作者，亮点是跨媒介的工作流编排。",
           "href": "https://www.producthunt.com/products/ideogram",
           "meta": "Maker · Deepak    🏆",
           "date": "12月29日"
@@ -170,7 +170,7 @@
         {
           "id": "producthunt:1389135",
           "title": "TapeREC - 磁带备忘录",
-          "summary": "一款面向 iPhone 的模拟磁带语音录音机，强调实体磁带般的触感体验。适合喜欢复古交互方式、用语音记录备忘的用户。",
+          "summary": "一款 iPhone 上的模拟磁带风格语音录音应用，强调实体磁带般的触感。适合喜欢复古交互与随手记录语音的用户，亮点是把磁带操作感带进手机录音。",
           "href": "https://www.producthunt.com/products/taperec-cassette-memo",
           "meta": "Maker · Alex Wang",
           "date": "12月29日"
@@ -186,72 +186,72 @@
         {
           "id": "github:cursor/plugins",
           "title": "cursor/plugins",
-          "summary": "Cursor 的插件规范与官方插件集合。适合想了解 Cursor 插件如何定义、如何扩展编辑器能力的开发者参考，可作为接入或自建插件的起点。",
+          "summary": "Cursor 的插件规范与官方插件集合，面向希望为 Cursor 扩展能力的开发者。项目给出了插件接口约定和官方示例，适合用来了解如何接入或开发自己的插件。",
           "href": "https://github.com/cursor/plugins",
-          "meta": "31,768 stars · TypeScript"
+          "meta": "32,665 stars · TypeScript"
         },
         {
           "id": "github:0x0funky/agent-sprite-forge",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "一组 Agent 技能，可把一句需求变成 2D 游戏美术素材，涵盖角色、动作、地图，并已扩展到能在浏览器里直接游玩的完整游戏。适合探索用 AI 生成游戏资产与原型。",
+          "summary": "一组 Agent 技能，可把需求直接转成 2D 游戏美术素材，覆盖角色、动作和地图，并已扩展到能在浏览器里直接游玩的完整游戏。适合关注 AI 生成游戏资产与快速原型的人。",
           "href": "https://github.com/0x0funky/agent-sprite-forge",
-          "meta": "14,357 stars · Python"
+          "meta": "14,762 stars · Python"
         },
         {
           "id": "github:mattpocock/skills",
           "title": "mattpocock/skills",
-          "summary": "面向真实工程场景的 Agent 技能集合，内容直接取自作者的 .agents 目录。适合想参考一线开发者如何组织和使用编码 Agent 技能的人。",
+          "summary": "作者从自己的 .agents 目录整理出的技能集合，定位是给真正做工程的开发者使用。内容偏向实际开发流程中的 Agent 技能实践，适合想参考他人如何组织技能目录的人。",
           "href": "https://github.com/mattpocock/skills",
-          "meta": "361,809 stars · Shell"
+          "meta": "362,379 stars · Shell"
         },
         {
           "id": "github:OpenBMB/VoxCPM",
           "title": "OpenBMB/VoxCPM",
-          "summary": "VoxCPM2 是一个无分词器的 TTS 方案，主打多语言语音生成、创意音色设计和逼真声音克隆。值得关注的是它把语音合成、音色创作与克隆放在同一套模型能力里。",
+          "summary": "VoxCPM2 是一个无分词器的 TTS 项目，主打多语言语音生成、创意音色设计和逼真克隆。值得关注的是它去掉 tokenizer 的设计思路，以及在音色定制与克隆场景下的表现。",
           "href": "https://github.com/OpenBMB/VoxCPM",
-          "meta": "46,395 stars · Python"
+          "meta": "46,699 stars · Python"
         },
         {
           "id": "github:pbakaus/impeccable",
           "title": "pbakaus/impeccable",
-          "summary": "为编码 Agent 准备的设计词汇表，用 polish、bolder 等指令引导打磨，用 critique、audit 做评审，目标是在交付前拦住 AI 生成的粗糙设计。适合把设计质量纳入 Agent 工作流。",
+          "summary": "为编码 Agent 准备的一套设计词汇，用 polish、bolder 等指令引导产出，用 critique、audit 做评审，目标是在交付前拦住 AI 生成的粗糙设计。适合把设计质量控制嵌入 Agent 工作流。",
           "href": "https://github.com/pbakaus/impeccable",
-          "meta": "133,573 stars · Rust"
+          "meta": "134,001 stars · Rust"
         },
         {
           "id": "github:BitterSecurity/Decepticon",
           "title": "BitterSecurity/Decepticon",
-          "summary": "面向红队场景的自主黑客 Agent。项目聚焦让 Agent 自主执行渗透与攻击性测试任务，适合关注自动化安全评估与红队工具链的人了解。",
+          "summary": "面向红队场景的自主黑客 Agent，尝试让 Agent 自行完成渗透测试相关任务。项目关注自动化攻击流程，适合研究安全测试自动化与 Agent 在攻防场景中的边界。",
           "href": "https://github.com/BitterSecurity/Decepticon",
-          "meta": "31,387 stars · Python"
+          "meta": "32,089 stars · Python"
         },
         {
           "id": "github:infiniflow/ragflow",
           "title": "infiniflow/ragflow",
-          "summary": "RAGFlow 从检索增强生成引擎发展为 Agent 原生的数据库，定位为上下文基础设施。适合需要为 Agent 工作流提供检索与上下文管理的团队关注。",
+          "summary": "RAGFlow 从检索增强生成引擎发展为 Agent 原生的数据库，定位是上下文基础设施。它把 RAG 能力沉淀为可复用的数据层，适合需要为 Agent 提供检索与上下文管理的场景。",
           "href": "https://github.com/infiniflow/ragflow",
-          "meta": "97,030 stars · Go"
+          "meta": "97,206 stars · Go"
         },
         {
           "id": "github:thisnick/agent-wechat",
           "title": "thisnick/agent-wechat",
-          "summary": "该项目当前处于暂停状态，作者通过其更新页面发布后续进展。适合想了解 Agent 与微信结合思路的人查看，但需注意项目暂未活跃维护。",
+          "summary": "该项目目前已暂停，作者通过个人页面发布后续更新。当前仓库状态以暂停为主，适合先了解其原有思路，再决定是否跟进后续进展。",
           "href": "https://github.com/thisnick/agent-wechat",
-          "meta": "5,713 stars · HTML"
+          "meta": "5,776 stars · HTML"
         },
         {
           "id": "github:coreyhaines31/marketingskills",
           "title": "coreyhaines31/marketingskills",
-          "summary": "面向 Claude Code 和 AI Agent 的营销技能集合，覆盖 CRO、文案写作、SEO、分析与增长工程。适合把营销执行环节交给 Agent 的团队参考其技能组织方式。",
+          "summary": "面向 Claude Code 和 AI Agent 的营销技能集合，覆盖 CRO、文案写作、SEO、数据分析和增长工程。适合把营销流程拆成可调用技能，交给 Agent 执行或辅助决策。",
           "href": "https://github.com/coreyhaines31/marketingskills",
-          "meta": "69,637 stars · JavaScript"
+          "meta": "69,919 stars · JavaScript"
         },
         {
           "id": "github:opendatalab/MinerU",
           "title": "opendatalab/MinerU",
-          "summary": "MinerU 把 PDF、Office 等复杂文档转换成适合 LLM 使用的 Markdown 或 JSON，服务于 Agent 工作流。值得看的是它对复杂文档结构的解析与面向下游模型的输出格式。",
+          "summary": "MinerU 把 PDF、Office 等复杂文档转成 LLM 可直接使用的 Markdown 或 JSON，服务于 Agentic 工作流。值得看的是它对复杂版式的解析能力，适合文档入库与知识处理场景。",
           "href": "https://github.com/opendatalab/MinerU",
-          "meta": "89,352 stars · Python"
+          "meta": "89,714 stars · Python"
         }
       ]
     }
