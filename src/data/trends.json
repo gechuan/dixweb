@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026年12月31日 21:36",
+  "updatedAt": "2027年1月1日 08:37",
   "sources": [
     {
       "id": "huggingface",
@@ -9,64 +9,56 @@
       "items": [
         {
           "id": "huggingface:2612.47164",
-          "title": "WoRV-0：基于仿真示范、具备记忆与推理能力的原生机器人控制",
-          "summary": "前沿视觉语言模型已能通过原生文本接口控制机器人，但在需要记忆与推理的任务上，开源权重模型与闭源模型差距明显。WoRV-0 是一个 9B 紧凑模型，在仿真中训练记忆、推理与行动能力，并用基于文本的关键姿态表示控制机器人。仅用 401 个 H200 GPU 小时、26K 条仿真示范训练，单个检查点即取得 93.1% 成功率。",
+          "title": "WoRV-0：基于模拟示范、具备记忆与推理能力的原生机器人控制",
+          "summary": "前沿视觉语言模型可通过原生文本接口控制机器人，但在需要记忆与推理的 RoboMME 上，开放权重模型零样本成功率仅 2.6%-18.5%。WoRV-0 是一个 9B 紧凑模型，在模拟中训练记忆、推理与行动能力，并用 Adaptive Keypose 文本动作表示指定移动方式与反馈时机。仅用 401 个 H200 GPU 小时、26K 条模拟示范训练，单检查…",
           "href": "https://huggingface.co/papers/2612.47164",
-          "meta": "arXiv 2612.47164 · 102 upvotes",
+          "meta": "arXiv 2612.47164 · 108 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.48994",
-          "title": "Omni Agents' Last Exam：音视频专业工作流智能体基准",
-          "summary": "现有基准多聚焦音视频问答或孤立媒体编辑，难以衡量智能体独立完成真实专业音视频工作流的能力。OmniALE 包含 8 个领域、88 项长时程任务，要求声音与画面共同参与才能产出可用成果。所有智能体在统一 GPU 环境中操作专业媒体软件和 24 个本地专家模型，由宿主端验证器对交付物评分。",
+          "title": "Omni Agents 终极考试：专业音视频工作流智能体基准",
+          "summary": "现有基准多聚焦音视频问答、缺少音视频联合需求的软件任务或孤立媒体编辑，难以反映真实专业工作流中的相互依赖决策与制作标准。OmniALE 包含 8 个领域的 88 个长程专业音视频任务，声音与视觉对交付成品都不可或缺。所有智能体在统一 GPU 环境中使用专业媒体软件和 24 个本地专家模型，由宿主机验证器对交付物进行完整性检查与项目级评分。",
           "href": "https://huggingface.co/papers/2612.48994",
-          "meta": "arXiv 2612.48994 · 82 upvotes",
+          "meta": "arXiv 2612.48994 · 93 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.45391",
           "title": "Reelvolve：递归自进化的代码-视频智能体",
-          "summary": "代码-视频智能体用 3D 程序搭建场景并渲染代理视频来引导视频模型，但常出现不遵循代码时序或过度照搬粗糙外观的问题。Reelvolve 让代码从表达单场景创意意图，扩展为支持视频生成受控实验并编码可跨任务复用的生产策略。其核心是递归自进化，使代码与视频模型之间的控制分工可被实验和演化。",
+          "summary": "代码-视频智能体用 3D 程序搭建场景并渲染代理视频来引导视频基础模型，但代码与视频模型协作时存在欠遵循与过遵循：生成视频可能偏离代码指定的交互时序，却忠实复现代理视频的粗糙外观。Reelvolve 让代码从表达单场景创意意图，扩展到支持视频生成受控实验，并编码可跨任务共享的进化式制作策略，从而动态划分代码与视频模型之间的控制权。",
           "href": "https://huggingface.co/papers/2612.45391",
-          "meta": "arXiv 2612.45391 · 75 upvotes",
+          "meta": "arXiv 2612.45391 · 79 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.47620",
-          "title": "学习住院期间临床轨迹的动态规律",
-          "summary": "现代医疗产生大量异构临床数据，但整合为可跨任务泛化的统一患者表示仍是难题，住院数据的高时间密度与不规则采样更增加了难度。LYNIC 是学习住院临床轨迹动态的医疗世界模型，基于 506.4 百万临床事件、209 万次住院和 149 万患者预训练。它覆盖 53,000 多个标准化临床概念及自由文本叙事，并通过自监督学习预测下一事件的时间。",
+          "title": "学习住院期间临床轨迹的动态演化",
+          "summary": "现代医疗产生大量异构临床数据，但将其整合为可跨任务泛化的统一患者表示仍是难题，住院期间观察与干预的高时间密度和不规则时序更增加了难度。LYNIC 是学习住院临床轨迹动态的医疗世界模型，基于 506.4 百万临床事件、209 万次住院和 149 万患者预训练。它覆盖 5.3 万余个标准化临床概念及自由文本叙事，并通过自监督学习预测下一事件的时间。",
           "href": "https://huggingface.co/papers/2612.47620",
-          "meta": "arXiv 2612.47620 · 65 upvotes",
+          "meta": "arXiv 2612.47620 · 67 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.48821",
           "title": "SkyCUA：面向实时计算机使用智能体的双速框架",
-          "summary": "计算机使用智能体依赖视觉语言模型把截图映射为动作，但每次点击前生成推理链会拖慢执行。SkyCUA 在共享冻结骨干上同时学习直接动作预测与显式推理：快速策略一次前向即可预测点击，慢速教师则把动作前隐状态蒸馏给快速策略。快慢协作会把困难步骤交给冻结模型并留下简短计划，在桌面、网页和移动网页任务上降低推理时间。",
+          "summary": "计算机使用智能体依赖视觉语言模型将截图映射为动作，但每次点击前生成推理轨迹会拖慢执行。SkyCUA 在共享冻结骨干上学习直接动作预测，同时保留显式推理：快速策略通过思考槽与结构化头一次前向预测点击，并蒸馏慢速教师的动作前隐状态。快慢协作将困难步骤交给冻结模型行动并留下简短计划，在桌面、网页和移动网页任务上降低推理时间。",
           "href": "https://huggingface.co/papers/2612.48821",
-          "meta": "arXiv 2612.48821 · 47 upvotes",
-          "date": "12月31日"
-        },
-        {
-          "id": "huggingface:2612.47191",
-          "title": "PreciseGen：在统一多模态模型中实现精确图像生成与编辑",
-          "summary": "现有统一多模态模型在多物体组合和精确空间操控等细粒度生成编辑上表现有限，根源是理解塔的视觉定位与规划能力难以传递到生成塔。PreciseGen 采用“规划-执行”框架，由理解塔构建包含边界框坐标和描述的对象级计划来指导视觉 token 生成。针对生成塔难以直接理解文本坐标的问题，它引入两种由粗到细的设计来忠实执行该计划。",
-          "href": "https://huggingface.co/papers/2612.47191",
-          "meta": "arXiv 2612.47191 · 46 upvotes",
+          "meta": "arXiv 2612.48821 · 50 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.48633",
           "title": "Youtu-VL-GUI：面向高性能计算机使用的紧凑纯 GUI 智能体",
-          "summary": "现有计算机使用智能体分为命令行路线和 GUI 路线，后者仅靠截图、鼠标和键盘操作，更贴近人类使用方式，也便于用户观察、打断和纠正。Youtu-VL-GUI 是开放权重的纯 GUI 智能体，用紧凑模型控制 macOS、Windows 和 Ubuntu。它关注的核心问题是：不借助 shell 或应用 API，仅凭屏幕，开放模型能走多远。",
+          "summary": "Youtu-VL-GUI 是一个开放、纯 GUI 的计算机使用智能体，用紧凑模型仅通过截图、鼠标和键盘控制 macOS、Windows 与 Ubuntu。相比依赖 shell、脚本或应用 API 的路线，GUI 路线只使用软件已向人类提供的界面，并让智能体运行在用户可观察、打断和纠正的共享屏幕上。该工作关注开放模型在纯屏幕控制下与闭源系统的差距。",
           "href": "https://huggingface.co/papers/2612.48633",
-          "meta": "arXiv 2612.48633 · 38 upvotes",
+          "meta": "arXiv 2612.48633 · 43 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.46430",
-          "title": "VisualFD-27k：构建 2.7 万小时音视频全双工对话数据",
-          "summary": "多模态助手正走向边看、边听、边说同时进行的全双工交互，但大规模开放数据仍稀缺。VisualFD 从 170 万源视频中筛选适合持续互动的素材，并用 62 万用户画像构建角色化分层视觉上下文。流式因果视觉-语音 rollout 将上下文与合成语音时序结合，使对话与视频展开同步，最终得到 27.3K 小时、近 60 万段对话的全双工交互数据。",
+          "title": "VisualFD-27k：用流式因果视觉-语音推演构建 2.7 万小时音视频全双工对话",
+          "summary": "多模态助手正走向边看、边听、边说同时进行的全双工交互，但捕捉持续语音与动态视觉场景连续对齐的大规模开放数据集仍然稀缺。VisualFD 从 170 万源视频中筛选适合持续互动的视频，并用 62 万用户画像构建角色特定的分层视觉上下文。流式因果视觉-语音推演将上下文与合成语音时序结合，生成 27.3K 小时、近 60 万段对话的全双工交互数据。",
           "href": "https://huggingface.co/papers/2612.46430",
           "meta": "arXiv 2612.46430 · 27 upvotes",
           "date": "12月31日"
@@ -74,15 +66,23 @@
         {
           "id": "huggingface:2612.48479",
           "title": "R-DiT：递归扩散 Transformer",
-          "summary": "扩散模型主要沿增加采样步数和扩大去噪器容量两条路径扩展，前者收益递减，后者带来参数与显存压力。R-DiT 引入递归深度作为新的计算扩展轴，通过共享 Transformer 块反复精炼隐表示，在不按比例增加独立参数的情况下提升单步计算深度。它还提出递归调制与时间自适应递归，让去噪器同时受扩散时间和递归时间条件约束。",
+          "summary": "扩散模型主要沿增加模型估计次数和扩大去噪器容量两条轴扩展，前者随采样深度收益递减，后者带来参数与显存压力。R-DiT 引入递归深度作为新的计算扩展轴，通过共享 Transformer 块反复精炼隐表示，在不按比例增加唯一参数的情况下提升单步计算深度。递归调制让去噪器同时以扩散时间和递归时间为条件，时间自适应递归则在不同扩散步骤分配不同递归计算量。",
           "href": "https://huggingface.co/papers/2612.48479",
-          "meta": "arXiv 2612.48479 · 19 upvotes",
+          "meta": "arXiv 2612.48479 · 23 upvotes",
+          "date": "12月31日"
+        },
+        {
+          "id": "huggingface:2612.45939",
+          "title": "循环结构真能缩短推理大模型的思维链吗？",
+          "summary": "循环 Transformer 对每个 token 反复应用共享层块，天然涉及参数复用，近期有工作报告更高准确率与更短思维链，但未隔离参数复用的作用。该研究在相同长思维链监督微调设置下，对六个开放权重模型比较权重共享的循环模型与不共享的扩展模型。结果显示，仅靠参数复用并未带来准确率提升或思维链缩短；在每 token 计算严格匹配时，不共享模型准确率更高、整体…",
+          "href": "https://huggingface.co/papers/2612.45939",
+          "meta": "arXiv 2612.45939 · 21 upvotes",
           "date": "12月31日"
         },
         {
           "id": "huggingface:2612.47616",
-          "title": "学习运动对应关系的生成式线稿补间",
-          "summary": "从关键帧生成中间帧可减少手绘动画工作量，但稀疏线条结构使端点对应困难，即使匹配正确也仍需确定运动轨迹。SketchInbetween 是生成式线稿补间框架，用视频合成目标训练稀疏点轨迹预测器，以保持细笔画和轮廓连续性。端点约束轨迹预测器将点匹配与轨迹形状分离，并用对齐形状监督和共享隐变量生成多种合理运动。",
+          "title": "面向生成式线稿补间的运动对应学习",
+          "summary": "从关键帧生成中间帧可减少手绘动画工作量，但需在过渡中保持线条干净，稀疏线结构使可靠端点对应和运动轨迹推断都很困难。SketchInbetween 是生成式线稿补间框架，用视频合成目标训练稀疏点轨迹预测器，以保持细笔画与轮廓连续性。端点约束轨迹预测器将点匹配与轨迹形状分离，借助对齐形状监督和共享隐变量生成多种合理运动，并降低密集时空注意力成本。",
           "href": "https://huggingface.co/papers/2612.47616",
           "meta": "arXiv 2612.47616 · 19 upvotes",
           "date": "12月31日"
@@ -97,16 +97,16 @@
       "items": [
         {
           "id": "producthunt:1393047",
-          "title": "Unsloth 创意工作室",
-          "summary": "Unsloth Creative Studio 主打在本地用 AI 生成图像、视频和音频。它把多种创作能力放在同一入口，适合希望离线处理素材、减少云端依赖的创作者。",
+          "title": "Unsloth Creative Studio：本地 AI 创作工作室",
+          "summary": "Unsloth Creative Studio 主打在本地用 AI 生成图像、视频和音频。它的看点在于把多种创作能力集中到一个工具里，并强调本地运行，适合关注隐私或希望离线完成创作的用户。",
           "href": "https://www.producthunt.com/products/unsloth",
           "meta": "Maker · Zac Zuo",
           "date": "12月31日"
         },
         {
           "id": "producthunt:1392298",
-          "title": "0security：开源 AI 安全代理",
-          "summary": "0security 提供开源 AI 代理，用于发现并修复安全漏洞。它把漏洞排查与修复动作交给代理执行，适合关注自动化安全审计和开源方案的团队。",
+          "title": "0security：自动发现并修复漏洞的开源 AI 代理",
+          "summary": "0security 提供开源的 AI 代理，用来发现并修复安全漏洞。它把漏洞检测和修复交给代理自动完成，适合希望把安全排查流程自动化的团队，开源形态也便于自行审查和接入。",
           "href": "https://www.producthunt.com/products/0security",
           "meta": "Maker · Nico Lumma",
           "date": "12月31日"
@@ -114,23 +114,23 @@
         {
           "id": "producthunt:1391870",
           "title": "blood-dav：单文件 WebDAV 服务",
-          "summary": "blood-dav 是一个单二进制 WebDAV 服务，用 Blood 语言编写。它把部署形态压缩到一个可执行文件，适合想要轻量搭建文件共享或同步服务的场景。",
+          "summary": "blood-dav 是一个用 Blood 语言编写的 WebDAV 服务，整个服务打包成单个二进制文件。它的卖点是部署简单、依赖少，适合想快速搭起 WebDAV 文件访问能力的场景。",
           "href": "https://www.producthunt.com/products/blood-dav",
           "meta": "Maker · Zac Zuo",
           "date": "12月30日"
         },
         {
           "id": "producthunt:1391715",
-          "title": "Meta 的 Stem Fission 音轨分离工具",
-          "summary": "Stem Fission 由 Meta 推出，可把任意歌曲拆成人声、鼓、贝斯和其余部分。它面向音乐制作与音频处理场景，值得关注的是对多轨素材的快速分离能力。",
+          "title": "Stem Fission by Meta：歌曲分轨工具",
+          "summary": "Stem Fission 是 Meta 推出的歌曲分轨工具，可以把任意歌曲拆成人声、鼓、贝斯和其余部分。它面向音乐制作和音频处理场景，值得关注的是能一键得到多轨素材，便于后续混音或二次创作。",
           "href": "https://www.producthunt.com/products/meta",
           "meta": "Maker · Kshitij Mishra",
           "date": "12月30日"
         },
         {
           "id": "producthunt:1391005",
-          "title": "AI USB Hub：让代理逐个重启 USB 设备",
-          "summary": "AI USB Hub 允许 AI 代理一次只重启一个 USB 设备。它针对需要精细控制外设状态的自动化场景，避免一次性影响全部连接设备。",
+          "title": "AI USB Hub：让 AI 代理逐个重启 USB 设备",
+          "summary": "AI USB Hub 让 AI 代理可以一次只重启一个 USB 设备。这个设计针对设备调试和自动化测试场景，避免整组设备一起断电，便于代理精确控制单个硬件。",
           "href": "https://www.producthunt.com/products/ai-usb-hub",
           "meta": "Maker · Gennadi",
           "date": "12月30日"
@@ -138,23 +138,23 @@
         {
           "id": "producthunt:1390818",
           "title": "Outpost：面向软件构建机器的安全方案",
-          "summary": "Outpost 聚焦用于构建软件的机器安全。它把保护对象放在持续产出软件的计算环境上，适合关注构建基础设施与供应链安全的团队。",
+          "summary": "Outpost 关注的是用来构建软件的机器本身的安全。它把防护对象放在开发与构建环境上，适合需要保护构建基础设施的团队，值得看的是它针对这一环节的安全定位。",
           "href": "https://www.producthunt.com/products/outpost-7",
           "meta": "Maker · Sergio Rovira",
           "date": "12月30日"
         },
         {
           "id": "producthunt:1390787",
-          "title": "CPM-o 桌面端：边工作边与 AI 代理对话",
-          "summary": "CPM-o Desktop 让用户能在 AI 代理执行任务时与其对话。它强调工作过程中的实时交互，适合需要边观察代理进展边调整指令的使用方式。",
+          "title": "CPM-o Desktop：边工作边和 AI 代理对话",
+          "summary": "CPM-o Desktop 让你可以在 AI 代理执行任务的同时与它对话。它把交互和代理工作过程结合起来，适合需要边观察边沟通的使用方式，值得关注的是这种并行交互体验。",
           "href": "https://www.producthunt.com/products/minicpm-4-0",
           "meta": "Maker · Zac Zuo",
           "date": "12月30日"
         },
         {
           "id": "producthunt:1390754",
-          "title": "Wislet：把天气变成 3D 小岛",
-          "summary": "Wislet 把天气信息呈现为一座会变化的小型 3D 岛屿。它用可视化方式替代传统天气面板，适合想要更直观、带陪伴感的天气查看体验。",
+          "title": "Wislet：把天气变成一座 3D 小岛",
+          "summary": "Wislet 把天气信息呈现为一座会变化的小型 3D 岛屿。它用可视化方式替代传统天气界面，适合想要更直观、更有趣天气展示的用户，看点在于天气与 3D 场景的结合。",
           "href": "https://www.producthunt.com/products/wislet",
           "meta": "Maker · Egor Sazanov",
           "date": "12月30日"
@@ -162,15 +162,15 @@
         {
           "id": "producthunt:1390485",
           "title": "workflou：看清 AI 写出的应用如何运行",
-          "summary": "workflou 面向由 AI 编写应用后的理解问题，帮助用户查看应用实际如何运作。它适合在代码生成之后梳理运行逻辑、排查行为与结构。",
+          "summary": "workflou 面向 AI 生成的应用，帮助用户看清它到底是怎么运行的。它关注的是生成之后的理解与排查环节，适合需要检查 AI 代码行为的开发者，值得看的是对应用运行过程的呈现。",
           "href": "https://www.producthunt.com/products/workflou",
           "meta": "Maker · Krzysztof",
           "date": "12月30日"
         },
         {
           "id": "producthunt:1390446",
-          "title": "Tesser：为每个编码代理和 worktree 配云机器",
-          "summary": "Tesser 为每个编码代理和 worktree 提供独立的云机器。它把并行开发中的隔离环境做成按需资源，适合同时运行多个代理任务的开发流程。",
+          "title": "Tesser：为每个编码代理和工作树准备的云机器",
+          "summary": "Tesser 为每个编码代理和每个工作树提供一台云机器。它把代理与工作树隔离到独立环境中，适合并行开发和自动化编码场景，值得关注的是这种按代理分配机器的组织方式。",
           "href": "https://www.producthunt.com/products/tesser-2",
           "meta": "Maker · Nico Lumma",
           "date": "12月30日"
@@ -186,72 +186,72 @@
         {
           "id": "github:0x0funky/agent-sprite-forge",
           "title": "0x0funky/agent-sprite-forge",
-          "summary": "这是一组面向 2D 游戏美术的 Agent 技能，能把需求直接转成角色、动作和地图等素材，并已扩展到可在浏览器中游玩的完整游戏。适合想用 AI 快速搭建游戏原型、验证玩法的开发者。",
+          "summary": "这是一组把自然语言请求转成 2D 游戏美术资源的 Agent 技能，可生成角色、动作和地图，并已扩展到可直接在浏览器中游玩的完整游戏。适合想用 AI 快速搭建 2D 游戏原型或美术素材的开发者参考。",
           "href": "https://github.com/0x0funky/agent-sprite-forge",
-          "meta": "15,550 stars · Python"
+          "meta": "15,940 stars · Python"
         },
         {
           "id": "github:mattpocock/skills",
           "title": "mattpocock/skills",
-          "summary": "作者从自己的 .agents 目录中整理出的一组技能，定位是给真正做工程的开发者使用。内容围绕实际开发流程，适合想了解如何把 Agent 技能用于日常工程工作的人参考。",
+          "summary": "面向真实工程场景的 Agent 技能集合，内容直接来自作者的 .agents 目录。适合想了解如何组织、复用 AI 编码代理技能与工作流的开发者查看。",
           "href": "https://github.com/mattpocock/skills",
-          "meta": "363,164 stars · Shell"
+          "meta": "363,596 stars · Shell"
         },
         {
           "id": "github:KeygraphHQ/shannon",
           "title": "KeygraphHQ/shannon",
-          "summary": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具，会分析源码、识别攻击路径，并执行真实利用来证明漏洞存在。它的价值在于把漏洞验证提前到上线之前，适合安全测试与开发团队。",
+          "summary": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具。它会分析源码、识别攻击向量，并执行真实利用来验证漏洞，目标是在上线前暴露风险。适合安全团队评估自动化渗透测试流程。",
           "href": "https://github.com/KeygraphHQ/shannon",
-          "meta": "55,791 stars · TypeScript"
+          "meta": "56,002 stars · TypeScript"
         },
         {
           "id": "github:opendatalab/MinerU",
           "title": "opendatalab/MinerU",
-          "summary": "MinerU 能把 PDF、Office 等复杂文档转换成适合大模型使用的 Markdown 或 JSON。它面向 Agent 工作流，重点解决文档结构解析和内容提取问题，适合需要批量处理资料的场景。",
+          "summary": "MinerU 可将 PDF、Office 等复杂文档转换为适合大模型使用的 Markdown 或 JSON。它面向 Agentic 工作流，解决文档解析与结构化输入问题，适合需要把非结构化资料接入 AI 流程的场景。",
           "href": "https://github.com/opendatalab/MinerU",
-          "meta": "90,263 stars · Python"
+          "meta": "90,582 stars · Python"
         },
         {
           "id": "github:soxoj/maigret",
           "title": "soxoj/maigret",
-          "summary": "Maigret 可根据用户名在约 3 万个网站上收集个人信息，形成一份人物档案。它适合做公开信息核查和账号关联调查，使用时需要注意隐私与合规边界。",
+          "summary": "Maigret 可根据用户名在约 3 万个网站上收集个人信息档案。它适合做公开信息检索与账号关联分析，使用时需关注隐私与合规边界。",
           "href": "https://github.com/soxoj/maigret",
-          "meta": "42,638 stars · Python"
+          "meta": "42,932 stars · Python"
         },
         {
           "id": "github:firecrawl/firecrawl",
           "title": "firecrawl/firecrawl",
-          "summary": "Firecrawl 定位为让 Agent 更聪明的知识基础设施，把 Agent 连接到网页，并接入名为 Alexandria 的资料库。它关注的是为智能体提供可用的外部知识来源，适合需要联网检索和资料整合的应用。",
+          "summary": "Firecrawl 定位为让 Agent 更聪明的知识基础设施，把代理连接到网页，并接入名为 Alexandria 的资料库。适合需要为 AI 代理补充外部知识与网页数据的应用场景。",
           "href": "https://github.com/firecrawl/firecrawl",
-          "meta": "226,968 stars · TypeScript"
+          "meta": "227,368 stars · TypeScript"
         },
         {
           "id": "github:shinyobjectz/raea",
           "title": "shinyobjectz/raea",
-          "summary": "Raea 是一个“渲染任何东西”的引擎：告诉 AI 想做什么，就能生成视频、动态图形、3D 和游戏。项目基于 TypeScript、Solid 与 Three.js，并在本地 GPU 上渲染，支持 macOS、Linux 和 Windows。",
+          "summary": "Raea 是“渲染任何东西”的引擎：用户告诉 AI 想做什么，即可生成视频、动态图形、3D 和游戏。它基于 TypeScript、Solid 与 Three.js，并在本地 GPU 上渲染，支持 macOS、Linux 和 Windows。",
           "href": "https://github.com/shinyobjectz/raea",
-          "meta": "9,053 stars · TypeScript"
+          "meta": "9,567 stars · TypeScript"
         },
         {
           "id": "github:hatchet-dev/hatchet",
           "title": "hatchet-dev/hatchet",
-          "summary": "Hatchet 是面向后台任务、AI Agent 和持久化工作流的编排引擎。它关注任务调度与可靠执行，适合需要把多步骤流程、异步任务和智能体运行统一管理的工程场景。",
+          "summary": "Hatchet 是面向后台任务、AI Agent 和持久化工作流的编排引擎。它适合需要可靠调度长时任务、管理代理执行流程并保证工作流可恢复的工程场景。",
           "href": "https://github.com/hatchet-dev/hatchet",
-          "meta": "8,620 stars · Go"
+          "meta": "8,761 stars · Go"
         },
         {
           "id": "github:bytedance/deer-flow",
           "title": "bytedance/deer-flow",
-          "summary": "Deer Flow 是开源的长周期 SuperAgent 框架，可进行研究、编码和创作。它借助沙箱、记忆、工具、技能、子代理和消息网关，处理耗时从几分钟到数小时的不同层级任务。",
+          "summary": "DeerFlow 是开源的长时程 SuperAgent 框架，可进行研究、编码和创作。它结合沙箱、记忆、工具、技能、子代理与消息网关，处理从数分钟到数小时的不同层级任务。",
           "href": "https://github.com/bytedance/deer-flow",
-          "meta": "88,046 stars · Python"
+          "meta": "88,281 stars · Python"
         },
         {
           "id": "github:physicsdolphin/nv-uefi-unlocker",
           "title": "physicsdolphin/nv-uefi-unlocker",
-          "summary": "这是一个用 Rust 编写的 UEFI 预驱动阶段 NVIDIA GPU 解锁工具，涉及 SS、ReBAR、GPC/TPC 等能力，面向 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统。作者称已在多数 RTX 20/30/40 与 GTX 16 系列上验证。",
+          "summary": "这是一个用 Rust 编写的 UEFI 预驱动阶段 NVIDIA GPU 解锁工具，涉及 SS+rebar、GPC/TPC 等能力，面向 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统。项目声称已在多数 RTX 20/30/40 与 GTX 16 系列上验证，适合关注底层固件与 GPU 解锁的研究者。",
           "href": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-          "meta": "7,071 stars · Rust"
+          "meta": "7,770 stars · Rust"
         }
       ]
     }
