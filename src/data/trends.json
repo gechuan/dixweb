@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027年1月2日 08:37",
+  "updatedAt": "2027年1月2日 21:36",
   "sources": [
     {
       "id": "huggingface",
@@ -8,49 +8,57 @@
       "note": "热门研究，看到模型与智能体方法的下一批方向。",
       "items": [
         {
+          "id": "huggingface:2612.39189",
+          "title": "MetaEnv：学习构建面向智能体的世界",
+          "summary": "论文提出“智能体世界优化”新范式，主张不只让智能体适应现实世界，也可改造环境以更好支持智能体。MetaEnv 是经验引导框架，利用以人为中心的共享约定促进跨环境经验迁移，并从智能体与人类能力差异中提炼通用原则、检索环境特定经验。",
+          "href": "https://huggingface.co/papers/2612.39189",
+          "meta": "arXiv 2612.39189 · 51 upvotes",
+          "date": "1月1日"
+        },
+        {
+          "id": "huggingface:2612.48539",
+          "title": "ReconViaGen-Agent：增强开放权重 VLM 的可编辑场景重建",
+          "summary": "该工作关注用编码智能体将室内场景重建为可执行程序，使物体、材质和光照均可编辑，但开放权重视觉语言模型在几何精度上仍落后。ReconViaGen-Agent 不改模型权重，而是让专用 3D 模型生成刚性自由形态物体，使 VLM 专注房间结构、可动部件、材质与光照，并构建 ReconSceneNet 学习真实场景中的物体放置。",
+          "href": "https://huggingface.co/papers/2612.48539",
+          "meta": "arXiv 2612.48539 · 43 upvotes",
+          "date": "1月1日"
+        },
+        {
           "id": "huggingface:2612.51192",
-          "title": "DreamOne：仅靠视频想象实现自我改进的统一世界-动作模型",
-          "summary": "DreamOne 提出一种测试时自我改进框架，利用统一世界-动作模型的视频生成与理解能力，为未见任务生成想象未来轨迹，并通过视频理解评估和筛选成功轨迹。其核心洞察是：想象成功视频未来也能改善动作预测，且视频正确性比动作正确性更易通过多模态理解直接评估，无需物理执行。",
+          "title": "DreamOne：仅靠视频“做梦”实现自改进的统一世界-动作模型",
+          "summary": "DreamOne 面向世界-动作模型向机器人动作迁移时的泛化问题，提出测试时自改进框架。它利用统一模型的视频生成与理解能力，为未见任务想象未来轨迹，并通过多模态理解评估和筛选成功 rollout，无需物理执行即可判断想象视频的正确性，从而自奖励地改进动作预测。",
           "href": "https://huggingface.co/papers/2612.51192",
-          "meta": "arXiv 2612.51192 · 33 upvotes",
+          "meta": "arXiv 2612.51192 · 41 upvotes",
+          "date": "1月1日"
+        },
+        {
+          "id": "huggingface:2612.49973",
+          "title": "ABForge：从验证目标到受控消融设计的实验推理",
+          "summary": "ABForge 将消融实验设计拆成“确定消融目标”和“合成受控实验”两项任务，并从论文中重建完整消融规格，补回基线、协议等缺失信息。框架用生成器与审计器构成审计循环合成推理轨迹，再以 SFT 和 GRPO 训练 Qwen-3-8B，并推出含 1000 条专家标注实例的 Ablation-Eval 基准。",
+          "href": "https://huggingface.co/papers/2612.49973",
+          "meta": "arXiv 2612.49973 · 29 upvotes",
           "date": "1月1日"
         },
         {
           "id": "huggingface:2612.44359",
-          "title": "webProgramBench：编码智能体能否通过黑盒交互从零重建真实应用？",
-          "summary": "现有软件开发基准多依赖需求驱动生成或截图界面克隆，偏重视觉相似度、局部功能检查或模型判断，容易留下捷径空间。webProgramBench 是首个基于执行的基准，要求智能体主动探索在线参考应用，并在可部署实现中重建其行为，以检验从零构建完整真实应用的能力。",
+          "title": "webProgramBench：编码智能体能否通过黑盒交互从零重建在线应用？",
+          "summary": "现有软件开发基准多依赖需求生成、截图克隆或模型评判，难以避免捷径式通过。webProgramBench 是首个基于执行的基准，要求智能体主动探索在线参考应用，并通过黑盒交互重建其行为，最终交付可部署实现，以检验从零构建真实应用的能力。",
           "href": "https://huggingface.co/papers/2612.44359",
-          "meta": "arXiv 2612.44359 · 22 upvotes",
-          "date": "1月1日"
-        },
-        {
-          "id": "huggingface:2612.39189",
-          "title": "MetaEnv：学习构建面向智能体的世界",
-          "summary": "多数智能体研究关注智能体如何适应真实世界，MetaEnv 则反过来提出让世界适应智能体，并引入“智能体世界优化”范式。该框架以经验引导，借助共享的人类中心约定促进跨环境经验迁移，同时提炼智能体与人类在能力和约束上的通用差异原则，并检索环境特定经验。",
-          "href": "https://huggingface.co/papers/2612.39189",
-          "meta": "arXiv 2612.39189 · 21 upvotes",
+          "meta": "arXiv 2612.44359 · 26 upvotes",
           "date": "1月1日"
         },
         {
           "id": "huggingface:2612.51119",
           "title": "RoboITT：通过主动与被动接管从重放机器人失败中学习",
-          "summary": "失败试验能暴露视觉-语言-动作策略的薄弱点，却不提供更好的动作示例。RoboITT 在失败轨迹的两个时间点重放：主动接管在首个可见错误前教授预防，被动接管在错误出现时教授恢复。在 RoboTwin 2.0 的 50 个任务上，两轮后 π0.5 在 Clean 和 Random 设置下的成功率分别从 70.68% 升至 83.28%、从 43.74% 升至…",
+          "summary": "失败试验能暴露视觉-语言-动作策略的薄弱点，却不提供正确动作示例。RoboITT 在失败轨迹的两个时点重放：主动接管在首个可见错误前教授预防，被动接管在错误发生时教授恢复，并屏蔽重放动作与局部缺陷后训练。50 个 RoboTwin 2.0 任务中两轮训练将 π0.5 成功率从 70.68% 提至 83.28%，物理任务平均成功率从 14% 升至 84%。",
           "href": "https://huggingface.co/papers/2612.51119",
-          "meta": "arXiv 2612.51119 · 20 upvotes",
-          "date": "1月1日"
-        },
-        {
-          "id": "huggingface:2612.49973",
-          "title": "ABForge：从验证目标到受控消融设计，提升大模型实验推理能力",
-          "summary": "消融实验需要决定测试什么以及如何做只改变目标因素的受控比较。ABForge 将这两项决策形式化为消融目标识别与消融实验合成两个任务，从论文中重建完整消融规格，并用生成器与审计器构成审计循环合成推理轨迹。作者基于这些轨迹训练 Qwen-3-8B，得到 ABForge-8B，并推出含 1000 条专家标注实例的 Ablation-Eval 基准。",
-          "href": "https://huggingface.co/papers/2612.49973",
-          "meta": "arXiv 2612.49973 · 18 upvotes",
+          "meta": "arXiv 2612.51119 · 22 upvotes",
           "date": "1月1日"
         },
         {
           "id": "huggingface:2612.47935",
-          "title": "Reflex-RUA：通过协同进化包装器与策略混合实现快速低成本机器人使用智能体",
-          "summary": "机器人使用智能体让视觉语言模型通过闭环规划、工具使用和验证控制机器人，但每步调用大模型既慢又贵。Reflex-RUA 采用快慢策略混合：常规操作交给在 156 万细粒度子任务上训练的世界-动作模型 ReflexWAM，遇到错误恢复、停滞或精度关键步骤时切换到慢速视觉语言模型驱动的三维接地分支；同时用两个轻量视觉语言模型的可学习包装器降低执行开销。",
+          "title": "Reflex-RUA：通过协同演化包装器与策略混合实现快速低成本机器人使用智能体",
+          "summary": "机器人使用智能体需在闭环中规划、调用工具并验证，但每步调用大 VLM 速度慢、成本高。Reflex-RUA 采用快慢策略混合：常规操作交给在 156 万细粒度子任务上训练的世界-动作模型 ReflexWAM，遇到错误、停滞或高精度步骤再切换到慢速 VLM 驱动的 3D 分支，并用两个轻量 VLM 的可学习包装器降低开销。",
           "href": "https://huggingface.co/papers/2612.47935",
           "meta": "arXiv 2612.47935 · 13 upvotes",
           "date": "1月1日"
@@ -58,7 +66,7 @@
         {
           "id": "huggingface:2612.49296",
           "title": "Dropout Forcing：面向分钟级视频生成的无偏历史正则化",
-          "summary": "自回归视频生成依赖已生成帧维持时间连续性，但缓存历史也会把生成错误传播到未来预测。Dropout Forcing 提出一种历史正则化方法：在每个去噪步骤重新采样随机掩码，并只对历史值做无偏 dropout，同时保留全部键以维持 softmax 中的原始注意力权重，避免固定掩码永久排除同一批历史 token 以及删键导致注意力偏置的问题。",
+          "summary": "自回归视频生成依赖历史帧保持时序连续，但缓存历史也会传播生成错误。Dropout Forcing 提出简单历史正则化：在每个去噪步重采样随机掩码，并只对历史 value 做无偏 dropout，同时保留全部 key 以维持 softmax 中的原始注意力权重，避免固定掩码和删 key 带来的偏差。",
           "href": "https://huggingface.co/papers/2612.49296",
           "meta": "arXiv 2612.49296 · 9 upvotes",
           "date": "1月1日"
@@ -66,25 +74,17 @@
         {
           "id": "huggingface:2612.48314",
           "title": "通过统一程序化表示编译全模态内容",
-          "summary": "全模态系统需要理解与生成协同工作，使输入推断出的内容延续到每种输出，但统一模型存在语义错位，智能体系统则依赖提示连接且未指定细节由各生成器分布采样。UniPR 提出统一程序化表示，把全模态内容表达为理解与生成共享的可执行程序：声明层描述事实、实体、关系与定时事件，实现层通过代码在各模态中渲染，并构建了免训练系统完成输入反编译与程序编译。",
+          "summary": "全模态系统需要理解与生成协同，但统一模型语义错位，智能体系统则依赖提示连接、细节由各生成器自行采样。UniPR 用一份可执行程序表示全模态内容：声明层描述事实、实体、关系与定时事件，实现层通过代码在各模态中渲染。作者据此构建免训练系统，将输入反编译为程序再编译输出。",
           "href": "https://huggingface.co/papers/2612.48314",
           "meta": "arXiv 2612.48314 · 9 upvotes",
           "date": "1月1日"
         },
         {
           "id": "huggingface:2612.47860",
-          "title": "HiBlock：为扩散大语言模型学习跨域泛化的分层块大小策略",
-          "summary": "扩散大语言模型支持块式生成，但固定块大小难以适配多领域，因为不同领域偏好不同块大小策略。现有自适应方法依赖启发式规则和提示线索，无法让模型显式学习块大小选择。HiBlock 提出基于组相对策略优化的分层块大小策略学习框架，使扩散大语言模型能够学习自适应块大小选择，以提升跨域泛化。",
+          "title": "HiBlock：学习分层块大小策略以提升扩散大语言模型跨域泛化",
+          "summary": "扩散大语言模型常用固定块大小进行块式生成，但不同领域偏好不同块大小，单一尺寸难以跨域最优。现有自适应方法依赖启发式规则和提示线索，未让模型显式学习选择能力。HiBlock 提出基于分组相对策略优化的分层块大小策略学习框架，以支持跨域泛化。",
           "href": "https://huggingface.co/papers/2612.47860",
-          "meta": "arXiv 2612.47860 · 3 upvotes",
-          "date": "1月1日"
-        },
-        {
-          "id": "huggingface:2612.47348",
-          "title": "CausalMix：用语言模型进行混合因果发现的基准测试",
-          "summary": "经典因果发现从数值数据推断结构，大语言模型则能利用变量与因果机制的先验知识，但两者结合是否改善图恢复尚不明确。CausalMix 是模拟与评估套件，可固定一个来源、改变另一个来源，以衡量语义信息与数值证据各自的贡献。作者在 31 个因果图上评测七个大语言模型，加入样本后 GPT-6-Astra 的平均有向边 F1 从 53.32% 升至 62.63%，高于…",
-          "href": "https://huggingface.co/papers/2612.47348",
-          "meta": "arXiv 2612.47348 · 3 upvotes",
+          "meta": "arXiv 2612.47860 · 5 upvotes",
           "date": "1月1日"
         }
       ]
@@ -96,9 +96,49 @@
       "note": "新产品发布，观察用户正在为什么工作流付费。",
       "items": [
         {
+          "id": "producthunt:1396158",
+          "title": "iClare Mail：可自主控制的 AI 邮件客户端",
+          "summary": "iClare Mail 是一款开源邮件客户端，内置由用户掌控的 AI 智能体。它把邮件处理与 AI 辅助结合起来，同时强调用户对智能体行为的控制权，适合关注开源、隐私与 AI 邮件效率工具的人。",
+          "href": "https://www.producthunt.com/products/iclare-mail",
+          "meta": "Maker · David Munoz",
+          "date": "1月2日"
+        },
+        {
+          "id": "producthunt:1395915",
+          "title": "Fluid：可暂停与分叉的 AI 智能体 GPU 机器",
+          "summary": "Fluid 面向 AI 智能体提供 GPU 机器，支持暂停和分叉运行环境。其看点在于让智能体任务可以按需挂起、复制状态再继续，适合需要灵活调度算力、反复试验或并行探索的智能体开发场景。",
+          "href": "https://www.producthunt.com/products/fluid-8",
+          "meta": "Maker · Nico Lumma",
+          "date": "1月2日"
+        },
+        {
+          "id": "producthunt:1395901",
+          "title": "Lusor：让 AI 智能体操作手机真实应用",
+          "summary": "Lusor 让 AI 智能体在 iPhone 和 Android 上使用真实应用。它关注的是智能体与移动端实际应用的交互能力，而非仅停留在对话层面，适合探索移动自动化、应用操作代理等场景。",
+          "href": "https://www.producthunt.com/products/lusor",
+          "meta": "Maker · Nico Lumma",
+          "date": "1月2日"
+        },
+        {
+          "id": "producthunt:1395493",
+          "title": "Timbrel：拆分歌曲音轨并演奏自己的声部",
+          "summary": "Timbrel 可以把任意歌曲拆分成多个音轨，并让用户选择演奏其中一部分。它把音轨分离与互动演奏结合起来，适合练习乐器、跟唱或研究歌曲编配的用户。",
+          "href": "https://www.producthunt.com/products/timbrel",
+          "meta": "Maker · Sammit Badodekar",
+          "date": "1月2日"
+        },
+        {
+          "id": "producthunt:1395484",
+          "title": "TypeKite：修改文本前先询问的 AI 键盘",
+          "summary": "TypeKite 是一款 AI 键盘，在改动用户文本之前会先征求确认。它针对 AI 输入辅助中容易误改内容的问题，强调可控性，适合希望在写作或输入时获得 AI 帮助、又不愿文本被擅自修改的人。",
+          "href": "https://www.producthunt.com/products/typekite",
+          "meta": "Maker · Berkay Sargın",
+          "date": "1月2日"
+        },
+        {
           "id": "producthunt:1394603",
           "title": "DevRevenue：无需后端的 Chrome 扩展变现工具",
-          "summary": "DevRevenue 面向 Chrome 扩展开发者，主打无需自建后端即可实现变现。它把扩展收费所需的基础设施打包成现成方案，适合想快速验证付费模式、又不想投入后端开发的个人开发者。",
+          "summary": "DevRevenue 帮助开发者对 Chrome 扩展进行变现，且不需要自建后端。它降低了扩展收费与商业化接入的门槛，适合希望快速为浏览器扩展加入付费能力的小型开发者。",
           "href": "https://www.producthunt.com/products/devrevenue",
           "meta": "Maker · Mishkat",
           "date": "1月1日"
@@ -106,7 +146,7 @@
         {
           "id": "producthunt:1394476",
           "title": "ZipTwig：自有域名上的自托管短链接",
-          "summary": "ZipTwig 是一款自托管短链接工具，可部署在自己的域名下，数据与链接管理都由使用者掌控。适合对品牌域名和隐私有要求、希望摆脱第三方短链服务的团队或个人。",
+          "summary": "ZipTwig 提供自托管短链接服务，可运行在用户自己的域名下。它适合重视链接数据归属、希望自行部署和管理短链的团队或个人，减少对第三方短链平台的依赖。",
           "href": "https://www.producthunt.com/products/ziptwig",
           "meta": "Maker · Rafał Opiłowski",
           "date": "1月1日"
@@ -114,65 +154,25 @@
         {
           "id": "producthunt:1394471",
           "title": "DoTell：用 AI 在无限画布上梳理想法",
-          "summary": "DoTell 提供一块无限画布，由 AI 帮助把零散想法映射和整理出来。它更偏向思路发散与结构化梳理的场景，适合需要把脑暴内容可视化、再逐步收敛成清晰脉络的用户。",
+          "summary": "DoTell 提供一个无限画布，由 AI 帮助把想法映射和整理出来。它面向头脑风暴、概念梳理和创意组织等场景，值得关注的是 AI 与空间化画布结合后的思路展开方式。",
           "href": "https://www.producthunt.com/products/dotell",
           "meta": "Maker · Luka Prijatelj",
           "date": "1月1日"
         },
         {
-          "id": "producthunt:1394454",
-          "title": "VM Bridge：在空闲即休眠的云虚拟机上运行 Google Antigravity",
-          "summary": "VM Bridge 让 Google Antigravity 运行在云端虚拟机上，并支持虚拟机在空闲时自动休眠。这样既能利用云端算力，又能减少闲置时的资源消耗，适合按需使用、希望控制成本的场景。",
-          "href": "https://www.producthunt.com/products/vm-bridge",
-          "meta": "Maker · Vaibhav Pathak",
-          "date": "1月1日"
-        },
-        {
-          "id": "producthunt:1394449",
-          "title": "Hum：让多个智能体互相交流",
-          "summary": "Hum 的核心是让不同智能体之间能够彼此对话。它关注多智能体协作中的通信环节，适合需要让多个 agent 分工、传递信息并协同完成任务的开发场景。",
-          "href": "https://www.producthunt.com/products/hum-9",
+          "id": "producthunt:1394461",
+          "title": "Memo：为所有智能体提供统一记忆",
+          "summary": "Memo 试图为用户使用的各个智能体提供统一记忆。它关注多智能体场景下记忆分散的问题，适合同时使用多个 AI 智能体、希望共享上下文与历史信息的用户。",
+          "href": "https://www.producthunt.com/products/memo-20",
           "meta": "Maker · Albert G.",
           "date": "1月1日"
         },
         {
-          "id": "producthunt:1394357",
-          "title": "Xiaomi-Robotics-2：覆盖 200 多种真实机器人任务的统一模型",
-          "summary": "Xiaomi-Robotics-2 是一个面向真实机器人任务的 AI 模型，宣称可覆盖 200 多种任务。它的看点在于用单一模型应对多样化的现实操作场景，而非为每类任务单独建模。",
-          "href": "https://www.producthunt.com/products/xiaomi",
-          "meta": "Maker · Shivam👾",
-          "date": "1月1日"
-        },
-        {
-          "id": "producthunt:1394253",
-          "title": "Spotyum：识别视频里的食物，并帮你点单或烹饪",
-          "summary": "Spotyum 能从视频中识别出现的食物，给出名称，并进一步支持点单或烹饪。它把“看到想吃的”直接接到获取或制作环节，适合美食内容消费与即时决策的场景。",
-          "href": "https://www.producthunt.com/products/spotyum",
-          "meta": "Maker · Nikhil Shrivastava",
-          "date": "1月1日"
-        },
-        {
-          "id": "producthunt:1394242",
-          "title": "mindmirror：智能体直接在笔记里作答的 Mac 笔记应用",
-          "summary": "mindmirror 是一款 Mac 笔记应用，特点是让智能体直接在笔记中给出回答。它把 AI 能力嵌入笔记写作流程，适合希望边记录边获得辅助、减少在多个工具间切换的用户。",
-          "href": "https://www.producthunt.com/products/mindmirror-4",
-          "meta": "Maker · Raj Parekh",
-          "date": "1月1日"
-        },
-        {
-          "id": "producthunt:1394159",
-          "title": "Grumbo：智能体完成后把你拉回工作的“小妖精”",
-          "summary": "Grumbo 是一个带“小妖精”设定的提醒工具，会在你的智能体任务完成后把你拉回工作状态。它针对的是等待 agent 执行期间容易分心的场景，用主动提醒帮助用户及时回到任务上。",
-          "href": "https://www.producthunt.com/products/grumbo",
-          "meta": "Maker · Gokulakrishnan Jawahar",
-          "date": "1月1日"
-        },
-        {
-          "id": "producthunt:1394072",
-          "title": "Lucebox：在桌下小盒子上运行编码智能体",
-          "summary": "Lucebox 让你把编码智能体运行在放在桌下的一台盒子上。它强调本地化的硬件形态，适合希望把编码 agent 放在身边、由自己掌控运行环境的开发者。",
-          "href": "https://www.producthunt.com/products/lucebox",
-          "meta": "Maker · Nico Lumma",
+          "id": "producthunt:1394454",
+          "title": "VM Bridge：在空闲时休眠的云虚拟机上运行 Google Antigravity",
+          "summary": "VM Bridge 让 Google Antigravity 运行在云虚拟机中，并支持虚拟机空闲时休眠。它兼顾云端运行环境与资源节省，适合需要远程使用该工具、又希望控制闲置算力消耗的场景。",
+          "href": "https://www.producthunt.com/products/vm-bridge",
+          "meta": "Maker · Vaibhav Pathak",
           "date": "1月1日"
         }
       ]
@@ -186,72 +186,72 @@
         {
           "id": "github:physicsdolphin/nv-uefi-unlocker",
           "title": "physicsdolphin/nv-uefi-unlocker",
-          "summary": "一个用 Rust 编写的 UEFI 预驱动阶段 NVIDIA GPU 解锁工具，支持 SS、ReBAR、GPC/TPC 等能力，面向 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统。其流程涵盖 SEC2 scrubber、FWSEC/WPR2、签名 Booter 与通用 PLM 攻击 payload，并已在多数 RTX 20…",
+          "summary": "一个用 Rust 编写的 UEFI 预驱动 NVIDIA GPU 解锁工具，覆盖 SS、ReBAR、GPC/TPC 等能力，面向 Windows、Linux、Hackintosh 及所有可 EFI 启动的系统。流程包含 SEC2 scrubber、FWSEC/WPR2、签名 Booter 与通用任意 PLM 攻击 payload，并称已在多数 RTX 20…",
           "href": "https://github.com/physicsdolphin/nv-uefi-unlocker",
-          "meta": "9,584 stars · Rust"
-        },
-        {
-          "id": "github:mattpocock/skills",
-          "title": "mattpocock/skills",
-          "summary": "面向真实工程师的技能集合，内容直接来自作者的 .agents 目录。适合想了解如何组织和使用 agent 技能的人参考，整体偏实用而非概念演示。",
-          "href": "https://github.com/mattpocock/skills",
-          "meta": "364,823 stars · Shell"
-        },
-        {
-          "id": "github:firecrawl/firecrawl",
-          "title": "firecrawl/firecrawl",
-          "summary": "Firecrawl 定位为让 agent 更聪明的知识基础设施，把 agent 连接到网页，并接入名为 Alexandria 的资料库。适合需要为智能体补充外部知识与网页内容的场景。",
-          "href": "https://github.com/firecrawl/firecrawl",
-          "meta": "228,337 stars · TypeScript"
-        },
-        {
-          "id": "github:t8y2/motty",
-          "title": "t8y2/motty",
-          "summary": "一个基于 Go 的原生桌面应用，把 SSH、SFTP、端口转发、VNC/RDP、AI 助手和 MCP 集成在同一窗口，基于 Viva 且不使用 webview。也可通过 Docker 在浏览器中运行，适合远程运维与多协议连接场景。",
-          "href": "https://github.com/t8y2/motty",
-          "meta": "6,905 stars · Go"
-        },
-        {
-          "id": "github:AlexsJones/llmfit",
-          "title": "AlexsJones/llmfit",
-          "summary": "覆盖数百个模型与提供商，用一条命令判断哪些模型能在当前硬件上运行。适合在本地部署大模型前快速筛选可行选项，减少逐个试错。",
-          "href": "https://github.com/AlexsJones/llmfit",
-          "meta": "42,474 stars · Rust"
-        },
-        {
-          "id": "github:OpenBMB/MiniCPM-o",
-          "title": "OpenBMB/MiniCPM-o",
-          "summary": "MiniCPM-o 强调在思考与行动的同时具备看、听、说能力，属于多模态交互方向的项目。适合关注端侧或轻量多模态模型能力边界的人了解。",
-          "href": "https://github.com/OpenBMB/MiniCPM-o",
-          "meta": "28,371 stars · Python"
-        },
-        {
-          "id": "github:KeygraphHQ/shannon",
-          "title": "KeygraphHQ/shannon",
-          "summary": "Shannon 是面向 Web 应用和 API 的 AI 渗透测试工具，会分析源码、识别攻击向量，并执行真实利用来证明漏洞。目标是在漏洞进入生产环境前完成验证，适合安全测试与上线前检查。",
-          "href": "https://github.com/KeygraphHQ/shannon",
-          "meta": "56,461 stars · TypeScript"
+          "meta": "10,556 stars · Rust"
         },
         {
           "id": "github:soxoj/maigret",
           "title": "soxoj/maigret",
-          "summary": "通过用户名在约 3 万个网站上收集个人信息档案的开源工具。适合做公开信息核查与账号关联分析，使用时需注意隐私与合规边界。",
+          "summary": "通过用户名在约 3 万个网站上收集个人档案的开源工具。适合做账号关联与公开信息核查，核心价值在于把分散在不同站点的同一用户名线索汇总成一份档案。",
           "href": "https://github.com/soxoj/maigret",
-          "meta": "43,753 stars · Python"
+          "meta": "44,152 stars · Python"
         },
         {
-          "id": "github:google/osv-scanner",
-          "title": "google/osv-scanner",
-          "summary": "Google 开源的漏洞扫描器，使用 Go 编写，依赖 osv.dev 提供的数据。适合在项目中扫描依赖漏洞，接入现有开发与安全流程。",
-          "href": "https://github.com/google/osv-scanner",
-          "meta": "12,631 stars · Go"
+          "id": "github:NVIDIA/SkillEvaluator",
+          "title": "NVIDIA/SkillEvaluator",
+          "summary": "面向 AI agent 技能与插件的多层评估框架，包含质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评测数据集生成，以及衡量技能如何影响 agent 行为的实时评估。还提供可复用的 CI 模板，便于把各项检查接入任意仓库。",
+          "href": "https://github.com/NVIDIA/SkillEvaluator",
+          "meta": "6,238 stars · Python"
+        },
+        {
+          "id": "github:firecrawl/firecrawl",
+          "title": "firecrawl/firecrawl",
+          "summary": "Firecrawl 定位为让 agent 更聪明的知识基础设施，把 agent 连接到网页，也连接到其名为 Alexandria 的其余内容库。适合需要为 agent 补充外部知识与网页数据的场景。",
+          "href": "https://github.com/firecrawl/firecrawl",
+          "meta": "228,932 stars · TypeScript"
+        },
+        {
+          "id": "github:hatchet-dev/hatchet",
+          "title": "hatchet-dev/hatchet",
+          "summary": "一个面向后台任务、AI agent 与持久化工作流的编排引擎。适合需要可靠调度、长时运行和任务编排的应用场景。",
+          "href": "https://github.com/hatchet-dev/hatchet",
+          "meta": "9,320 stars · Go"
+        },
+        {
+          "id": "github:mattpocock/skills",
+          "title": "mattpocock/skills",
+          "summary": "作者从自己的 .agents 目录整理出的技能集合，面向真实工程场景。适合想参考或复用 agent 技能组织方式的开发者。",
+          "href": "https://github.com/mattpocock/skills",
+          "meta": "365,651 stars · Shell"
+        },
+        {
+          "id": "github:shinyobjectz/raea",
+          "title": "shinyobjectz/raea",
+          "summary": "Render Anything Engine 让用户用自然语言告诉 AI 要做什么，生成视频、动态图形、3D 与游戏。技术栈为 TypeScript、Solid 与 Three.js，并在本地 GPU 上渲染，支持 macOS、Linux 和 Windows。",
+          "href": "https://github.com/shinyobjectz/raea",
+          "meta": "10,630 stars · TypeScript"
         },
         {
           "id": "github:LadybirdBrowser/ladybird",
           "title": "LadybirdBrowser/ladybird",
-          "summary": "Ladybird 是一个强调真正独立的网页浏览器项目。适合关注浏览器引擎自主实现、以及非主流浏览器技术路线的人跟踪。",
+          "summary": "Ladybird 是一个强调真正独立的网页浏览器项目。适合关注浏览器引擎自主实现与独立浏览器路线的人。",
           "href": "https://github.com/LadybirdBrowser/ladybird",
-          "meta": "73,613 stars · Rust"
+          "meta": "73,806 stars · Rust"
+        },
+        {
+          "id": "github:AlexsJones/llmfit",
+          "title": "AlexsJones/llmfit",
+          "summary": "覆盖数百个模型与提供商的工具，用一条命令找出哪些模型能在你的硬件上运行。适合在本地部署前快速判断硬件适配性。",
+          "href": "https://github.com/AlexsJones/llmfit",
+          "meta": "42,669 stars · Rust"
+        },
+        {
+          "id": "github:anefzaoui/misterdownloadmanager",
+          "title": "anefzaoui/misterdownloadmanager",
+          "summary": "一个从零用纯 Rust 编写的开源、clean-room 下载管理器，支持 Windows、macOS 和 Linux。适合关注跨平台下载工具与 Rust 桌面应用实现的开发者。",
+          "href": "https://github.com/anefzaoui/misterdownloadmanager",
+          "meta": "29,321 stars · Rust"
         }
       ]
     }
